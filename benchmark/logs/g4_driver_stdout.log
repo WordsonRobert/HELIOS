@@ -1,0 +1,42 @@
+2026-11-24 04:34:21 driver start, pid 70748, headroom 1536 MB, threads per job 2
+2026-11-24 04:34:21 plan: 6 jobs needed; {}
+2026-11-24 04:34:21 start G4S_so_check (attempt 1, est 4248 MB, avail 7059 MB, reserved 0 MB, running 1)
+2026-11-24 10:23:59 driver start, pid 96936, headroom 1536 MB, threads per job 2
+2026-11-24 10:23:59 plan: 6 jobs needed; {}
+2026-11-24 10:23:59 start G4P_tl_L2_dt1.0 (attempt 1, est 1403 MB, avail 3506 MB, reserved 0 MB, running 1)
+2026-11-24 10:24:19 start G4S_tl_L2_dt1.0 (attempt 1, est 607 MB, avail 3477 MB, reserved 1141 MB, running 2)
+2026-11-24 10:53:28 start G4S_tl_L3_dt0.5 (attempt 1, est 822 MB, avail 3389 MB, reserved 1000 MB, running 3)
+2026-11-24 11:03:32 done G4S_tl_L2_dt1.0 (0.65 h)
+2026-11-24 11:03:33 plan: 3 jobs still needed; {}
+2026-11-24 12:40:26 start G4P_tl_L3_dt0.5 (attempt 1, est 2980 MB, avail 6701 MB, reserved 1109 MB, running 3)
+2026-11-24 12:55:08 done G4S_tl_L3_dt0.5 (2.03 h)
+Traceback (most recent call last):
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/driver.py", line 258, in <module>
+    main()
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/driver.py", line 219, in main
+    need, notes = plan()
+                  ^^^^^^
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/driver.py", line 149, in plan
+    res, _ = gs.score_family(fam)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/g4_score.py", line 97, in score_family
+    "wall_s": [a["m"]["wall_s"], b["m"]["wall_s"]]}
+               ~~~~~~^^^^^^^^^^
+KeyError: 'wall_s'
+2026-11-24 12:56:27 driver start, pid 108353, headroom 1536 MB, threads per job 2
+2026-11-24 12:56:27 plan: 5 jobs needed; {}
+2026-11-24 12:56:27 start G4S_tl_L4_dt0.5 (attempt 1, est 1250 MB, avail 4691 MB, reserved 0 MB, running 1)
+2026-11-24 12:56:47 start G4S_tl_L3_dt1.0 (attempt 1, est 822 MB, avail 4746 MB, reserved 1065 MB, running 2)
+2026-11-24 13:10:10 start G4P_tl_L2_dt1.0 (attempt 1, est 1403 MB, avail 4525 MB, reserved 946 MB, running 3)
+2026-11-24 13:10:30 FAILED G4P_tl_L2_dt1.0 exit 1 (not retried; see logs/g4_G4P_tl_L2_dt1.0.log)
+2026-11-24 13:11:50 start G4S_so_ind (attempt 1, est 2468 MB, avail 5130 MB, reserved 1123 MB, running 3)
+2026-11-24 14:37:03 done G4S_tl_L3_dt1.0 (1.67 h)
+2026-11-24 14:37:03 plan: 1 jobs still needed; {}
+2026-11-24 15:24:05 driver start, pid 118592, headroom 1536 MB, threads per job 2
+2026-11-24 15:24:05 plan: 3 jobs needed; {}
+2026-11-24 16:16:41 plan: 2 jobs still needed; {}
+2026-11-24 16:46:05 plan: 3 jobs still needed; {}
+2026-11-24 16:46:05 start G4S_tl_L5_dt0.5 (attempt 1, est 2102 MB, avail 4030 MB, reserved 0 MB, running 1)
+2026-11-24 16:50:26 start G4S_tl_L4_dt1.0 (attempt 1, est 1250 MB, avail 3577 MB, reserved 790 MB, running 2)
+2026-11-24 18:36:21 done G4S_tl_L4_dt1.0 (1.77 h)
+2026-11-24 18:36:21 plan: 1 jobs still needed; {}

@@ -1,0 +1,76 @@
+{
+ "script": "scripts/g4/runs.py tl",
+ "registration": "R4",
+ "family": "G4P",
+ "rung": 2,
+ "nbasis": [
+  26,
+  36,
+  26,
+  18
+ ],
+ "dim": 876096,
+ "step": 1.0,
+ "dt_out": 1.0,
+ "T_F": 120.0,
+ "params": [
+  "E_S1",
+  "E_S2",
+  "kappa_S1_nu6a",
+  "kappa_S1_nu1",
+  "kappa_S1_nu9a",
+  "kappa_S2_nu6a",
+  "kappa_S2_nu1",
+  "kappa_S2_nu9a",
+  "lambda_nu10a"
+ ],
+ "theta_star": [
+  -0.4617,
+  0.4617,
+  -0.0964,
+  0.047,
+  0.1594,
+  0.1194,
+  0.2012,
+  0.0484,
+  0.1825
+ ],
+ "bounds": [
+  -0.6825211071437994,
+  13.796932025383303
+ ],
+ "info": {
+  "cheb_terms_tl": 40,
+  "R": 10.999080903666313,
+  "Emin": -0.6825211071437994,
+  "Emax": 13.796932025383303,
+  "max_norm_dev": 1.1324274851176597e-14
+ },
+ "wall_s_this_process": 9960.564597606659,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_tl_L2_dt1.0.npz",
+ "maxrss_MB": 930.50390625,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4P_tl_L2_dt1.0.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 5,
+  "resumes": [],
+  "first_started_at": "2026-11-24 10:54:42"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "5fdc3c4f3ccf5f6c6bb8aa0f5eb5056ba0c41aa9",
+ "git_worktree_clean": false
+}

@@ -1,0 +1,29 @@
+{
+ "script": "manual proof run (logs/g4_ckpt_proof.log)",
+ "requirement": "user 2026-11-24: a resumed run reproduces an uninterrupted one bit for bit",
+ "run": "runs.py tl --family G4S --rung 1 --proof --ckpt-every-steps 10",
+ "interrupt": "SIGKILL of the python process at step >= 80 of 100 (checkpoint at step 80)",
+ "reference": "manifest/g4_G4S_tl_L1_dt1.0.json (uninterrupted, commit before checkpointing; propagate_tl arithmetic shown bitwise identical)",
+ "bit_for_bit": {
+  "times": true,
+  "pops": true,
+  "J": true
+ },
+ "all_equal": true,
+ "resumes": [
+  {
+   "from_step": 80,
+   "checkpoint_saved_at": "2026-11-24 04:20:37",
+   "resumed_at": "2026-11-24 04:20:53"
+  }
+ ],
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "dbb1200666c9797777c3349389c4a26bb9d06873",
+ "git_worktree_clean": false
+}

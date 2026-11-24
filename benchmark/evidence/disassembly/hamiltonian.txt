@@ -1,0 +1,1860 @@
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('\ncore/hamiltonian.py\nGeneral N-state, M-mode KDC Hamiltonian builder.\nWorks for any number of electronic states and vibrational modes.\nUnits: eV throughout.\n')
+              4 STORE_NAME               0 (__doc__)
+
+  7           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (numpy)
+             12 STORE_NAME               2 (np)
+
+  8          14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               2 (None)
+             18 IMPORT_NAME              3 (h5py)
+             20 STORE_NAME               3 (h5py)
+
+  9          22 LOAD_CONST               1 (0)
+             24 LOAD_CONST               3 (('combinations',))
+             26 IMPORT_NAME              4 (itertools)
+             28 IMPORT_FROM              5 (combinations)
+             30 STORE_NAME               5 (combinations)
+             32 POP_TOP
+
+ 12          34 LOAD_CONST               4 (<code object build_H_KDC_general at 0x59881d529ad0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 12>)
+             36 MAKE_FUNCTION            0
+             38 STORE_NAME               6 (build_H_KDC_general)
+
+ 61          40 LOAD_CONST               5 (<code object load_molecule at 0x59881d4b2750, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 61>)
+             42 MAKE_FUNCTION            0
+             44 STORE_NAME               7 (load_molecule)
+
+ 84          46 LOAD_CONST               6 (<code object _load_pyrazine_format at 0x59881d532370, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 84>)
+             48 MAKE_FUNCTION            0
+             50 STORE_NAME               8 (_load_pyrazine_format)
+
+122          52 LOAD_CONST               7 (<code object _load_butatriene_format at 0x59881d51a280, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 122>)
+             54 MAKE_FUNCTION            0
+             56 STORE_NAME               9 (_load_butatriene_format)
+
+158          58 LOAD_CONST               8 (<code object _load_so2_format at 0x59881d52e5a0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 158>)
+             60 MAKE_FUNCTION            0
+             62 STORE_NAME              10 (_load_so2_format)
+
+198          64 LOAD_CONST               9 (<code object mol_to_theta at 0x59881d5337b0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 198>)
+             66 MAKE_FUNCTION            0
+             68 STORE_NAME              11 (mol_to_theta)
+
+219          70 LOAD_CONST              10 (<code object theta_to_mol at 0x59881d529df0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 219>)
+             72 MAKE_FUNCTION            0
+             74 STORE_NAME              12 (theta_to_mol)
+
+253          76 LOAD_CONST              11 (<code object build_H_KDC at 0x59881d519c30, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 253>)
+             78 MAKE_FUNCTION            0
+             80 STORE_NAME              13 (build_H_KDC)
+
+271          82 LOAD_CONST              37 ((0.0, 0.0, 0.0))
+             84 LOAD_CONST              13 (<code object build_H_KDC_from_theta at 0x59881d52ff40, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 271>)
+             86 MAKE_FUNCTION            1 (defaults)
+             88 STORE_NAME              14 (build_H_KDC_from_theta)
+
+282          90 LOAD_CONST              14 (<code object theta_from_params at 0x79a30f3dcc90, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 282>)
+             92 MAKE_FUNCTION            0
+             94 STORE_NAME              15 (theta_from_params)
+
+292          96 BUILD_LIST               0
+             98 LOAD_CONST              15 (('E_S1', 'E_S2', 'kappa_S1_nu6a', 'kappa_S2_nu6a', 'kappa_S1_nu1', 'kappa_S2_nu1', 'lambda_nu10a', 'gamma_nu10a'))
+            100 LIST_EXTEND              1
+            102 STORE_NAME              16 (PARAM_NAMES)
+
+296         104 LOAD_NAME               17 (__name__)
+            106 LOAD_CONST              16 ('__main__')
+            108 COMPARE_OP               2 (==)
+            114 POP_JUMP_FORWARD_IF_FALSE   247 (to 610)
+
+297         116 PUSH_NULL
+            118 LOAD_NAME               18 (print)
+            120 LOAD_CONST              17 ('Testing general KDC builder on all 3 molecules:')
+            122 PRECALL                  1
+            126 CALL                     1
+            136 POP_TOP
+
+299         138 LOAD_CONST              18 ('data_gen/pyrazine/pyrazine_kdc_HS2001.h5')
+
+300         140 LOAD_CONST              19 ('data_gen/butatriene_cation/butatriene_kdc_FINAL.h5')
+
+301         142 LOAD_CONST              20 ('data_gen/so2/so2_kdc_FINAL.h5')
+
+298         144 LOAD_CONST              21 (('pyrazine', 'butatriene+', 'SO2'))
+            146 BUILD_CONST_KEY_MAP      3
+            148 STORE_NAME              19 (mols)
+
+303         150 LOAD_NAME               19 (mols)
+            152 LOAD_METHOD             20 (items)
+            174 PRECALL                  0
+            178 CALL                     0
+            188 GET_ITER
+        >>  190 FOR_ITER               211 (to 614)
+            192 UNPACK_SEQUENCE          2
+            196 STORE_NAME              21 (name)
+            198 STORE_NAME              22 (path)
+
+304         200 PUSH_NULL
+            202 LOAD_NAME                7 (load_molecule)
+            204 LOAD_NAME               22 (path)
+            206 PRECALL                  1
+            210 CALL                     1
+            220 STORE_NAME              23 (mol)
+
+305         222 LOAD_NAME               23 (mol)
+            224 LOAD_CONST              22 ('n_states')
+            226 BINARY_SUBSCR
+            236 LOAD_NAME               23 (mol)
+            238 LOAD_CONST              23 ('n_modes')
+            240 BINARY_SUBSCR
+            250 SWAP                     2
+            252 STORE_NAME              24 (N)
+            254 STORE_NAME              25 (M)
+
+306         256 PUSH_NULL
+            258 LOAD_NAME                2 (np)
+            260 LOAD_ATTR               26 (zeros)
+            270 LOAD_NAME               25 (M)
+            272 PRECALL                  1
+            276 CALL                     1
+            286 STORE_NAME              27 (Q)
+
+307         288 PUSH_NULL
+            290 LOAD_NAME                6 (build_H_KDC_general)
+            292 LOAD_NAME               23 (mol)
+            294 LOAD_CONST              24 ('E_states')
+            296 BINARY_SUBSCR
+            306 LOAD_NAME               23 (mol)
+            308 LOAD_CONST              25 ('omegas')
+            310 BINARY_SUBSCR
+
+308         320 LOAD_NAME               23 (mol)
+            322 LOAD_CONST              26 ('kappas')
+            324 BINARY_SUBSCR
+            334 LOAD_NAME               23 (mol)
+            336 LOAD_CONST              27 ('lambdas')
+            338 BINARY_SUBSCR
+
+309         348 LOAD_NAME               23 (mol)
+            350 LOAD_CONST              28 ('gammas')
+            352 BINARY_SUBSCR
+            362 LOAD_NAME               27 (Q)
+
+307         364 PRECALL                  6
+            368 CALL                     6
+            378 STORE_NAME              28 (H)
+
+310         380 LOAD_NAME                2 (np)
+            382 LOAD_ATTR               29 (linalg)
+            392 LOAD_METHOD             30 (eigvalsh)
+            414 LOAD_NAME               28 (H)
+            416 LOAD_ATTR               31 (real)
+            426 PRECALL                  1
+            430 CALL                     1
+            440 STORE_NAME              32 (evals)
+
+311         442 LOAD_NAME               32 (evals)
+            444 LOAD_CONST              29 (1)
+            446 BINARY_SUBSCR
+            456 LOAD_NAME               32 (evals)
+            458 LOAD_CONST               1 (0)
+            460 BINARY_SUBSCR
+            470 BINARY_OP               10 (-)
+            474 STORE_NAME              33 (gap)
+
+312         476 PUSH_NULL
+            478 LOAD_NAME               18 (print)
+            480 LOAD_CONST              30 ('  ')
+            482 LOAD_NAME               21 (name)
+            484 FORMAT_VALUE             0
+            486 LOAD_CONST              31 (': N=')
+            488 LOAD_NAME               24 (N)
+            490 FORMAT_VALUE             0
+            492 LOAD_CONST              32 (' M=')
+            494 LOAD_NAME               25 (M)
+            496 FORMAT_VALUE             0
+            498 LOAD_CONST              33 ('  gap(Q=0)=')
+            500 LOAD_NAME               33 (gap)
+            502 LOAD_CONST              34 ('.3f')
+            504 FORMAT_VALUE             4 (with format)
+            506 LOAD_CONST              35 (' eV  H shape=')
+            508 LOAD_NAME               28 (H)
+            510 LOAD_ATTR               34 (shape)
+            520 FORMAT_VALUE             0
+            522 BUILD_STRING            10
+            524 PRECALL                  1
+            528 CALL                     1
+            538 POP_TOP
+
+313         540 PUSH_NULL
+            542 LOAD_NAME               11 (mol_to_theta)
+            544 LOAD_NAME               23 (mol)
+            546 PRECALL                  1
+            550 CALL                     1
+            560 STORE_NAME              35 (theta)
+
+314         562 PUSH_NULL
+            564 LOAD_NAME               18 (print)
+            566 LOAD_CONST              36 ('    theta dim=')
+            568 PUSH_NULL
+            570 LOAD_NAME               36 (len)
+            572 LOAD_NAME               35 (theta)
+            574 PRECALL                  1
+            578 CALL                     1
+            588 FORMAT_VALUE             0
+            590 BUILD_STRING             2
+            592 PRECALL                  1
+            596 CALL                     1
+            606 POP_TOP
+            608 JUMP_BACKWARD          210 (to 190)
+
+296     >>  610 LOAD_CONST               2 (None)
+            612 RETURN_VALUE
+
+303     >>  614 LOAD_CONST               2 (None)
+            616 RETURN_VALUE
+
+Disassembly of <code object build_H_KDC_general at 0x59881d529ad0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 12>:
+ 12           0 RESUME                   0
+
+ 38           2 LOAD_GLOBAL              1 (NULL + len)
+             14 LOAD_FAST                0 (E_states)
+             16 PRECALL                  1
+             20 CALL                     1
+             30 STORE_FAST               6 (N)
+
+ 39          32 LOAD_GLOBAL              1 (NULL + len)
+             44 LOAD_FAST                1 (omegas)
+             46 PRECALL                  1
+             50 CALL                     1
+             60 STORE_FAST               7 (M)
+
+ 40          62 LOAD_GLOBAL              3 (NULL + np)
+             74 LOAD_ATTR                2 (asarray)
+             84 LOAD_FAST                5 (Q_vec)
+             86 LOAD_GLOBAL              6 (float)
+             98 KW_NAMES                 1
+            100 PRECALL                  2
+            104 CALL                     2
+            114 STORE_FAST               8 (Q)
+
+ 43         116 LOAD_CONST               2 (0.5)
+            118 LOAD_GLOBAL              3 (NULL + np)
+            130 LOAD_ATTR                4 (sum)
+            140 LOAD_FAST                1 (omegas)
+            142 LOAD_FAST                8 (Q)
+            144 LOAD_CONST               3 (2)
+            146 BINARY_OP                8 (**)
+            150 BINARY_OP                5 (*)
+            154 PRECALL                  1
+            158 CALL                     1
+            168 BINARY_OP                5 (*)
+            172 STORE_FAST               9 (bath)
+
+ 45         174 LOAD_GLOBAL              3 (NULL + np)
+            186 LOAD_ATTR                5 (zeros)
+            196 LOAD_FAST                6 (N)
+            198 LOAD_FAST                6 (N)
+            200 BUILD_TUPLE              2
+            202 LOAD_GLOBAL             12 (complex)
+            214 KW_NAMES                 1
+            216 PRECALL                  2
+            220 CALL                     2
+            230 STORE_FAST              10 (H)
+
+ 48         232 LOAD_GLOBAL             15 (NULL + range)
+            244 LOAD_FAST                6 (N)
+            246 PRECALL                  1
+            250 CALL                     1
+            260 GET_ITER
+        >>  262 FOR_ITER                48 (to 360)
+            264 STORE_FAST              11 (n)
+
+ 49         266 LOAD_FAST                0 (E_states)
+            268 LOAD_FAST               11 (n)
+            270 BINARY_SUBSCR
+            280 LOAD_GLOBAL              3 (NULL + np)
+            292 LOAD_ATTR                4 (sum)
+            302 LOAD_FAST                2 (kappas)
+            304 LOAD_FAST               11 (n)
+            306 BINARY_SUBSCR
+            316 LOAD_FAST                8 (Q)
+            318 BINARY_OP                5 (*)
+            322 PRECALL                  1
+            326 CALL                     1
+            336 BINARY_OP                0 (+)
+            340 LOAD_FAST                9 (bath)
+            342 BINARY_OP                0 (+)
+            346 LOAD_FAST               10 (H)
+            348 LOAD_FAST               11 (n)
+            350 LOAD_FAST               11 (n)
+            352 BUILD_TUPLE              2
+            354 STORE_SUBSCR
+            358 JUMP_BACKWARD           49 (to 262)
+
+ 52     >>  360 LOAD_GLOBAL             15 (NULL + range)
+            372 LOAD_FAST                6 (N)
+            374 PRECALL                  1
+            378 CALL                     1
+            388 GET_ITER
+        >>  390 FOR_ITER               104 (to 600)
+            392 STORE_FAST              11 (n)
+
+ 53         394 LOAD_GLOBAL             15 (NULL + range)
+            406 LOAD_FAST               11 (n)
+            408 LOAD_CONST               4 (1)
+            410 BINARY_OP                0 (+)
+            414 LOAD_FAST                6 (N)
+            416 PRECALL                  2
+            420 CALL                     2
+            430 GET_ITER
+        >>  432 FOR_ITER                82 (to 598)
+            434 STORE_FAST              12 (m)
+
+ 54         436 LOAD_GLOBAL              3 (NULL + np)
+            448 LOAD_ATTR                4 (sum)
+            458 LOAD_FAST                3 (lambdas)
+            460 LOAD_FAST               11 (n)
+            462 LOAD_FAST               12 (m)
+            464 BUILD_TUPLE              2
+            466 BINARY_SUBSCR
+            476 LOAD_FAST                8 (Q)
+            478 BINARY_OP                5 (*)
+            482 PRECALL                  1
+            486 CALL                     1
+            496 LOAD_GLOBAL              3 (NULL + np)
+            508 LOAD_ATTR                4 (sum)
+            518 LOAD_FAST                4 (gammas)
+            520 LOAD_FAST               11 (n)
+            522 LOAD_FAST               12 (m)
+            524 BUILD_TUPLE              2
+            526 BINARY_SUBSCR
+            536 LOAD_FAST                8 (Q)
+            538 LOAD_CONST               3 (2)
+            540 BINARY_OP                8 (**)
+            544 BINARY_OP                5 (*)
+            548 PRECALL                  1
+            552 CALL                     1
+            562 BINARY_OP                0 (+)
+            566 STORE_FAST              13 (coupling)
+
+ 55         568 LOAD_FAST               13 (coupling)
+            570 LOAD_FAST               10 (H)
+            572 LOAD_FAST               11 (n)
+            574 LOAD_FAST               12 (m)
+            576 BUILD_TUPLE              2
+            578 STORE_SUBSCR
+
+ 56         582 LOAD_FAST               13 (coupling)
+            584 LOAD_FAST               10 (H)
+            586 LOAD_FAST               12 (m)
+            588 LOAD_FAST               11 (n)
+            590 BUILD_TUPLE              2
+            592 STORE_SUBSCR
+            596 JUMP_BACKWARD           83 (to 432)
+
+ 53     >>  598 JUMP_BACKWARD          105 (to 390)
+
+ 58     >>  600 LOAD_FAST               10 (H)
+            602 RETURN_VALUE
+
+Disassembly of <code object load_molecule at 0x59881d4b2750, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 61>:
+ 61           0 RESUME                   0
+
+ 67           2 LOAD_GLOBAL              1 (NULL + h5py)
+             14 LOAD_ATTR                1 (File)
+             24 LOAD_FAST                0 (h5_path)
+             26 LOAD_CONST               1 ('r')
+             28 PRECALL                  2
+             32 CALL                     2
+             42 BEFORE_WITH
+             44 STORE_FAST               1 (f)
+
+ 68          46 LOAD_GLOBAL              5 (NULL + dict)
+             58 LOAD_FAST                1 (f)
+             60 LOAD_ATTR                3 (attrs)
+             70 PRECALL                  1
+             74 CALL                     1
+             84 STORE_FAST               2 (attrs)
+
+ 67          86 LOAD_CONST               2 (None)
+             88 LOAD_CONST               2 (None)
+             90 LOAD_CONST               2 (None)
+             92 PRECALL                  2
+             96 CALL                     2
+            106 POP_TOP
+            108 JUMP_FORWARD            11 (to 132)
+        >>  110 PUSH_EXC_INFO
+            112 WITH_EXCEPT_START
+            114 POP_JUMP_FORWARD_IF_TRUE     4 (to 124)
+            116 RERAISE                  2
+        >>  118 COPY                     3
+            120 POP_EXCEPT
+            122 RERAISE                  1
+        >>  124 POP_TOP
+            126 POP_EXCEPT
+            128 POP_TOP
+            130 POP_TOP
+
+ 71     >>  132 LOAD_CONST               3 ('E_S1_eV')
+            134 LOAD_FAST                2 (attrs)
+            136 CONTAINS_OP              0
+            138 POP_JUMP_FORWARD_IF_FALSE    19 (to 178)
+            140 LOAD_CONST               4 ('lambda_nu10a')
+            142 LOAD_FAST                2 (attrs)
+            144 CONTAINS_OP              0
+            146 POP_JUMP_FORWARD_IF_FALSE    15 (to 178)
+
+ 73         148 LOAD_GLOBAL              9 (NULL + _load_pyrazine_format)
+            160 LOAD_FAST                2 (attrs)
+            162 PRECALL                  1
+            166 CALL                     1
+            176 RETURN_VALUE
+
+ 74     >>  178 LOAD_CONST               5 ('E_A_eV')
+            180 LOAD_FAST                2 (attrs)
+            182 CONTAINS_OP              0
+            184 POP_JUMP_FORWARD_IF_FALSE    19 (to 224)
+            186 LOAD_CONST               6 ('lambda_nu6')
+            188 LOAD_FAST                2 (attrs)
+            190 CONTAINS_OP              0
+            192 POP_JUMP_FORWARD_IF_FALSE    15 (to 224)
+
+ 76         194 LOAD_GLOBAL             11 (NULL + _load_butatriene_format)
+            206 LOAD_FAST                2 (attrs)
+            208 PRECALL                  1
+            212 CALL                     1
+            222 RETURN_VALUE
+
+ 77     >>  224 LOAD_CONST               3 ('E_S1_eV')
+            226 LOAD_FAST                2 (attrs)
+            228 CONTAINS_OP              0
+            230 POP_JUMP_FORWARD_IF_FALSE    40 (to 312)
+            232 LOAD_GLOBAL             13 (NULL + any)
+            244 LOAD_CONST               7 (<code object <genexpr> at 0x79a30f28c110, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 77>)
+            246 MAKE_FUNCTION            0
+            248 LOAD_FAST                2 (attrs)
+            250 GET_ITER
+            252 PRECALL                  0
+            256 CALL                     0
+            266 PRECALL                  1
+            270 CALL                     1
+            280 POP_JUMP_FORWARD_IF_FALSE    15 (to 312)
+
+ 79         282 LOAD_GLOBAL             15 (NULL + _load_so2_format)
+            294 LOAD_FAST                2 (attrs)
+            296 PRECALL                  1
+            300 CALL                     1
+            310 RETURN_VALUE
+
+ 81     >>  312 LOAD_GLOBAL             17 (NULL + ValueError)
+            324 LOAD_CONST               8 ('Unknown HDF5 format in ')
+            326 LOAD_FAST                0 (h5_path)
+            328 FORMAT_VALUE             0
+            330 LOAD_CONST               9 ('. Keys: ')
+            332 LOAD_GLOBAL             19 (NULL + list)
+            344 LOAD_FAST                2 (attrs)
+            346 LOAD_METHOD             10 (keys)
+            368 PRECALL                  0
+            372 CALL                     0
+            382 PRECALL                  1
+            386 CALL                     1
+            396 FORMAT_VALUE             0
+            398 BUILD_STRING             4
+            400 PRECALL                  1
+            404 CALL                     1
+            414 RAISE_VARARGS            1
+ExceptionTable:
+  44 to 84 -> 110 [1] lasti
+  110 to 116 -> 118 [3] lasti
+  124 to 124 -> 118 [3] lasti
+
+Disassembly of <code object <genexpr> at 0x79a30f28c110, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 77>:
+ 77           0 RETURN_GENERATOR
+              2 POP_TOP
+              4 RESUME                   0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                 8 (to 26)
+             10 STORE_FAST               1 (k)
+             12 LOAD_CONST               0 ('lambda')
+             14 LOAD_FAST                1 (k)
+             16 CONTAINS_OP              0
+             18 YIELD_VALUE
+             20 RESUME                   1
+             22 POP_TOP
+             24 JUMP_BACKWARD            9 (to 8)
+        >>   26 LOAD_CONST               1 (None)
+             28 RETURN_VALUE
+
+Disassembly of <code object _load_pyrazine_format at 0x59881d532370, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 84>:
+ 84           0 RESUME                   0
+
+ 86           2 LOAD_GLOBAL              1 (NULL + np)
+             14 LOAD_ATTR                1 (array)
+             24 LOAD_FAST                0 (a)
+             26 LOAD_CONST               1 ('E_S1_eV')
+             28 BINARY_SUBSCR
+             38 LOAD_FAST                0 (a)
+             40 LOAD_CONST               2 ('E_S2_eV')
+             42 BINARY_SUBSCR
+             52 BUILD_LIST               2
+             54 PRECALL                  1
+             58 CALL                     1
+             68 STORE_FAST               1 (E)
+
+ 88          70 LOAD_FAST                1 (E)
+             72 LOAD_FAST                1 (E)
+             74 LOAD_CONST               3 (0)
+             76 BINARY_SUBSCR
+             86 BINARY_OP               10 (-)
+             90 STORE_FAST               1 (E)
+
+ 90          92 BUILD_LIST               0
+             94 LOAD_CONST               4 (('nu6a', 'nu1', 'nu10a'))
+             96 LIST_EXTEND              1
+             98 STORE_FAST               2 (mode_names)
+
+ 91         100 LOAD_GLOBAL              1 (NULL + np)
+            112 LOAD_ATTR                1 (array)
+            122 LOAD_FAST                0 (a)
+            124 LOAD_CONST               5 ('omega_nu6a_eV')
+            126 BINARY_SUBSCR
+            136 LOAD_FAST                0 (a)
+            138 LOAD_CONST               6 ('omega_nu1_eV')
+            140 BINARY_SUBSCR
+            150 LOAD_FAST                0 (a)
+            152 LOAD_CONST               7 ('omega_nu10a_eV')
+            154 BINARY_SUBSCR
+            164 BUILD_LIST               3
+            166 PRECALL                  1
+            170 CALL                     1
+            180 STORE_FAST               3 (omegas)
+
+ 94         182 LOAD_GLOBAL              1 (NULL + np)
+            194 LOAD_ATTR                1 (array)
+
+ 95         204 LOAD_FAST                0 (a)
+            206 LOAD_METHOD              2 (get)
+            228 LOAD_CONST               8 ('kappa_S1_nu6a')
+            230 LOAD_CONST               9 (0.0)
+            232 PRECALL                  2
+            236 CALL                     2
+            246 LOAD_FAST                0 (a)
+            248 LOAD_METHOD              2 (get)
+            270 LOAD_CONST              10 ('kappa_S1_nu1')
+            272 LOAD_CONST               9 (0.0)
+            274 PRECALL                  2
+            278 CALL                     2
+            288 LOAD_CONST               9 (0.0)
+            290 BUILD_LIST               3
+
+ 96         292 LOAD_FAST                0 (a)
+            294 LOAD_METHOD              2 (get)
+            316 LOAD_CONST              11 ('kappa_S2_nu6a')
+            318 LOAD_CONST               9 (0.0)
+            320 PRECALL                  2
+            324 CALL                     2
+            334 LOAD_FAST                0 (a)
+            336 LOAD_METHOD              2 (get)
+            358 LOAD_CONST              12 ('kappa_S2_nu1')
+            360 LOAD_CONST               9 (0.0)
+            362 PRECALL                  2
+            366 CALL                     2
+            376 LOAD_CONST               9 (0.0)
+            378 BUILD_LIST               3
+
+ 94         380 BUILD_LIST               2
+            382 PRECALL                  1
+            386 CALL                     1
+            396 STORE_FAST               4 (kappas)
+
+100         398 LOAD_GLOBAL              1 (NULL + np)
+            410 LOAD_ATTR                3 (zeros)
+            420 LOAD_CONST              13 ((2, 2, 3))
+            422 PRECALL                  1
+            426 CALL                     1
+            436 STORE_FAST               5 (lambdas)
+
+101         438 LOAD_FAST                0 (a)
+            440 LOAD_METHOD              2 (get)
+            462 LOAD_CONST              14 ('lambda_nu10a')
+            464 LOAD_CONST               9 (0.0)
+            466 PRECALL                  2
+            470 CALL                     2
+            480 LOAD_FAST                5 (lambdas)
+            482 LOAD_CONST              15 ((0, 1, 2))
+            484 STORE_SUBSCR
+
+102         488 LOAD_FAST                0 (a)
+            490 LOAD_METHOD              2 (get)
+            512 LOAD_CONST              14 ('lambda_nu10a')
+            514 LOAD_CONST               9 (0.0)
+            516 PRECALL                  2
+            520 CALL                     2
+            530 LOAD_FAST                5 (lambdas)
+            532 LOAD_CONST              16 ((1, 0, 2))
+            534 STORE_SUBSCR
+
+105         538 LOAD_GLOBAL              1 (NULL + np)
+            550 LOAD_ATTR                3 (zeros)
+            560 LOAD_CONST              13 ((2, 2, 3))
+            562 PRECALL                  1
+            566 CALL                     1
+            576 STORE_FAST               6 (gammas)
+
+106         578 LOAD_FAST                0 (a)
+            580 LOAD_METHOD              2 (get)
+            602 LOAD_CONST              17 ('gamma_nu10a')
+            604 LOAD_CONST               9 (0.0)
+            606 PRECALL                  2
+            610 CALL                     2
+            620 LOAD_FAST                6 (gammas)
+            622 LOAD_CONST              15 ((0, 1, 2))
+            624 STORE_SUBSCR
+
+107         628 LOAD_FAST                0 (a)
+            630 LOAD_METHOD              2 (get)
+            652 LOAD_CONST              17 ('gamma_nu10a')
+            654 LOAD_CONST               9 (0.0)
+            656 PRECALL                  2
+            660 CALL                     2
+            670 LOAD_FAST                6 (gammas)
+            672 LOAD_CONST              16 ((1, 0, 2))
+            674 STORE_SUBSCR
+
+110         678 LOAD_CONST              18 ('pyrazine')
+
+111         680 LOAD_CONST              19 (2)
+
+112         682 LOAD_CONST              20 (3)
+
+113         684 LOAD_FAST                2 (mode_names)
+
+114         686 LOAD_FAST                1 (E)
+
+115         688 LOAD_FAST                3 (omegas)
+
+116         690 LOAD_FAST                4 (kappas)
+
+117         692 LOAD_FAST                5 (lambdas)
+
+118         694 LOAD_FAST                6 (gammas)
+
+109         696 LOAD_CONST              21 (('molecule', 'n_states', 'n_modes', 'mode_names', 'E_states', 'omegas', 'kappas', 'lambdas', 'gammas'))
+            698 BUILD_CONST_KEY_MAP      9
+            700 RETURN_VALUE
+
+Disassembly of <code object _load_butatriene_format at 0x59881d51a280, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 122>:
+              0 MAKE_CELL                0 (a)
+
+122           2 RESUME                   0
+
+124           4 LOAD_GLOBAL              1 (NULL + np)
+             16 LOAD_ATTR                1 (array)
+             26 LOAD_CONST               1 (0.0)
+             28 LOAD_DEREF               0 (a)
+             30 LOAD_CONST               2 ('E_A_eV')
+             32 BINARY_SUBSCR
+             42 BUILD_LIST               2
+             44 PRECALL                  1
+             48 CALL                     1
+             58 STORE_FAST               1 (E)
+
+126          60 LOAD_GLOBAL              5 (NULL + sorted)
+             72 LOAD_CONST               3 (<code object <listcomp> at 0x79a30f332530, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 126>)
+             74 MAKE_FUNCTION            0
+             76 LOAD_DEREF               0 (a)
+             78 GET_ITER
+             80 PRECALL                  0
+             84 CALL                     0
+             94 PRECALL                  1
+             98 CALL                     1
+            108 STORE_FAST               2 (mode_keys)
+
+127         110 LOAD_CONST               4 (<code object <listcomp> at 0x79a30f365350, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 127>)
+            112 MAKE_FUNCTION            0
+            114 LOAD_FAST                2 (mode_keys)
+            116 GET_ITER
+            118 PRECALL                  0
+            122 CALL                     0
+            132 STORE_FAST               3 (mode_names)
+
+128         134 LOAD_GLOBAL              1 (NULL + np)
+            146 LOAD_ATTR                1 (array)
+            156 LOAD_CLOSURE             0 (a)
+            158 BUILD_TUPLE              1
+            160 LOAD_CONST               5 (<code object <listcomp> at 0x79a30f28c2d0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 128>)
+            162 MAKE_FUNCTION            8 (closure)
+            164 LOAD_FAST                2 (mode_keys)
+            166 GET_ITER
+            168 PRECALL                  0
+            172 CALL                     0
+            182 PRECALL                  1
+            186 CALL                     1
+            196 STORE_FAST               4 (omegas)
+
+129         198 LOAD_GLOBAL              7 (NULL + len)
+            210 LOAD_FAST                4 (omegas)
+            212 PRECALL                  1
+            216 CALL                     1
+            226 STORE_FAST               5 (M)
+
+131         228 LOAD_GLOBAL              1 (NULL + np)
+            240 LOAD_ATTR                4 (zeros)
+            250 LOAD_CONST               6 (2)
+            252 LOAD_FAST                5 (M)
+            254 BUILD_TUPLE              2
+            256 PRECALL                  1
+            260 CALL                     1
+            270 STORE_FAST               6 (kappas)
+
+132         272 LOAD_GLOBAL              1 (NULL + np)
+            284 LOAD_ATTR                4 (zeros)
+            294 LOAD_CONST               6 (2)
+            296 LOAD_CONST               6 (2)
+            298 LOAD_FAST                5 (M)
+            300 BUILD_TUPLE              3
+            302 PRECALL                  1
+            306 CALL                     1
+            316 STORE_FAST               7 (lambdas)
+
+133         318 LOAD_GLOBAL              1 (NULL + np)
+            330 LOAD_ATTR                4 (zeros)
+            340 LOAD_CONST               6 (2)
+            342 LOAD_CONST               6 (2)
+            344 LOAD_FAST                5 (M)
+            346 BUILD_TUPLE              3
+            348 PRECALL                  1
+            352 CALL                     1
+            362 STORE_FAST               8 (gammas)
+
+135         364 LOAD_GLOBAL             11 (NULL + enumerate)
+            376 LOAD_FAST                3 (mode_names)
+            378 PRECALL                  1
+            382 CALL                     1
+            392 GET_ITER
+        >>  394 FOR_ITER               147 (to 690)
+            396 UNPACK_SEQUENCE          2
+            400 STORE_FAST               9 (j)
+            402 STORE_FAST              10 (mname)
+
+136         404 LOAD_DEREF               0 (a)
+            406 LOAD_METHOD              6 (get)
+            428 LOAD_CONST               7 ('kappa_X_')
+            430 LOAD_FAST               10 (mname)
+            432 FORMAT_VALUE             0
+            434 BUILD_STRING             2
+            436 LOAD_CONST               1 (0.0)
+            438 PRECALL                  2
+            442 CALL                     2
+            452 LOAD_FAST                6 (kappas)
+            454 LOAD_CONST               8 (0)
+            456 LOAD_FAST                9 (j)
+            458 BUILD_TUPLE              2
+            460 STORE_SUBSCR
+
+137         464 LOAD_DEREF               0 (a)
+            466 LOAD_METHOD              6 (get)
+            488 LOAD_CONST               9 ('kappa_A_')
+            490 LOAD_FAST               10 (mname)
+            492 FORMAT_VALUE             0
+            494 BUILD_STRING             2
+            496 LOAD_CONST               1 (0.0)
+            498 PRECALL                  2
+            502 CALL                     2
+            512 LOAD_FAST                6 (kappas)
+            514 LOAD_CONST              10 (1)
+            516 LOAD_FAST                9 (j)
+            518 BUILD_TUPLE              2
+            520 STORE_SUBSCR
+
+138         524 LOAD_DEREF               0 (a)
+            526 LOAD_METHOD              6 (get)
+            548 LOAD_CONST              11 ('lambda_')
+            550 LOAD_FAST               10 (mname)
+            552 FORMAT_VALUE             0
+            554 BUILD_STRING             2
+            556 LOAD_CONST               1 (0.0)
+            558 PRECALL                  2
+            562 CALL                     2
+            572 STORE_FAST              11 (lam)
+
+139         574 LOAD_FAST               11 (lam)
+            576 LOAD_FAST                7 (lambdas)
+            578 LOAD_CONST               8 (0)
+            580 LOAD_CONST              10 (1)
+            582 LOAD_FAST                9 (j)
+            584 BUILD_TUPLE              3
+            586 STORE_SUBSCR
+
+140         590 LOAD_FAST               11 (lam)
+            592 LOAD_FAST                7 (lambdas)
+            594 LOAD_CONST              10 (1)
+            596 LOAD_CONST               8 (0)
+            598 LOAD_FAST                9 (j)
+            600 BUILD_TUPLE              3
+            602 STORE_SUBSCR
+
+141         606 LOAD_DEREF               0 (a)
+            608 LOAD_METHOD              6 (get)
+            630 LOAD_CONST              12 ('gamma_')
+            632 LOAD_FAST               10 (mname)
+            634 FORMAT_VALUE             0
+            636 BUILD_STRING             2
+            638 LOAD_CONST               1 (0.0)
+            640 PRECALL                  2
+            644 CALL                     2
+            654 STORE_FAST              12 (gam)
+
+142         656 LOAD_FAST               12 (gam)
+            658 LOAD_FAST                8 (gammas)
+            660 LOAD_CONST               8 (0)
+            662 LOAD_CONST              10 (1)
+            664 LOAD_FAST                9 (j)
+            666 BUILD_TUPLE              3
+            668 STORE_SUBSCR
+
+143         672 LOAD_FAST               12 (gam)
+            674 LOAD_FAST                8 (gammas)
+            676 LOAD_CONST              10 (1)
+            678 LOAD_CONST               8 (0)
+            680 LOAD_FAST                9 (j)
+            682 BUILD_TUPLE              3
+            684 STORE_SUBSCR
+            688 JUMP_BACKWARD          148 (to 394)
+
+146     >>  690 LOAD_CONST              13 ('butatriene_cation')
+
+147         692 LOAD_CONST               6 (2)
+
+148         694 LOAD_FAST                5 (M)
+
+149         696 LOAD_FAST                3 (mode_names)
+
+150         698 LOAD_FAST                1 (E)
+
+151         700 LOAD_FAST                4 (omegas)
+
+152         702 LOAD_FAST                6 (kappas)
+
+153         704 LOAD_FAST                7 (lambdas)
+
+154         706 LOAD_FAST                8 (gammas)
+
+145         708 LOAD_CONST              14 (('molecule', 'n_states', 'n_modes', 'mode_names', 'E_states', 'omegas', 'kappas', 'lambdas', 'gammas'))
+            710 BUILD_CONST_KEY_MAP      9
+            712 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f332530, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 126>:
+126           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                25 (to 58)
+              8 STORE_FAST               1 (k)
+             10 LOAD_FAST                1 (k)
+             12 LOAD_METHOD              0 (startswith)
+             34 LOAD_CONST               0 ('omega_')
+             36 PRECALL                  1
+             40 CALL                     1
+             50 POP_JUMP_BACKWARD_IF_FALSE    23 (to 6)
+             52 LOAD_FAST                1 (k)
+             54 LIST_APPEND              2
+             56 JUMP_BACKWARD           26 (to 6)
+        >>   58 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f365350, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 127>:
+127           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                44 (to 96)
+              8 STORE_FAST               1 (k)
+             10 LOAD_FAST                1 (k)
+             12 LOAD_METHOD              0 (replace)
+             34 LOAD_CONST               0 ('omega_')
+             36 LOAD_CONST               1 ('')
+             38 PRECALL                  2
+             42 CALL                     2
+             52 LOAD_METHOD              0 (replace)
+             74 LOAD_CONST               2 ('_eV')
+             76 LOAD_CONST               1 ('')
+             78 PRECALL                  2
+             82 CALL                     2
+             92 LIST_APPEND              2
+             94 JUMP_BACKWARD           45 (to 6)
+        >>   96 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f28c2d0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 128>:
+              0 COPY_FREE_VARS           1
+
+128           2 RESUME                   0
+              4 BUILD_LIST               0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                10 (to 30)
+             10 STORE_FAST               1 (k)
+             12 LOAD_DEREF               2 (a)
+             14 LOAD_FAST                1 (k)
+             16 BINARY_SUBSCR
+             26 LIST_APPEND              2
+             28 JUMP_BACKWARD           11 (to 8)
+        >>   30 RETURN_VALUE
+
+Disassembly of <code object _load_so2_format at 0x59881d52e5a0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 158>:
+              0 MAKE_CELL                0 (a)
+
+158           2 RESUME                   0
+
+160           4 LOAD_GLOBAL              1 (NULL + np)
+             16 LOAD_ATTR                1 (array)
+             26 LOAD_CONST               1 (0.0)
+             28 LOAD_DEREF               0 (a)
+             30 LOAD_CONST               2 ('E_S1_eV')
+             32 BINARY_SUBSCR
+             42 LOAD_DEREF               0 (a)
+             44 LOAD_METHOD              2 (get)
+             66 LOAD_CONST               3 ('E_S2_eV')
+             68 LOAD_DEREF               0 (a)
+             70 LOAD_CONST               2 ('E_S1_eV')
+             72 BINARY_SUBSCR
+             82 LOAD_CONST               4 (0.5)
+             84 BINARY_OP                0 (+)
+             88 PRECALL                  2
+             92 CALL                     2
+            102 BUILD_LIST               3
+            104 PRECALL                  1
+            108 CALL                     1
+            118 STORE_FAST               1 (E)
+
+163         120 LOAD_CONST               3 ('E_S2_eV')
+            122 LOAD_DEREF               0 (a)
+            124 CONTAINS_OP              0
+            126 STORE_FAST               2 (has_s2)
+
+164         128 LOAD_FAST                2 (has_s2)
+            130 POP_JUMP_FORWARD_IF_FALSE    36 (to 204)
+            132 LOAD_GLOBAL              7 (NULL + abs)
+            144 LOAD_DEREF               0 (a)
+            146 LOAD_CONST               3 ('E_S2_eV')
+            148 BINARY_SUBSCR
+            158 LOAD_DEREF               0 (a)
+            160 LOAD_CONST               2 ('E_S1_eV')
+            162 BINARY_SUBSCR
+            172 BINARY_OP               10 (-)
+            176 PRECALL                  1
+            180 CALL                     1
+            190 LOAD_CONST               5 (0.01)
+            192 COMPARE_OP               4 (>)
+            198 POP_JUMP_FORWARD_IF_FALSE     2 (to 204)
+            200 LOAD_CONST               6 (3)
+            202 JUMP_FORWARD             1 (to 206)
+        >>  204 LOAD_CONST               7 (2)
+        >>  206 STORE_FAST               3 (n_states)
+
+165         208 LOAD_FAST                1 (E)
+            210 LOAD_CONST               8 (None)
+            212 LOAD_FAST                3 (n_states)
+            214 BUILD_SLICE              2
+            216 BINARY_SUBSCR
+            226 STORE_FAST               1 (E)
+
+166         228 LOAD_FAST                1 (E)
+            230 LOAD_FAST                1 (E)
+            232 LOAD_CONST               9 (0)
+            234 BINARY_SUBSCR
+            244 BINARY_OP               10 (-)
+            248 STORE_FAST               1 (E)
+
+168         250 LOAD_GLOBAL              9 (NULL + sorted)
+            262 LOAD_CONST              10 (<code object <listcomp> at 0x79a30f331a30, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 168>)
+            264 MAKE_FUNCTION            0
+            266 LOAD_DEREF               0 (a)
+            268 GET_ITER
+            270 PRECALL                  0
+            274 CALL                     0
+            284 PRECALL                  1
+            288 CALL                     1
+            298 STORE_FAST               4 (mode_keys)
+
+169         300 LOAD_CONST              11 (<code object <listcomp> at 0x79a30f3657d0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 169>)
+            302 MAKE_FUNCTION            0
+            304 LOAD_FAST                4 (mode_keys)
+            306 GET_ITER
+            308 PRECALL                  0
+            312 CALL                     0
+            322 STORE_FAST               5 (mode_names)
+
+170         324 LOAD_GLOBAL              1 (NULL + np)
+            336 LOAD_ATTR                1 (array)
+            346 LOAD_CLOSURE             0 (a)
+            348 BUILD_TUPLE              1
+            350 LOAD_CONST              12 (<code object <listcomp> at 0x79a30f28c3b0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 170>)
+            352 MAKE_FUNCTION            8 (closure)
+            354 LOAD_FAST                4 (mode_keys)
+            356 GET_ITER
+            358 PRECALL                  0
+            362 CALL                     0
+            372 PRECALL                  1
+            376 CALL                     1
+            386 STORE_FAST               6 (omegas)
+
+171         388 LOAD_GLOBAL             11 (NULL + len)
+            400 LOAD_FAST                6 (omegas)
+            402 PRECALL                  1
+            406 CALL                     1
+            416 STORE_FAST               7 (M)
+
+173         418 LOAD_GLOBAL              1 (NULL + np)
+            430 LOAD_ATTR                6 (zeros)
+            440 LOAD_FAST                3 (n_states)
+            442 LOAD_FAST                7 (M)
+            444 BUILD_TUPLE              2
+            446 PRECALL                  1
+            450 CALL                     1
+            460 STORE_FAST               8 (kappas)
+
+174         462 LOAD_GLOBAL              1 (NULL + np)
+            474 LOAD_ATTR                6 (zeros)
+            484 LOAD_FAST                3 (n_states)
+            486 LOAD_FAST                3 (n_states)
+            488 LOAD_FAST                7 (M)
+            490 BUILD_TUPLE              3
+            492 PRECALL                  1
+            496 CALL                     1
+            506 STORE_FAST               9 (lambdas)
+
+175         508 LOAD_GLOBAL              1 (NULL + np)
+            520 LOAD_ATTR                6 (zeros)
+            530 LOAD_FAST                3 (n_states)
+            532 LOAD_FAST                3 (n_states)
+            534 LOAD_FAST                7 (M)
+            536 BUILD_TUPLE              3
+            538 PRECALL                  1
+            542 CALL                     1
+            552 STORE_FAST              10 (gammas)
+
+177         554 LOAD_GLOBAL             15 (NULL + enumerate)
+            566 LOAD_FAST                5 (mode_names)
+            568 PRECALL                  1
+            572 CALL                     1
+            582 GET_ITER
+        >>  584 FOR_ITER                97 (to 780)
+            586 UNPACK_SEQUENCE          2
+            590 STORE_FAST              11 (j)
+            592 STORE_FAST              12 (mname)
+
+178         594 LOAD_GLOBAL             17 (NULL + range)
+            606 LOAD_FAST                3 (n_states)
+            608 PRECALL                  1
+            612 CALL                     1
+            622 GET_ITER
+        >>  624 FOR_ITER                35 (to 696)
+            626 STORE_FAST              13 (n)
+
+179         628 LOAD_DEREF               0 (a)
+            630 LOAD_METHOD              2 (get)
+            652 LOAD_CONST              13 ('kappa_S')
+            654 LOAD_FAST               13 (n)
+            656 FORMAT_VALUE             0
+            658 LOAD_CONST              14 ('_')
+            660 LOAD_FAST               12 (mname)
+            662 FORMAT_VALUE             0
+            664 BUILD_STRING             4
+            666 LOAD_CONST               1 (0.0)
+            668 PRECALL                  2
+            672 CALL                     2
+            682 LOAD_FAST                8 (kappas)
+            684 LOAD_FAST               13 (n)
+            686 LOAD_FAST               11 (j)
+            688 BUILD_TUPLE              2
+            690 STORE_SUBSCR
+            694 JUMP_BACKWARD           36 (to 624)
+
+180     >>  696 LOAD_DEREF               0 (a)
+            698 LOAD_METHOD              2 (get)
+            720 LOAD_CONST              15 ('lambda_')
+            722 LOAD_FAST               12 (mname)
+            724 FORMAT_VALUE             0
+            726 BUILD_STRING             2
+            728 LOAD_CONST               1 (0.0)
+            730 PRECALL                  2
+            734 CALL                     2
+            744 STORE_FAST              14 (lam)
+
+181         746 LOAD_FAST               14 (lam)
+            748 LOAD_FAST                9 (lambdas)
+            750 LOAD_CONST               9 (0)
+            752 LOAD_CONST              16 (1)
+            754 LOAD_FAST               11 (j)
+            756 BUILD_TUPLE              3
+            758 STORE_SUBSCR
+
+182         762 LOAD_FAST               14 (lam)
+            764 LOAD_FAST                9 (lambdas)
+            766 LOAD_CONST              16 (1)
+            768 LOAD_CONST               9 (0)
+            770 LOAD_FAST               11 (j)
+            772 BUILD_TUPLE              3
+            774 STORE_SUBSCR
+            778 JUMP_BACKWARD           98 (to 584)
+
+184     >>  780 LOAD_GLOBAL             19 (NULL + str)
+            792 LOAD_DEREF               0 (a)
+            794 LOAD_METHOD              2 (get)
+            816 LOAD_CONST              17 ('molecule')
+            818 LOAD_CONST              18 ('unknown')
+            820 PRECALL                  2
+            824 CALL                     2
+            834 PRECALL                  1
+            838 CALL                     1
+            848 STORE_FAST              15 (mol_name)
+
+186         850 LOAD_FAST               15 (mol_name)
+
+187         852 LOAD_FAST                3 (n_states)
+
+188         854 LOAD_FAST                7 (M)
+
+189         856 LOAD_FAST                5 (mode_names)
+
+190         858 LOAD_FAST                1 (E)
+
+191         860 LOAD_FAST                6 (omegas)
+
+192         862 LOAD_FAST                8 (kappas)
+
+193         864 LOAD_FAST                9 (lambdas)
+
+194         866 LOAD_FAST               10 (gammas)
+
+185         868 LOAD_CONST              19 (('molecule', 'n_states', 'n_modes', 'mode_names', 'E_states', 'omegas', 'kappas', 'lambdas', 'gammas'))
+            870 BUILD_CONST_KEY_MAP      9
+            872 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f331a30, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 168>:
+168           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                25 (to 58)
+              8 STORE_FAST               1 (k)
+             10 LOAD_FAST                1 (k)
+             12 LOAD_METHOD              0 (startswith)
+             34 LOAD_CONST               0 ('omega_')
+             36 PRECALL                  1
+             40 CALL                     1
+             50 POP_JUMP_BACKWARD_IF_FALSE    23 (to 6)
+             52 LOAD_FAST                1 (k)
+             54 LIST_APPEND              2
+             56 JUMP_BACKWARD           26 (to 6)
+        >>   58 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f3657d0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 169>:
+169           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                44 (to 96)
+              8 STORE_FAST               1 (k)
+             10 LOAD_FAST                1 (k)
+             12 LOAD_METHOD              0 (replace)
+             34 LOAD_CONST               0 ('omega_')
+             36 LOAD_CONST               1 ('')
+             38 PRECALL                  2
+             42 CALL                     2
+             52 LOAD_METHOD              0 (replace)
+             74 LOAD_CONST               2 ('_eV')
+             76 LOAD_CONST               1 ('')
+             78 PRECALL                  2
+             82 CALL                     2
+             92 LIST_APPEND              2
+             94 JUMP_BACKWARD           45 (to 6)
+        >>   96 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f28c3b0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 170>:
+              0 COPY_FREE_VARS           1
+
+170           2 RESUME                   0
+              4 BUILD_LIST               0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                10 (to 30)
+             10 STORE_FAST               1 (k)
+             12 LOAD_DEREF               2 (a)
+             14 LOAD_FAST                1 (k)
+             16 BINARY_SUBSCR
+             26 LIST_APPEND              2
+             28 JUMP_BACKWARD           11 (to 8)
+        >>   30 RETURN_VALUE
+
+Disassembly of <code object mol_to_theta at 0x59881d5337b0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 198>:
+              0 MAKE_CELL                6 (N)
+
+198           2 RESUME                   0
+
+203           4 LOAD_FAST                0 (mol)
+              6 LOAD_CONST               1 ('n_states')
+              8 BINARY_SUBSCR
+             18 STORE_DEREF              6 (N)
+
+204          20 LOAD_FAST                0 (mol)
+             22 LOAD_CONST               2 ('n_modes')
+             24 BINARY_SUBSCR
+             34 STORE_FAST               1 (M)
+
+205          36 LOAD_CLOSURE             6 (N)
+             38 BUILD_TUPLE              1
+             40 LOAD_CONST               3 (<code object <listcomp> at 0x79a30f332430, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 205>)
+             42 MAKE_FUNCTION            8 (closure)
+             44 LOAD_GLOBAL              1 (NULL + range)
+             56 LOAD_DEREF               6 (N)
+             58 PRECALL                  1
+             62 CALL                     1
+             72 GET_ITER
+             74 PRECALL                  0
+             78 CALL                     0
+             88 STORE_FAST               2 (pairs)
+
+207          90 BUILD_LIST               0
+             92 STORE_FAST               3 (theta)
+
+208          94 LOAD_FAST                3 (theta)
+             96 LOAD_METHOD              1 (extend)
+            118 LOAD_FAST                0 (mol)
+            120 LOAD_CONST               4 ('E_states')
+            122 BINARY_SUBSCR
+            132 LOAD_METHOD              2 (tolist)
+            154 PRECALL                  0
+            158 CALL                     0
+            168 PRECALL                  1
+            172 CALL                     1
+            182 POP_TOP
+
+209         184 LOAD_FAST                3 (theta)
+            186 LOAD_METHOD              1 (extend)
+            208 LOAD_FAST                0 (mol)
+            210 LOAD_CONST               5 ('omegas')
+            212 BINARY_SUBSCR
+            222 LOAD_METHOD              2 (tolist)
+            244 PRECALL                  0
+            248 CALL                     0
+            258 PRECALL                  1
+            262 CALL                     1
+            272 POP_TOP
+
+210         274 LOAD_GLOBAL              1 (NULL + range)
+            286 LOAD_DEREF               6 (N)
+            288 PRECALL                  1
+            292 CALL                     1
+            302 GET_ITER
+        >>  304 FOR_ITER                53 (to 412)
+            306 STORE_FAST               4 (n)
+
+211         308 LOAD_FAST                3 (theta)
+            310 LOAD_METHOD              1 (extend)
+            332 LOAD_FAST                0 (mol)
+            334 LOAD_CONST               6 ('kappas')
+            336 BINARY_SUBSCR
+            346 LOAD_FAST                4 (n)
+            348 BINARY_SUBSCR
+            358 LOAD_METHOD              2 (tolist)
+            380 PRECALL                  0
+            384 CALL                     0
+            394 PRECALL                  1
+            398 CALL                     1
+            408 POP_TOP
+            410 JUMP_BACKWARD           54 (to 304)
+
+212     >>  412 LOAD_FAST                2 (pairs)
+            414 GET_ITER
+        >>  416 FOR_ITER                58 (to 534)
+            418 UNPACK_SEQUENCE          2
+            422 STORE_FAST               4 (n)
+            424 STORE_FAST               5 (m)
+
+213         426 LOAD_FAST                3 (theta)
+            428 LOAD_METHOD              1 (extend)
+            450 LOAD_FAST                0 (mol)
+            452 LOAD_CONST               7 ('lambdas')
+            454 BINARY_SUBSCR
+            464 LOAD_FAST                4 (n)
+            466 LOAD_FAST                5 (m)
+            468 BUILD_TUPLE              2
+            470 BINARY_SUBSCR
+            480 LOAD_METHOD              2 (tolist)
+            502 PRECALL                  0
+            506 CALL                     0
+            516 PRECALL                  1
+            520 CALL                     1
+            530 POP_TOP
+            532 JUMP_BACKWARD           59 (to 416)
+
+214     >>  534 LOAD_FAST                2 (pairs)
+            536 GET_ITER
+        >>  538 FOR_ITER                58 (to 656)
+            540 UNPACK_SEQUENCE          2
+            544 STORE_FAST               4 (n)
+            546 STORE_FAST               5 (m)
+
+215         548 LOAD_FAST                3 (theta)
+            550 LOAD_METHOD              1 (extend)
+            572 LOAD_FAST                0 (mol)
+            574 LOAD_CONST               8 ('gammas')
+            576 BINARY_SUBSCR
+            586 LOAD_FAST                4 (n)
+            588 LOAD_FAST                5 (m)
+            590 BUILD_TUPLE              2
+            592 BINARY_SUBSCR
+            602 LOAD_METHOD              2 (tolist)
+            624 PRECALL                  0
+            628 CALL                     0
+            638 PRECALL                  1
+            642 CALL                     1
+            652 POP_TOP
+            654 JUMP_BACKWARD           59 (to 538)
+
+216     >>  656 LOAD_GLOBAL              7 (NULL + np)
+            668 LOAD_ATTR                4 (array)
+            678 LOAD_FAST                3 (theta)
+            680 PRECALL                  1
+            684 CALL                     1
+            694 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f332430, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 205>:
+              0 COPY_FREE_VARS           1
+
+205           2 RESUME                   0
+              4 BUILD_LIST               0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                28 (to 66)
+             10 STORE_FAST               1 (i)
+             12 LOAD_GLOBAL              1 (NULL + range)
+             24 LOAD_FAST                1 (i)
+             26 LOAD_CONST               0 (1)
+             28 BINARY_OP                0 (+)
+             32 LOAD_DEREF               3 (N)
+             34 PRECALL                  2
+             38 CALL                     2
+             48 GET_ITER
+        >>   50 FOR_ITER                 6 (to 64)
+             52 STORE_FAST               2 (j)
+             54 LOAD_FAST                1 (i)
+             56 LOAD_FAST                2 (j)
+             58 BUILD_TUPLE              2
+             60 LIST_APPEND              3
+             62 JUMP_BACKWARD            7 (to 50)
+        >>   64 JUMP_BACKWARD           29 (to 8)
+        >>   66 RETURN_VALUE
+
+Disassembly of <code object theta_to_mol at 0x59881d529df0, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 219>:
+              0 MAKE_CELL                1 (N)
+
+219           2 RESUME                   0
+
+221           4 LOAD_CLOSURE             1 (N)
+              6 BUILD_TUPLE              1
+              8 LOAD_CONST               1 (<code object <listcomp> at 0x79a30f331b30, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 221>)
+             10 MAKE_FUNCTION            8 (closure)
+             12 LOAD_GLOBAL              1 (NULL + range)
+             24 LOAD_DEREF               1 (N)
+             26 PRECALL                  1
+             30 CALL                     1
+             40 GET_ITER
+             42 PRECALL                  0
+             46 CALL                     0
+             56 STORE_FAST               3 (pairs)
+
+222          58 LOAD_GLOBAL              3 (NULL + len)
+             70 LOAD_FAST                3 (pairs)
+             72 PRECALL                  1
+             76 CALL                     1
+             86 STORE_FAST               4 (n_pairs)
+
+223          88 LOAD_CONST               2 (0)
+             90 STORE_FAST               5 (idx)
+
+225          92 LOAD_FAST                0 (theta)
+             94 LOAD_FAST                5 (idx)
+             96 LOAD_FAST                5 (idx)
+             98 LOAD_DEREF               1 (N)
+            100 BINARY_OP                0 (+)
+            104 BUILD_SLICE              2
+            106 BINARY_SUBSCR
+            116 STORE_FAST               6 (E_states)
+            118 LOAD_FAST                5 (idx)
+            120 LOAD_DEREF               1 (N)
+            122 BINARY_OP               13 (+=)
+            126 STORE_FAST               5 (idx)
+
+226         128 LOAD_FAST                0 (theta)
+            130 LOAD_FAST                5 (idx)
+            132 LOAD_FAST                5 (idx)
+            134 LOAD_FAST                2 (M)
+            136 BINARY_OP                0 (+)
+            140 BUILD_SLICE              2
+            142 BINARY_SUBSCR
+            152 STORE_FAST               7 (omegas)
+            154 LOAD_FAST                5 (idx)
+            156 LOAD_FAST                2 (M)
+            158 BINARY_OP               13 (+=)
+            162 STORE_FAST               5 (idx)
+
+228         164 LOAD_GLOBAL              5 (NULL + np)
+            176 LOAD_ATTR                3 (zeros)
+            186 LOAD_DEREF               1 (N)
+            188 LOAD_FAST                2 (M)
+            190 BUILD_TUPLE              2
+            192 PRECALL                  1
+            196 CALL                     1
+            206 STORE_FAST               8 (kappas)
+
+229         208 LOAD_GLOBAL              1 (NULL + range)
+            220 LOAD_DEREF               1 (N)
+            222 PRECALL                  1
+            226 CALL                     1
+            236 GET_ITER
+        >>  238 FOR_ITER                23 (to 286)
+            240 STORE_FAST               9 (n)
+
+230         242 LOAD_FAST                0 (theta)
+            244 LOAD_FAST                5 (idx)
+            246 LOAD_FAST                5 (idx)
+            248 LOAD_FAST                2 (M)
+            250 BINARY_OP                0 (+)
+            254 BUILD_SLICE              2
+            256 BINARY_SUBSCR
+            266 LOAD_FAST                8 (kappas)
+            268 LOAD_FAST                9 (n)
+            270 STORE_SUBSCR
+            274 LOAD_FAST                5 (idx)
+            276 LOAD_FAST                2 (M)
+            278 BINARY_OP               13 (+=)
+            282 STORE_FAST               5 (idx)
+            284 JUMP_BACKWARD           24 (to 238)
+
+232     >>  286 LOAD_GLOBAL              5 (NULL + np)
+            298 LOAD_ATTR                3 (zeros)
+            308 LOAD_DEREF               1 (N)
+            310 LOAD_DEREF               1 (N)
+            312 LOAD_FAST                2 (M)
+            314 BUILD_TUPLE              3
+            316 PRECALL                  1
+            320 CALL                     1
+            330 STORE_FAST              10 (lambdas)
+
+233         332 LOAD_FAST                3 (pairs)
+            334 GET_ITER
+        >>  336 FOR_ITER                46 (to 430)
+            338 UNPACK_SEQUENCE          2
+            342 STORE_FAST               9 (n)
+            344 STORE_FAST              11 (m)
+
+234         346 LOAD_FAST                0 (theta)
+            348 LOAD_FAST                5 (idx)
+            350 LOAD_FAST                5 (idx)
+            352 LOAD_FAST                2 (M)
+            354 BINARY_OP                0 (+)
+            358 BUILD_SLICE              2
+            360 BINARY_SUBSCR
+            370 LOAD_FAST               10 (lambdas)
+            372 LOAD_FAST                9 (n)
+            374 LOAD_FAST               11 (m)
+            376 BUILD_TUPLE              2
+            378 STORE_SUBSCR
+
+235         382 LOAD_FAST                0 (theta)
+            384 LOAD_FAST                5 (idx)
+            386 LOAD_FAST                5 (idx)
+            388 LOAD_FAST                2 (M)
+            390 BINARY_OP                0 (+)
+            394 BUILD_SLICE              2
+            396 BINARY_SUBSCR
+            406 LOAD_FAST               10 (lambdas)
+            408 LOAD_FAST               11 (m)
+            410 LOAD_FAST                9 (n)
+            412 BUILD_TUPLE              2
+            414 STORE_SUBSCR
+
+236         418 LOAD_FAST                5 (idx)
+            420 LOAD_FAST                2 (M)
+            422 BINARY_OP               13 (+=)
+            426 STORE_FAST               5 (idx)
+            428 JUMP_BACKWARD           47 (to 336)
+
+238     >>  430 LOAD_GLOBAL              5 (NULL + np)
+            442 LOAD_ATTR                3 (zeros)
+            452 LOAD_DEREF               1 (N)
+            454 LOAD_DEREF               1 (N)
+            456 LOAD_FAST                2 (M)
+            458 BUILD_TUPLE              3
+            460 PRECALL                  1
+            464 CALL                     1
+            474 STORE_FAST              12 (gammas)
+
+239         476 LOAD_FAST                3 (pairs)
+            478 GET_ITER
+        >>  480 FOR_ITER                46 (to 574)
+            482 UNPACK_SEQUENCE          2
+            486 STORE_FAST               9 (n)
+            488 STORE_FAST              11 (m)
+
+240         490 LOAD_FAST                0 (theta)
+            492 LOAD_FAST                5 (idx)
+            494 LOAD_FAST                5 (idx)
+            496 LOAD_FAST                2 (M)
+            498 BINARY_OP                0 (+)
+            502 BUILD_SLICE              2
+            504 BINARY_SUBSCR
+            514 LOAD_FAST               12 (gammas)
+            516 LOAD_FAST                9 (n)
+            518 LOAD_FAST               11 (m)
+            520 BUILD_TUPLE              2
+            522 STORE_SUBSCR
+
+241         526 LOAD_FAST                0 (theta)
+            528 LOAD_FAST                5 (idx)
+            530 LOAD_FAST                5 (idx)
+            532 LOAD_FAST                2 (M)
+            534 BINARY_OP                0 (+)
+            538 BUILD_SLICE              2
+            540 BINARY_SUBSCR
+            550 LOAD_FAST               12 (gammas)
+            552 LOAD_FAST               11 (m)
+            554 LOAD_FAST                9 (n)
+            556 BUILD_TUPLE              2
+            558 STORE_SUBSCR
+
+242         562 LOAD_FAST                5 (idx)
+            564 LOAD_FAST                2 (M)
+            566 BINARY_OP               13 (+=)
+            570 STORE_FAST               5 (idx)
+            572 JUMP_BACKWARD           47 (to 480)
+
+245     >>  574 LOAD_DEREF               1 (N)
+            576 LOAD_FAST                2 (M)
+
+246         578 LOAD_FAST                6 (E_states)
+            580 LOAD_FAST                7 (omegas)
+
+247         582 LOAD_FAST                8 (kappas)
+            584 LOAD_FAST               10 (lambdas)
+            586 LOAD_FAST               12 (gammas)
+
+244         588 LOAD_CONST               3 (('n_states', 'n_modes', 'E_states', 'omegas', 'kappas', 'lambdas', 'gammas'))
+            590 BUILD_CONST_KEY_MAP      7
+            592 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f331b30, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 221>:
+              0 COPY_FREE_VARS           1
+
+221           2 RESUME                   0
+              4 BUILD_LIST               0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                28 (to 66)
+             10 STORE_FAST               1 (i)
+             12 LOAD_GLOBAL              1 (NULL + range)
+             24 LOAD_FAST                1 (i)
+             26 LOAD_CONST               0 (1)
+             28 BINARY_OP                0 (+)
+             32 LOAD_DEREF               3 (N)
+             34 PRECALL                  2
+             38 CALL                     2
+             48 GET_ITER
+        >>   50 FOR_ITER                 6 (to 64)
+             52 STORE_FAST               2 (j)
+             54 LOAD_FAST                1 (i)
+             56 LOAD_FAST                2 (j)
+             58 BUILD_TUPLE              2
+             60 LIST_APPEND              3
+             62 JUMP_BACKWARD            7 (to 50)
+        >>   64 JUMP_BACKWARD           29 (to 8)
+        >>   66 RETURN_VALUE
+
+Disassembly of <code object build_H_KDC at 0x59881d519c30, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 253>:
+253           0 RESUME                   0
+
+255           2 LOAD_GLOBAL              1 (NULL + np)
+             14 LOAD_ATTR                1 (array)
+             24 LOAD_FAST                3 (params)
+             26 LOAD_CONST               1 ('E_S1_eV')
+             28 BINARY_SUBSCR
+             38 LOAD_FAST                3 (params)
+             40 LOAD_CONST               2 ('E_S2_eV')
+             42 BINARY_SUBSCR
+             52 BUILD_LIST               2
+             54 PRECALL                  1
+             58 CALL                     1
+             68 STORE_FAST               4 (E)
+
+256          70 LOAD_FAST                4 (E)
+             72 LOAD_FAST                4 (E)
+             74 LOAD_CONST               3 (0)
+             76 BINARY_SUBSCR
+             86 BINARY_OP               23 (-=)
+             90 STORE_FAST               4 (E)
+
+257          92 LOAD_GLOBAL              1 (NULL + np)
+            104 LOAD_ATTR                1 (array)
+            114 LOAD_FAST                3 (params)
+            116 LOAD_CONST               4 ('omega_nu6a_eV')
+            118 BINARY_SUBSCR
+            128 LOAD_FAST                3 (params)
+            130 LOAD_CONST               5 ('omega_nu1_eV')
+            132 BINARY_SUBSCR
+
+258         142 LOAD_FAST                3 (params)
+            144 LOAD_CONST               6 ('omega_nu10a_eV')
+            146 BINARY_SUBSCR
+
+257         156 BUILD_LIST               3
+            158 PRECALL                  1
+            162 CALL                     1
+            172 STORE_FAST               5 (omegas)
+
+259         174 LOAD_GLOBAL              1 (NULL + np)
+            186 LOAD_ATTR                1 (array)
+
+260         196 LOAD_FAST                3 (params)
+            198 LOAD_METHOD              2 (get)
+            220 LOAD_CONST               7 ('kappa_S1_nu6a')
+            222 LOAD_CONST               3 (0)
+            224 PRECALL                  2
+            228 CALL                     2
+            238 LOAD_FAST                3 (params)
+            240 LOAD_METHOD              2 (get)
+            262 LOAD_CONST               8 ('kappa_S1_nu1')
+            264 LOAD_CONST               3 (0)
+            266 PRECALL                  2
+            270 CALL                     2
+            280 LOAD_CONST               3 (0)
+            282 BUILD_LIST               3
+
+261         284 LOAD_FAST                3 (params)
+            286 LOAD_METHOD              2 (get)
+            308 LOAD_CONST               9 ('kappa_S2_nu6a')
+            310 LOAD_CONST               3 (0)
+            312 PRECALL                  2
+            316 CALL                     2
+            326 LOAD_FAST                3 (params)
+            328 LOAD_METHOD              2 (get)
+            350 LOAD_CONST              10 ('kappa_S2_nu1')
+            352 LOAD_CONST               3 (0)
+            354 PRECALL                  2
+            358 CALL                     2
+            368 LOAD_CONST               3 (0)
+            370 BUILD_LIST               3
+
+259         372 BUILD_LIST               2
+            374 PRECALL                  1
+            378 CALL                     1
+            388 STORE_FAST               6 (kappas)
+
+263         390 LOAD_GLOBAL              1 (NULL + np)
+            402 LOAD_ATTR                3 (zeros)
+            412 LOAD_CONST              11 ((2, 2, 3))
+            414 PRECALL                  1
+            418 CALL                     1
+            428 STORE_FAST               7 (lambdas)
+
+264         430 LOAD_FAST                3 (params)
+            432 LOAD_METHOD              2 (get)
+            454 LOAD_CONST              12 ('lambda_nu10a')
+            456 LOAD_CONST               3 (0)
+            458 PRECALL                  2
+            462 CALL                     2
+            472 COPY                     1
+            474 LOAD_FAST                7 (lambdas)
+            476 LOAD_CONST              13 ((0, 1, 2))
+            478 STORE_SUBSCR
+            482 LOAD_FAST                7 (lambdas)
+            484 LOAD_CONST              14 ((1, 0, 2))
+            486 STORE_SUBSCR
+
+265         490 LOAD_GLOBAL              1 (NULL + np)
+            502 LOAD_ATTR                3 (zeros)
+            512 LOAD_CONST              11 ((2, 2, 3))
+            514 PRECALL                  1
+            518 CALL                     1
+            528 STORE_FAST               8 (gammas)
+
+266         530 LOAD_FAST                3 (params)
+            532 LOAD_METHOD              2 (get)
+            554 LOAD_CONST              15 ('gamma_nu10a')
+            556 LOAD_CONST               3 (0)
+            558 PRECALL                  2
+            562 CALL                     2
+            572 COPY                     1
+            574 LOAD_FAST                8 (gammas)
+            576 LOAD_CONST              13 ((0, 1, 2))
+            578 STORE_SUBSCR
+            582 LOAD_FAST                8 (gammas)
+            584 LOAD_CONST              14 ((1, 0, 2))
+            586 STORE_SUBSCR
+
+267         590 LOAD_GLOBAL              1 (NULL + np)
+            602 LOAD_ATTR                1 (array)
+            612 LOAD_FAST                0 (Q_nu6a)
+            614 LOAD_FAST                1 (Q_nu1)
+            616 LOAD_FAST                2 (Q_nu10a)
+            618 BUILD_LIST               3
+            620 PRECALL                  1
+            624 CALL                     1
+            634 STORE_FAST               9 (Q)
+
+268         636 LOAD_GLOBAL              9 (NULL + build_H_KDC_general)
+            648 LOAD_FAST                4 (E)
+            650 LOAD_FAST                5 (omegas)
+            652 LOAD_FAST                6 (kappas)
+            654 LOAD_FAST                7 (lambdas)
+            656 LOAD_FAST                8 (gammas)
+            658 LOAD_FAST                9 (Q)
+            660 PRECALL                  6
+            664 CALL                     6
+            674 RETURN_VALUE
+
+Disassembly of <code object build_H_KDC_from_theta at 0x59881d52ff40, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 271>:
+271           0 RESUME                   0
+
+273           2 LOAD_GLOBAL              1 (NULL + np)
+             14 LOAD_ATTR                1 (array)
+             24 LOAD_FAST                0 (theta)
+             26 LOAD_CONST               1 (0)
+             28 BINARY_SUBSCR
+             38 LOAD_FAST                0 (theta)
+             40 LOAD_CONST               2 (1)
+             42 BINARY_SUBSCR
+             52 BUILD_LIST               2
+             54 PRECALL                  1
+             58 CALL                     1
+             68 STORE_FAST               4 (E)
+             70 LOAD_FAST                4 (E)
+             72 LOAD_FAST                4 (E)
+             74 LOAD_CONST               1 (0)
+             76 BINARY_SUBSCR
+             86 BINARY_OP               23 (-=)
+             90 STORE_FAST               4 (E)
+
+274          92 LOAD_GLOBAL              1 (NULL + np)
+            104 LOAD_ATTR                1 (array)
+            114 BUILD_LIST               0
+            116 LOAD_CONST               3 ((0.075591928944, 0.126807611616, 0.116370886464))
+            118 LIST_EXTEND              1
+            120 PRECALL                  1
+            124 CALL                     1
+            134 STORE_FAST               5 (omegas)
+
+275         136 LOAD_GLOBAL              1 (NULL + np)
+            148 LOAD_ATTR                1 (array)
+            158 LOAD_FAST                0 (theta)
+            160 LOAD_CONST               4 (2)
+            162 BINARY_SUBSCR
+            172 LOAD_FAST                0 (theta)
+            174 LOAD_CONST               5 (4)
+            176 BINARY_SUBSCR
+            186 LOAD_CONST               6 (0.0)
+            188 BUILD_LIST               3
+            190 LOAD_FAST                0 (theta)
+            192 LOAD_CONST               7 (3)
+            194 BINARY_SUBSCR
+            204 LOAD_FAST                0 (theta)
+            206 LOAD_CONST               8 (5)
+            208 BINARY_SUBSCR
+            218 LOAD_CONST               6 (0.0)
+            220 BUILD_LIST               3
+            222 BUILD_LIST               2
+            224 PRECALL                  1
+            228 CALL                     1
+            238 STORE_FAST               6 (kappas)
+
+276         240 LOAD_GLOBAL              1 (NULL + np)
+            252 LOAD_ATTR                2 (zeros)
+            262 LOAD_CONST               9 ((2, 2, 3))
+            264 PRECALL                  1
+            268 CALL                     1
+            278 STORE_FAST               7 (lambdas)
+            280 LOAD_FAST                0 (theta)
+            282 LOAD_CONST              10 (6)
+            284 BINARY_SUBSCR
+            294 COPY                     1
+            296 LOAD_FAST                7 (lambdas)
+            298 LOAD_CONST              11 ((0, 1, 2))
+            300 STORE_SUBSCR
+            304 LOAD_FAST                7 (lambdas)
+            306 LOAD_CONST              12 ((1, 0, 2))
+            308 STORE_SUBSCR
+
+277         312 LOAD_GLOBAL              1 (NULL + np)
+            324 LOAD_ATTR                2 (zeros)
+            334 LOAD_CONST               9 ((2, 2, 3))
+            336 PRECALL                  1
+            340 CALL                     1
+            350 STORE_FAST               8 (gammas)
+            352 LOAD_FAST                0 (theta)
+            354 LOAD_CONST              13 (7)
+            356 BINARY_SUBSCR
+            366 COPY                     1
+            368 LOAD_FAST                8 (gammas)
+            370 LOAD_CONST              11 ((0, 1, 2))
+            372 STORE_SUBSCR
+            376 LOAD_FAST                8 (gammas)
+            378 LOAD_CONST              12 ((1, 0, 2))
+            380 STORE_SUBSCR
+
+278         384 LOAD_GLOBAL              1 (NULL + np)
+            396 LOAD_ATTR                1 (array)
+            406 LOAD_FAST                1 (Q_nu6a)
+            408 LOAD_FAST                2 (Q_nu1)
+            410 LOAD_FAST                3 (Q_nu10a)
+            412 BUILD_LIST               3
+            414 PRECALL                  1
+            418 CALL                     1
+            428 STORE_FAST               9 (Q)
+
+279         430 LOAD_GLOBAL              7 (NULL + build_H_KDC_general)
+            442 LOAD_FAST                4 (E)
+            444 LOAD_FAST                5 (omegas)
+            446 LOAD_FAST                6 (kappas)
+            448 LOAD_FAST                7 (lambdas)
+            450 LOAD_FAST                8 (gammas)
+            452 LOAD_FAST                9 (Q)
+            454 PRECALL                  6
+            458 CALL                     6
+            468 RETURN_VALUE
+
+Disassembly of <code object theta_from_params at 0x79a30f3dcc90, file "/home/wordson22/projects/HELIOS/core/hamiltonian.py", line 282>:
+282           0 RESUME                   0
+
+284           2 LOAD_GLOBAL              1 (NULL + np)
+             14 LOAD_ATTR                1 (array)
+
+285          24 LOAD_FAST                0 (params)
+             26 LOAD_CONST               1 ('E_S1_eV')
+             28 BINARY_SUBSCR
+             38 LOAD_FAST                0 (params)
+             40 LOAD_CONST               2 ('E_S2_eV')
+             42 BINARY_SUBSCR
+
+286          52 LOAD_FAST                0 (params)
+             54 LOAD_CONST               3 ('kappa_S1_nu6a')
+             56 BINARY_SUBSCR
+             66 LOAD_FAST                0 (params)
+             68 LOAD_CONST               4 ('kappa_S2_nu6a')
+             70 BINARY_SUBSCR
+
+287          80 LOAD_FAST                0 (params)
+             82 LOAD_CONST               5 ('kappa_S1_nu1')
+             84 BINARY_SUBSCR
+             94 LOAD_FAST                0 (params)
+             96 LOAD_CONST               6 ('kappa_S2_nu1')
+             98 BINARY_SUBSCR
+
+288         108 LOAD_FAST                0 (params)
+            110 LOAD_CONST               7 ('lambda_nu10a')
+            112 BINARY_SUBSCR
+            122 LOAD_FAST                0 (params)
+            124 LOAD_CONST               8 ('gamma_nu10a')
+            126 BINARY_SUBSCR
+
+284         136 BUILD_LIST               8
+            138 PRECALL                  1
+            142 CALL                     1
+            152 RETURN_VALUE

@@ -1,0 +1,2 @@
+grid 80^3 dt 0.025 setup 21 s, maxrss 881 MB
+  t=  0.950 fs  P1B1=0.97792 P1A2=0.02197 Y=0.00012 norm-1=3.1e-15  wall 81 s

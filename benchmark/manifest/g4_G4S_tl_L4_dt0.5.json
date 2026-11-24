@@ -1,0 +1,85 @@
+{
+ "script": "scripts/g4/runs.py tl",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 4,
+ "nbasis": [
+  58,
+  58,
+  38
+ ],
+ "dim": 511328,
+ "step": 0.5,
+ "dt_out": 1.0,
+ "T_F": 100.0,
+ "params": [
+  "eps_1A1",
+  "eps_1B1",
+  "eps_1A2",
+  "eps_1B2",
+  "kappa_1A1_mode7",
+  "kappa_1B1_mode7",
+  "kappa_1A2_mode7",
+  "kappa_1B2_mode7",
+  "kappa_1A1_mode8",
+  "kappa_1B1_mode8",
+  "kappa_1A2_mode8",
+  "kappa_1B2_mode8",
+  "lambda_1A1_1B2_mode9",
+  "lambda_1B1_1A2_mode9"
+ ],
+ "theta_star": [
+  0.0,
+  4.226684322435169,
+  4.595058714084891,
+  8.403897710649845,
+  -0.017640842378020778,
+  0.028991283020330615,
+  -0.21573050958882506,
+  -0.13062172894113275,
+  -0.0249083505710524,
+  0.29438638210214546,
+  0.44453609026884405,
+  0.46366297366114406,
+  0.4514913205933167,
+  -0.15127054516617053
+ ],
+ "bounds": [
+  -0.476562776345658,
+  33.312878540959154
+ ],
+ "info": {
+  "cheb_terms_tl": 43,
+  "R": 12.833799568846569,
+  "Emin": -0.476562776345658,
+  "Emax": 33.312878540959154,
+  "max_norm_dev": 1.1790568521519162e-13
+ },
+ "wall_s_this_process": 13751.209025621414,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_tl_L4_dt0.5.npz",
+ "maxrss_MB": 794.56640625,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_tl_L4_dt0.5.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 7,
+  "resumes": [],
+  "first_started_at": "2026-11-24 13:29:23"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "b1b5d9e779617a20fdf7935af15c92f03df43578",
+ "git_worktree_clean": false
+}

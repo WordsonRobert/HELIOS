@@ -1,0 +1,96 @@
+launch 1 04:17:51
+G4S TL L1 (28, 28, 18) dim 56448 step 1.0 bounds [-0.23892271070884377, 21.193235193481584] setup 1 s
+pid 49870
+49873
+  t=  27.000 fs  P=[0.0, 0.30893, 0.69107, 0.0]  wall 63 s
+exit 1
+  t=  60.000 fs  P=[0.0, 0.1901, 0.8099, 0.0]  wall 123 s
+SIGKILL python pid 49873 at 04:20:53; latest checkpoint at step 80
+launch 2 (resume, identical command) 04:20:53
+G4S TL L1 (28, 28, 18) dim 56448 step 1.0 bounds [-0.23892271070884377, 21.193235193481584] (saved at launch) setup 0 s
+RESUME from checkpoint /media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_tl_L1_dt1.0_CKPTPROOF.npz
+{
+ "script": "scripts/g4/runs.py tl",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 1,
+ "nbasis": [
+  28,
+  28,
+  18
+ ],
+ "dim": 56448,
+ "step": 1.0,
+ "dt_out": 1.0,
+ "T_F": 100.0,
+ "params": [
+  "eps_1A1",
+  "eps_1B1",
+  "eps_1A2",
+  "eps_1B2",
+  "kappa_1A1_mode7",
+  "kappa_1B1_mode7",
+  "kappa_1A2_mode7",
+  "kappa_1B2_mode7",
+  "kappa_1A1_mode8",
+  "kappa_1B1_mode8",
+  "kappa_1A2_mode8",
+  "kappa_1B2_mode8",
+  "lambda_1A1_1B2_mode9",
+  "lambda_1B1_1A2_mode9"
+ ],
+ "theta_star": [
+  0.0,
+  4.226684322435169,
+  4.595058714084891,
+  8.403897710649845,
+  -0.017640842378020778,
+  0.028991283020330615,
+  -0.21573050958882506,
+  -0.13062172894113275,
+  -0.0249083505710524,
+  0.29438638210214546,
+  0.44453609026884405,
+  0.46366297366114406,
+  0.4514913205933167,
+  -0.15127054516617053
+ ],
+ "bounds": [
+  -0.23892271070884377,
+  21.193235193481584
+ ],
+ "info": {
+  "cheb_terms_tl": 49,
+  "R": 16.280589920815554,
+  "Emin": -0.23892271070884377,
+  "Emax": 21.193235193481584,
+  "max_norm_dev": 3.042011087472929e-14
+ },
+ "wall_s_this_process": 34.095622301101685,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_tl_L1_dt1.0_CKPTPROOF.npz",
+ "maxrss_MB": 152.91796875,
+ "source_sha256": "ec73c2cab6a3f69b310810fbb60a4886bfeff75340c74ef821cbae9bbdc5fbe7",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_tl_L1_dt1.0_CKPTPROOF.npz",
+  "every_s": 1800.0,
+  "every_steps": 10,
+  "saves": 1,
+  "resumes": [
+   {
+    "from_step": 80,
+    "checkpoint_saved_at": "2026-11-24 04:20:37",
+    "resumed_at": "2026-11-24 04:20:53"
+   }
+  ],
+  "first_started_at": "2026-11-24 04:18:15"
+ },
+ "resumed": true,
+ "git_commit": "dbb1200666c9797777c3349389c4a26bb9d06873",
+ "git_worktree_clean": false
+}
+exit 0

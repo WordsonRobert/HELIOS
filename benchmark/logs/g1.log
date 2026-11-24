@@ -1,0 +1,69 @@
+hbar = 0.6582119569509067 eV fs (from exact SI h and e)
+
+== G1.1 root cause: old electronic-only path vs reference, model M1
+  old core/propagator.propagate_kdc defaults (t_end, dt, Q_nu6a, Q_nu1, Q_nu10a) = ['200.0', '0.5', '0.0', '0.0', '0.0']
+  [PASS] G1.1a_old_path_frozen_maxdev: 4.441e-16  (bar 1e-12)
+  [PASS] G1.1b_reference_M1_max_PS1: 7.694e-01  (bar 0.01)
+  stored data_gen/pyrazine/training_data.h5: provenance='electronic-only propagation | 2026-05-30T12:02:13.291753' maxdev={'pops_state_0': 0.0, 'pops_state_1': 4.5075054799781356e-14, 'pops_superposition_top2': 2.2593038551121936e-14}
+  stored data_gen/butatriene_cation/training_data.h5: provenance='electronic-only propagation | 2026-05-30T12:02:13.297092' maxdev={'pops_state_0': 0.0, 'pops_state_1': 1.7763568394002505e-15, 'pops_superposition_top2': 3.1086244689504383e-15}
+  stored data_gen/so2/training_data.h5: provenance='electronic-only propagation | 2026-05-30T12:02:13.302264' maxdev={'pops_state_0': 0.0, 'pops_state_1': 2.398081733190338e-14, 'pops_superposition_top2': 1.2545520178264269e-14}
+  stored data_gen/pyrazine/pyrazine_training_data.h5: provenance='Stage 3: ab initio KDC wavepacket trajectories' maxdev={'S1': 0.10878078160054934, 'S2': 0.12146228721997245, 'sup': 0.12146228721997245}
+  info: {'old_defaults': ['200.0', '0.5', '0.0', '0.0', '0.0'], 'old_fixedQ10a_1_min_PS2': 0.5000191850182814, 'old_wavepacket3d_M1_max_PS1': 0.7690288177281026, 'old_wavepacket3d_vs_ref_maxdiff_PS1': 0.004173639013193564}
+
+== G1.2 reference convergence
+  [PASS] G1.2a_eig_vs_expm_max_amplitude_diff: 1.956e-13  (bar 1e-10)
+  M2:  n   dim   max|P_n - P_prev|   max|P_n - P_largest|   s
+        8     16           nan     4.563e-01  0.0
+       16     32     4.564e-01     1.671e-03  0.0
+       24     48     1.671e-03     1.172e-06  0.0
+       32     64     1.172e-06     3.355e-11  0.01
+       48     96     3.356e-11     2.304e-14  0.01
+       64    128     2.304e-14     0.000e+00  0.01
+  M3:  n   dim   max|P_n - P_prev|   max|P_n - P_largest|   s
+        6    432           nan     1.500e-01  0.04
+       10   2000     1.384e-01     2.536e-02  1.45
+       14   5488     2.527e-02     2.102e-03  0.45
+       18  11664     2.168e-03     1.181e-04  1.05
+       22  21296     1.180e-04     1.904e-06  2.03
+       26  35152     1.904e-06     0.000e+00  3.64
+  M3 beyond registration (not scored): n=30 vs n=26 max|dP| = 1.233e-08
+  [PASS] G1.2b_M2_two_largest: 2.304e-14  (bar 1e-08)
+  [FAIL] G1.2c_M3_two_largest: 1.904e-06  (bar 1e-06)
+
+== G1.3 independent split-operator
+  M2: grid study (dt=0.005) {'64': 1.8971991633254248e-07, '128': 1.8972023579921782e-07, '256': 1.8971957382873939e-07}
+  M2: dt study (N=256) {'0.02': 3.0354849000491235e-06, '0.01': 7.588702933825076e-07, '0.005': 1.8971957382873939e-07}
+  M2: error bars grid=1.64e-12 dt=5.69e-07 (need <= 3.33e-06); 6.2 s
+  [PASS] G1.3_M2_SO_vs_reference: 1.897e-07  (bar 1e-05)
+  M3: grid study (dt=0.005) {'32': 1.7828677983944274e-07, '48': 7.510744459704455e-08, '64': 7.512333777270896e-08}
+  M3: dt study (N=64) {'0.02': 1.1584514394979983e-06, '0.01': 2.917879374231269e-07, '0.005': 7.512333777270896e-08}
+  M3: error bars grid=8.05e-11 dt=2.17e-07 (need <= 3.33e-05); 420.7 s
+  [PASS] G1.3_M3_SO_vs_reference: 7.512e-08  (bar 0.0001)
+
+== G1.4 lambda = 0
+  [PASS] G1.4_lambda0_maxdev: 8.882e-16  (bar 1e-12)
+
+== G1.5 Rabi limits
+  [PASS] G1.5i_constant_coupling_closed_form: 1.443e-15  (bar 1e-10)
+  omega=0, n=64: max|P - quad| = 7.473e-02   max|P - GH_n| = 2.026e-15
+  omega=0, n=128: max|P - quad| = 6.359e-02   max|P - GH_n| = 1.762e-15
+  omega=0, n=256: max|P - quad| = 5.211e-02   max|P - GH_n| = 1.177e-14
+  omega=0, n=384: max|P - quad| = 5.951e-03   max|P - GH_n| = 7.758e-15
+  omega=0, n=512: max|P - quad| = 6.153e-07   max|P - GH_n| = 9.256e-15
+  omega=0, n=768: max|P - quad| = 6.786e-15   max|P - GH_n| = 1.285e-14
+  omega=0, n=1024: max|P - quad| = 6.301e-15   max|P - GH_n| = 8.743e-15
+  [PASS] G1.5ii_omega0_vs_quadrature: 6.301e-15  (bar 1e-06)
+
+== G1.6 structural checks (M2 n=64, M3 n=18)
+  M2: {'hermiticity': 0.0, 'norm': 1.4432899320127035e-15, 'time_reversal': 9.832440578825252e-14, 'P_t_vs_P_minus_t': 2.1149748619109232e-14}
+  M3: {'hermiticity': 0.0, 'norm': 4.57522908448027e-13, 'time_reversal': 4.907675674331664e-13, 'P_t_vs_P_minus_t': 0.0}
+  [PASS] G1.6_hermiticity: 0.000e+00  (bar 1e-14)
+  [PASS] G1.6_norm: 4.575e-13  (bar 1e-10)
+  [PASS] G1.6_time_reversal: 4.908e-13  (bar 1e-10)
+  [PASS] G1.6_P_t_vs_P_minus_t: 2.115e-14  (bar 1e-12)
+
+== G1.7 regression tests
+  pytest: 12 passed in 2.28s
+  [PASS] G1.7_pytest_returncode: 0.000e+00  (bar 0)
+
+G1 verdict: FAIL   (456.9 s)

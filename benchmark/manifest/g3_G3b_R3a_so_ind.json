@@ -1,0 +1,49 @@
+{
+ "script": "scripts/g3/g3_so.py",
+ "model": "G3b",
+ "role": "X_ind",
+ "registration": "R3a",
+ "git_commit": "d1681daa188d3c751dfe583d9738a1c213d38f4f",
+ "npts": [
+  72,
+  72,
+  90
+ ],
+ "box": [
+  [
+   -12.0,
+   12.0
+  ],
+  [
+   -10.0,
+   12.0
+  ],
+  [
+   -13.0,
+   12.0
+  ]
+ ],
+ "lowmem_path": false,
+ "dt": 0.05,
+ "dt_out": 0.5,
+ "X": {
+  "G3b": 0.3353457079614506,
+  "diag": {
+   "n_samples_600_1200": 1201,
+   "t_first_P2_below_0.5": 25.0
+  }
+ },
+ "edge_norm_max": 6.184701993485607e-14,
+ "edge_by_end": {
+  "mode0_lo": 2.274126730692892e-19,
+  "mode0_hi": 1.3268889512521195e-17,
+  "mode1_lo": 1.3107451668993235e-18,
+  "mode1_hi": 8.118164487232686e-21,
+  "mode2_lo": 6.394780598791071e-20,
+  "mode2_hi": 6.18439175869514e-14
+ },
+ "max_norm_dev": 9.91173809694601e-12,
+ "wall_s": 456.38857412338257,
+ "maxrss_MB": 209.1796875,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g3/G3b_R3a_so_ind.npz"
+}

@@ -1,0 +1,13 @@
+# Phase 4 — predict -> prescribe -> confirm. DRAFT plan.
+base_design: {initial_state: single_bright, observable: diabatic_pops, window_fs: [0, 200]}
+candidates:
+  - {name: second_initial_state, realisable_how: "pump the dark state / different pump wavelength"}
+  - {name: superposition_start, realisable_how: "broadband pump spanning both states"}
+  - {name: vib_excited_start, realisable_how: "IR pre-excitation of the coupling mode"}
+  - {name: longer_window, realisable_how: "longer delay range"}
+  - {name: trpes_channel, realisable_how: "time-resolved photoelectron readout"}
+  - {name: random_control, realisable_how: "control arm: random candidate"}
+criterion: "Ds gain on the unidentifiable block, prior-averaged (pseudo-Bayesian) where I(theta*) is singular"
+confirm: {inversion_method: "best Phase-3 method", seeds: 10}
+headline: "Spearman rho(predicted gain, realised gain) over all molecule x candidate pairs, bootstrap CI"
+real_data_check: "pyrazine TRPES: Suzuki et al. JCP 132, 174302 (2010) doi:10.1063/1.3395206 — simulate the TRPES observable, not populations"

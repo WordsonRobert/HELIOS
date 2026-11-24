@@ -1,0 +1,1387 @@
+  0           0 RESUME                   0
+
+  2           2 LOAD_CONST               0 (0)
+              4 LOAD_CONST               1 (None)
+              6 IMPORT_NAME              0 (numpy)
+              8 STORE_NAME               1 (np)
+
+  3          10 LOAD_CONST               0 (0)
+             12 LOAD_CONST               1 (None)
+             14 IMPORT_NAME              2 (h5py)
+             16 STORE_NAME               2 (h5py)
+
+  4          18 LOAD_CONST               0 (0)
+             20 LOAD_CONST               2 (('load_kdc_params', 'theta_from_params', 'PARAM_NAMES'))
+             22 IMPORT_NAME              3 (core.hamiltonian)
+             24 IMPORT_FROM              4 (load_kdc_params)
+             26 STORE_NAME               4 (load_kdc_params)
+             28 IMPORT_FROM              5 (theta_from_params)
+             30 STORE_NAME               5 (theta_from_params)
+             32 IMPORT_FROM              6 (PARAM_NAMES)
+             34 STORE_NAME               6 (PARAM_NAMES)
+             36 POP_TOP
+
+  5          38 LOAD_CONST               0 (0)
+             40 LOAD_CONST               3 (('propagate_wavepacket_3D',))
+             42 IMPORT_NAME              7 (core.wavepacket3d)
+             44 IMPORT_FROM              8 (propagate_wavepacket_3D)
+             46 STORE_NAME               8 (propagate_wavepacket_3D)
+             48 POP_TOP
+
+  8          50 LOAD_CONST               4 (<code object frhm_distance at 0x79a30f3a4b70, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 8>)
+             52 MAKE_FUNCTION            0
+             54 STORE_NAME               9 (frhm_distance)
+
+ 13          56 LOAD_CONST              75 ((50, 42))
+             58 LOAD_CONST               7 (<code object build_perturbation_grid at 0x59881d533b40, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 13>)
+             60 MAKE_FUNCTION            1 (defaults)
+             62 STORE_NAME              10 (build_perturbation_grid)
+
+ 73          64 LOAD_CONST               8 (<code object compute_all_metrics at 0x59881d534660, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 73>)
+             66 MAKE_FUNCTION            0
+             68 STORE_NAME              11 (compute_all_metrics)
+
+125          70 LOAD_NAME               12 (__name__)
+             72 LOAD_CONST               9 ('__main__')
+             74 COMPARE_OP               2 (==)
+             80 EXTENDED_ARG             3
+             82 POP_JUMP_FORWARD_IF_FALSE  1007 (to 2098)
+
+126          84 LOAD_CONST               0 (0)
+             86 LOAD_CONST               1 (None)
+             88 IMPORT_NAME             13 (time)
+             90 STORE_NAME              13 (time)
+
+127          92 LOAD_CONST               0 (0)
+             94 LOAD_CONST              10 (('spearmanr',))
+             96 IMPORT_NAME             14 (scipy.stats)
+             98 IMPORT_FROM             15 (spearmanr)
+            100 STORE_NAME              15 (spearmanr)
+            102 POP_TOP
+
+129         104 PUSH_NULL
+            106 LOAD_NAME                4 (load_kdc_params)
+            108 PRECALL                  0
+            112 CALL                     0
+            122 STORE_NAME              16 (params)
+
+130         124 PUSH_NULL
+            126 LOAD_NAME                5 (theta_from_params)
+            128 LOAD_NAME               16 (params)
+            130 PRECALL                  1
+            134 CALL                     1
+            144 STORE_NAME              17 (theta_star)
+
+132         146 PUSH_NULL
+            148 LOAD_NAME                2 (h5py)
+            150 LOAD_ATTR               18 (File)
+            160 LOAD_CONST              11 ('data_gen/pyrazine/pyrazine_FIM.h5')
+            162 LOAD_CONST              12 ('r')
+            164 PRECALL                  2
+            168 CALL                     2
+            178 BEFORE_WITH
+            180 STORE_NAME              19 (f)
+
+133         182 LOAD_NAME               19 (f)
+            184 LOAD_CONST              13 ('FIM')
+            186 BINARY_SUBSCR
+            196 LOAD_CONST               1 (None)
+            198 LOAD_CONST               1 (None)
+            200 BUILD_SLICE              2
+            202 BINARY_SUBSCR
+            212 STORE_NAME              20 (FIM)
+
+132         214 LOAD_CONST               1 (None)
+            216 LOAD_CONST               1 (None)
+            218 LOAD_CONST               1 (None)
+            220 PRECALL                  2
+            224 CALL                     2
+            234 POP_TOP
+            236 JUMP_FORWARD            11 (to 260)
+        >>  238 PUSH_EXC_INFO
+            240 WITH_EXCEPT_START
+            242 POP_JUMP_FORWARD_IF_TRUE     4 (to 252)
+            244 RERAISE                  2
+        >>  246 COPY                     3
+            248 POP_EXCEPT
+            250 RERAISE                  1
+        >>  252 POP_TOP
+            254 POP_EXCEPT
+            256 POP_TOP
+            258 POP_TOP
+
+135     >>  260 PUSH_NULL
+            262 LOAD_NAME               21 (print)
+            264 LOAD_CONST              14 ('Building perturbation grid (200 points, 4 strata)...')
+            266 PRECALL                  1
+            270 CALL                     1
+            280 POP_TOP
+
+136         282 PUSH_NULL
+            284 LOAD_NAME               10 (build_perturbation_grid)
+            286 LOAD_NAME               17 (theta_star)
+            288 LOAD_NAME               20 (FIM)
+            290 PRECALL                  2
+            294 CALL                     2
+            304 UNPACK_SEQUENCE          2
+            308 STORE_NAME              22 (all_theta)
+            310 STORE_NAME              23 (all_labels)
+
+137         312 PUSH_NULL
+            314 LOAD_NAME               21 (print)
+            316 LOAD_CONST              15 ('Grid built: ')
+            318 PUSH_NULL
+            320 LOAD_NAME               24 (len)
+            322 LOAD_NAME               22 (all_theta)
+            324 PRECALL                  1
+            328 CALL                     1
+            338 FORMAT_VALUE             0
+            340 LOAD_CONST              16 (' points')
+            342 BUILD_STRING             3
+            344 PRECALL                  1
+            348 CALL                     1
+            358 POP_TOP
+
+138         360 PUSH_NULL
+            362 LOAD_NAME               21 (print)
+            364 LOAD_CONST              17 ('Strata: ')
+            366 PUSH_NULL
+            368 LOAD_NAME               25 (dict)
+            370 PUSH_NULL
+            372 LOAD_NAME               26 (zip)
+            374 PUSH_NULL
+            376 LOAD_NAME                1 (np)
+            378 LOAD_ATTR               27 (unique)
+            388 LOAD_NAME               23 (all_labels)
+            390 LOAD_CONST              18 (True)
+            392 KW_NAMES                19
+            394 PRECALL                  2
+            398 CALL                     2
+            408 CALL_FUNCTION_EX         0
+            410 PRECALL                  1
+            414 CALL                     1
+            424 FORMAT_VALUE             0
+            426 BUILD_STRING             2
+            428 PRECALL                  1
+            432 CALL                     1
+            442 POP_TOP
+
+140         444 PUSH_NULL
+            446 LOAD_NAME               21 (print)
+            448 LOAD_CONST              20 ('\nComputing reference trajectory (3D, 200fs)...')
+            450 PRECALL                  1
+            454 CALL                     1
+            464 POP_TOP
+
+141         466 PUSH_NULL
+            468 LOAD_NAME               13 (time)
+            470 LOAD_ATTR               13 (time)
+            480 PRECALL                  0
+            484 CALL                     0
+            494 STORE_NAME              28 (t0)
+
+142         496 PUSH_NULL
+            498 LOAD_NAME                8 (propagate_wavepacket_3D)
+
+143         500 LOAD_NAME               17 (theta_star)
+            502 LOAD_CONST              21 (200.0)
+            504 LOAD_CONST              22 (0.5)
+            506 LOAD_CONST              23 (32)
+            508 LOAD_CONST              24 (5.0)
+
+142         510 KW_NAMES                25
+            512 PRECALL                  5
+            516 CALL                     5
+            526 UNPACK_SEQUENCE          2
+            530 STORE_NAME              29 (times_ref)
+            532 STORE_NAME              30 (pops_ref)
+
+145         534 PUSH_NULL
+            536 LOAD_NAME               21 (print)
+            538 LOAD_CONST              26 ('Reference done in ')
+            540 PUSH_NULL
+            542 LOAD_NAME               13 (time)
+            544 LOAD_ATTR               13 (time)
+            554 PRECALL                  0
+            558 CALL                     0
+            568 LOAD_NAME               28 (t0)
+            570 BINARY_OP               10 (-)
+            574 LOAD_CONST              27 ('.1f')
+            576 FORMAT_VALUE             4 (with format)
+            578 LOAD_CONST              28 ('s')
+            580 BUILD_STRING             3
+            582 PRECALL                  1
+            586 CALL                     1
+            596 POP_TOP
+
+147         598 PUSH_NULL
+            600 LOAD_NAME               21 (print)
+            602 LOAD_CONST              29 ('\nPropagating 200 perturbed Hamiltonians...')
+            604 PRECALL                  1
+            608 CALL                     1
+            618 POP_TOP
+
+148         620 PUSH_NULL
+            622 LOAD_NAME               21 (print)
+            624 LOAD_CONST              30 ('Estimated time: ~')
+            626 LOAD_CONST              31 (16.666666666666668)
+            628 LOAD_CONST              32 ('.0f')
+            630 FORMAT_VALUE             4 (with format)
+            632 LOAD_CONST              33 (' min')
+            634 BUILD_STRING             3
+            636 PRECALL                  1
+            640 CALL                     1
+            650 POP_TOP
+
+150         652 BUILD_LIST               0
+            654 STORE_NAME              31 (results)
+
+151         656 PUSH_NULL
+            658 LOAD_NAME               13 (time)
+            660 LOAD_ATTR               13 (time)
+            670 PRECALL                  0
+            674 CALL                     0
+            684 STORE_NAME              28 (t0)
+
+152         686 PUSH_NULL
+            688 LOAD_NAME               32 (enumerate)
+            690 PUSH_NULL
+            692 LOAD_NAME               26 (zip)
+            694 LOAD_NAME               22 (all_theta)
+            696 LOAD_NAME               23 (all_labels)
+            698 PRECALL                  2
+            702 CALL                     2
+            712 PRECALL                  1
+            716 CALL                     1
+            726 GET_ITER
+        >>  728 FOR_ITER               147 (to 1024)
+            730 UNPACK_SEQUENCE          2
+            734 STORE_NAME              33 (idx)
+            736 UNPACK_SEQUENCE          2
+            740 STORE_NAME              34 (theta_a)
+            742 STORE_NAME              35 (label)
+
+153         744 PUSH_NULL
+            746 LOAD_NAME                8 (propagate_wavepacket_3D)
+
+154         748 LOAD_NAME               34 (theta_a)
+            750 LOAD_CONST              21 (200.0)
+            752 LOAD_CONST              22 (0.5)
+            754 LOAD_CONST              23 (32)
+            756 LOAD_CONST              24 (5.0)
+
+153         758 KW_NAMES                25
+            760 PRECALL                  5
+            764 CALL                     5
+            774 UNPACK_SEQUENCE          2
+            778 STORE_NAME              36 (times_a)
+            780 STORE_NAME              37 (pops_a)
+
+156         782 PUSH_NULL
+            784 LOAD_NAME               11 (compute_all_metrics)
+
+157         786 LOAD_NAME               34 (theta_a)
+            788 LOAD_NAME               17 (theta_star)
+            790 LOAD_NAME               20 (FIM)
+            792 LOAD_NAME               30 (pops_ref)
+            794 LOAD_NAME               37 (pops_a)
+            796 LOAD_NAME               29 (times_ref)
+
+156         798 PRECALL                  6
+            802 CALL                     6
+            812 STORE_NAME              38 (metrics)
+
+159         814 LOAD_NAME               35 (label)
+            816 LOAD_NAME               38 (metrics)
+            818 LOAD_CONST              34 ('stratum')
+            820 STORE_SUBSCR
+
+160         824 LOAD_NAME               33 (idx)
+            826 LOAD_NAME               38 (metrics)
+            828 LOAD_CONST              35 ('idx')
+            830 STORE_SUBSCR
+
+161         834 LOAD_NAME               31 (results)
+            836 LOAD_METHOD             39 (append)
+            858 LOAD_NAME               38 (metrics)
+            860 PRECALL                  1
+            864 CALL                     1
+            874 POP_TOP
+
+163         876 LOAD_NAME               33 (idx)
+            878 LOAD_CONST              36 (1)
+            880 BINARY_OP                0 (+)
+            884 LOAD_CONST              37 (20)
+            886 BINARY_OP                6 (%)
+            890 LOAD_CONST               0 (0)
+            892 COMPARE_OP               2 (==)
+            898 POP_JUMP_FORWARD_IF_FALSE    61 (to 1022)
+
+164         900 PUSH_NULL
+            902 LOAD_NAME               13 (time)
+            904 LOAD_ATTR               13 (time)
+            914 PRECALL                  0
+            918 CALL                     0
+            928 LOAD_NAME               28 (t0)
+            930 BINARY_OP               10 (-)
+            934 STORE_NAME              40 (elapsed)
+
+165         936 LOAD_NAME               40 (elapsed)
+            938 LOAD_NAME               33 (idx)
+            940 LOAD_CONST              36 (1)
+            942 BINARY_OP                0 (+)
+            946 BINARY_OP               11 (/)
+            950 LOAD_CONST              38 (200)
+            952 LOAD_NAME               33 (idx)
+            954 BINARY_OP               10 (-)
+            958 LOAD_CONST              36 (1)
+            960 BINARY_OP               10 (-)
+            964 BINARY_OP                5 (*)
+            968 STORE_NAME              41 (eta)
+
+166         970 PUSH_NULL
+            972 LOAD_NAME               21 (print)
+            974 LOAD_CONST              39 ('  ')
+            976 LOAD_NAME               33 (idx)
+            978 LOAD_CONST              36 (1)
+            980 BINARY_OP                0 (+)
+            984 FORMAT_VALUE             0
+            986 LOAD_CONST              40 ('/200 done | ')
+            988 LOAD_NAME               40 (elapsed)
+            990 LOAD_CONST              32 ('.0f')
+            992 FORMAT_VALUE             4 (with format)
+            994 LOAD_CONST              41 ('s elapsed | ETA ')
+            996 LOAD_NAME               41 (eta)
+            998 LOAD_CONST              32 ('.0f')
+           1000 FORMAT_VALUE             4 (with format)
+           1002 LOAD_CONST              28 ('s')
+           1004 BUILD_STRING             7
+           1006 PRECALL                  1
+           1010 CALL                     1
+           1020 POP_TOP
+        >> 1022 JUMP_BACKWARD          148 (to 728)
+
+168     >> 1024 PUSH_NULL
+           1026 LOAD_NAME               21 (print)
+           1028 LOAD_CONST              42 ('\nAll done in ')
+           1030 PUSH_NULL
+           1032 LOAD_NAME               13 (time)
+           1034 LOAD_ATTR               13 (time)
+           1044 PRECALL                  0
+           1048 CALL                     0
+           1058 LOAD_NAME               28 (t0)
+           1060 BINARY_OP               10 (-)
+           1064 LOAD_CONST              32 ('.0f')
+           1066 FORMAT_VALUE             4 (with format)
+           1068 LOAD_CONST              28 ('s')
+           1070 BUILD_STRING             3
+           1072 PRECALL                  1
+           1076 CALL                     1
+           1086 POP_TOP
+
+171        1088 PUSH_NULL
+           1090 LOAD_NAME                1 (np)
+           1092 LOAD_ATTR               42 (array)
+           1102 LOAD_CONST              43 (<code object <listcomp> at 0x79a30f204e30, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 171>)
+           1104 MAKE_FUNCTION            0
+           1106 LOAD_NAME               31 (results)
+           1108 GET_ITER
+           1110 PRECALL                  0
+           1114 CALL                     0
+           1124 PRECALL                  1
+           1128 CALL                     1
+           1138 STORE_NAME              43 (d_dyn)
+
+172        1140 PUSH_NULL
+           1142 LOAD_NAME                1 (np)
+           1144 LOAD_ATTR               42 (array)
+           1154 LOAD_CONST              44 (<code object <listcomp> at 0x79a30f205370, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 172>)
+           1156 MAKE_FUNCTION            0
+           1158 LOAD_NAME               31 (results)
+           1160 GET_ITER
+           1162 PRECALL                  0
+           1166 CALL                     0
+           1176 PRECALL                  1
+           1180 CALL                     1
+           1190 STORE_NAME              44 (frhm)
+
+173        1192 PUSH_NULL
+           1194 LOAD_NAME                1 (np)
+           1196 LOAD_ATTR               42 (array)
+           1206 LOAD_CONST              45 (<code object <listcomp> at 0x79a30f205fb0, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 173>)
+           1208 MAKE_FUNCTION            0
+           1210 LOAD_NAME               31 (results)
+           1212 GET_ITER
+           1214 PRECALL                  0
+           1218 CALL                     0
+           1228 PRECALL                  1
+           1232 CALL                     1
+           1242 STORE_NAME              45 (mpe)
+
+174        1244 PUSH_NULL
+           1246 LOAD_NAME                1 (np)
+           1248 LOAD_ATTR               42 (array)
+           1258 LOAD_CONST              46 (<code object <listcomp> at 0x79a30f205df0, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 174>)
+           1260 MAKE_FUNCTION            0
+           1262 LOAD_NAME               31 (results)
+           1264 GET_ITER
+           1266 PRECALL                  0
+           1270 CALL                     0
+           1280 PRECALL                  1
+           1284 CALL                     1
+           1294 STORE_NAME              46 (wmpe)
+
+175        1296 PUSH_NULL
+           1298 LOAD_NAME                1 (np)
+           1300 LOAD_ATTR               42 (array)
+           1310 LOAD_CONST              47 (<code object <listcomp> at 0x79a30f205ed0, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 175>)
+           1312 MAKE_FUNCTION            0
+           1314 LOAD_NAME               31 (results)
+           1316 GET_ITER
+           1318 PRECALL                  0
+           1322 CALL                     0
+           1332 PRECALL                  1
+           1336 CALL                     1
+           1346 STORE_NAME              47 (frob)
+
+176        1348 PUSH_NULL
+           1350 LOAD_NAME                1 (np)
+           1352 LOAD_ATTR               42 (array)
+           1362 LOAD_CONST              48 (<code object <listcomp> at 0x79a30f207670, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 176>)
+           1364 MAKE_FUNCTION            0
+           1366 LOAD_NAME               31 (results)
+           1368 GET_ITER
+           1370 PRECALL                  0
+           1374 CALL                     0
+           1384 PRECALL                  1
+           1388 CALL                     1
+           1398 STORE_NAME              48 (fid)
+
+177        1400 PUSH_NULL
+           1402 LOAD_NAME                1 (np)
+           1404 LOAD_ATTR               42 (array)
+           1414 LOAD_CONST              49 (<code object <listcomp> at 0x79a30f206170, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 177>)
+           1416 MAKE_FUNCTION            0
+           1418 LOAD_NAME               31 (results)
+           1420 GET_ITER
+           1422 PRECALL                  0
+           1426 CALL                     0
+           1436 PRECALL                  1
+           1440 CALL                     1
+           1450 STORE_NAME              49 (emae)
+
+179        1452 PUSH_NULL
+           1454 LOAD_NAME               21 (print)
+           1456 LOAD_CONST              50 ('\n=======================================================')
+           1458 PRECALL                  1
+           1462 CALL                     1
+           1472 POP_TOP
+
+180        1474 PUSH_NULL
+           1476 LOAD_NAME               21 (print)
+           1478 LOAD_CONST              51 ('TABLE 1: Spearman ρ with D_dyn')
+           1480 PRECALL                  1
+           1484 CALL                     1
+           1494 POP_TOP
+
+181        1496 PUSH_NULL
+           1498 LOAD_NAME               21 (print)
+           1500 LOAD_CONST              52 ('=======================================================')
+           1502 PRECALL                  1
+           1506 CALL                     1
+           1516 POP_TOP
+
+183        1518 LOAD_CONST              53 ('FRHM')
+           1520 LOAD_NAME               44 (frhm)
+           1522 BUILD_TUPLE              2
+
+184        1524 LOAD_CONST              54 ('MPE')
+           1526 LOAD_NAME               45 (mpe)
+           1528 BUILD_TUPLE              2
+
+185        1530 LOAD_CONST              55 ('WMPE')
+           1532 LOAD_NAME               46 (wmpe)
+           1534 BUILD_TUPLE              2
+
+186        1536 LOAD_CONST              56 ('Frobenius')
+           1538 LOAD_NAME               47 (frob)
+           1540 BUILD_TUPLE              2
+
+187        1542 LOAD_CONST              57 ('1-Fidelity')
+           1544 LOAD_CONST              36 (1)
+           1546 LOAD_NAME               48 (fid)
+           1548 BINARY_OP               10 (-)
+           1552 BUILD_TUPLE              2
+
+188        1554 LOAD_CONST              58 ('EvalMAE')
+           1556 LOAD_NAME               49 (emae)
+           1558 BUILD_TUPLE              2
+
+182        1560 BUILD_TUPLE              6
+           1562 GET_ITER
+        >> 1564 FOR_ITER                43 (to 1652)
+           1566 UNPACK_SEQUENCE          2
+           1570 STORE_NAME              50 (name)
+           1572 STORE_NAME              51 (metric)
+
+190        1574 PUSH_NULL
+           1576 LOAD_NAME               15 (spearmanr)
+           1578 LOAD_NAME               51 (metric)
+           1580 LOAD_NAME               43 (d_dyn)
+           1582 PRECALL                  2
+           1586 CALL                     2
+           1596 UNPACK_SEQUENCE          2
+           1600 STORE_NAME              52 (rho)
+           1602 STORE_NAME              53 (pval)
+
+191        1604 PUSH_NULL
+           1606 LOAD_NAME               21 (print)
+           1608 LOAD_CONST              39 ('  ')
+           1610 LOAD_NAME               50 (name)
+           1612 LOAD_CONST              59 ('>12s')
+           1614 FORMAT_VALUE             4 (with format)
+           1616 LOAD_CONST              60 (': rho=')
+           1618 LOAD_NAME               52 (rho)
+           1620 LOAD_CONST              61 ('.4f')
+           1622 FORMAT_VALUE             4 (with format)
+           1624 LOAD_CONST              62 ('  p=')
+           1626 LOAD_NAME               53 (pval)
+           1628 LOAD_CONST              63 ('.2e')
+           1630 FORMAT_VALUE             4 (with format)
+           1632 BUILD_STRING             6
+           1634 PRECALL                  1
+           1638 CALL                     1
+           1648 POP_TOP
+           1650 JUMP_BACKWARD           44 (to 1564)
+
+194     >> 1652 PUSH_NULL
+           1654 LOAD_NAME                2 (h5py)
+           1656 LOAD_ATTR               18 (File)
+           1666 LOAD_CONST              64 ('data_gen/pyrazine/pyrazine_FRHM_results.h5')
+           1668 LOAD_CONST              65 ('w')
+           1670 PRECALL                  2
+           1674 CALL                     2
+           1684 BEFORE_WITH
+           1686 STORE_NAME              19 (f)
+
+195        1688 LOAD_CONST              38 (200)
+           1690 LOAD_NAME               19 (f)
+           1692 LOAD_ATTR               54 (attrs)
+           1702 LOAD_CONST              66 ('n_perturbations')
+           1704 STORE_SUBSCR
+
+196        1708 LOAD_NAME               31 (results)
+           1710 LOAD_CONST               0 (0)
+           1712 BINARY_SUBSCR
+           1722 GET_ITER
+        >> 1724 FOR_ITER                55 (to 1836)
+           1726 STORE_NAME              55 (key)
+
+197        1728 LOAD_NAME               55 (key)
+           1730 LOAD_CONST              34 ('stratum')
+           1732 COMPARE_OP               3 (!=)
+           1738 POP_JUMP_FORWARD_IF_FALSE    47 (to 1834)
+
+198        1740 LOAD_NAME               19 (f)
+           1742 LOAD_METHOD             56 (create_dataset)
+           1764 LOAD_NAME               55 (key)
+           1766 PUSH_NULL
+           1768 LOAD_NAME                1 (np)
+           1770 LOAD_ATTR               42 (array)
+           1780 LOAD_CONST              67 (<code object <listcomp> at 0x79a30f207590, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 198>)
+           1782 MAKE_FUNCTION            0
+           1784 LOAD_NAME               31 (results)
+           1786 GET_ITER
+           1788 PRECALL                  0
+           1792 CALL                     0
+           1802 PRECALL                  1
+           1806 CALL                     1
+           1816 KW_NAMES                68
+           1818 PRECALL                  2
+           1822 CALL                     2
+           1832 POP_TOP
+        >> 1834 JUMP_BACKWARD           56 (to 1724)
+
+199     >> 1836 LOAD_NAME               19 (f)
+           1838 LOAD_METHOD             56 (create_dataset)
+
+200        1860 LOAD_CONST              69 ('strata')
+           1862 PUSH_NULL
+           1864 LOAD_NAME                1 (np)
+           1866 LOAD_ATTR               42 (array)
+           1876 LOAD_CONST              70 (<code object <listcomp> at 0x79a30f206090, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 200>)
+           1878 MAKE_FUNCTION            0
+           1880 LOAD_NAME               31 (results)
+           1882 GET_ITER
+           1884 PRECALL                  0
+           1888 CALL                     0
+           1898 LOAD_CONST              71 ('S1')
+           1900 KW_NAMES                72
+           1902 PRECALL                  2
+           1906 CALL                     2
+
+199        1916 KW_NAMES                68
+           1918 PRECALL                  2
+           1922 CALL                     2
+           1932 POP_TOP
+
+202        1934 LOAD_NAME               19 (f)
+           1936 LOAD_METHOD             56 (create_dataset)
+           1958 LOAD_CONST              13 ('FIM')
+           1960 LOAD_NAME               20 (FIM)
+           1962 KW_NAMES                68
+           1964 PRECALL                  2
+           1968 CALL                     2
+           1978 POP_TOP
+
+203        1980 LOAD_NAME               19 (f)
+           1982 LOAD_METHOD             56 (create_dataset)
+           2004 LOAD_CONST              73 ('theta_star')
+           2006 LOAD_NAME               17 (theta_star)
+           2008 KW_NAMES                68
+           2010 PRECALL                  2
+           2014 CALL                     2
+           2024 POP_TOP
+
+194        2026 LOAD_CONST               1 (None)
+           2028 LOAD_CONST               1 (None)
+           2030 LOAD_CONST               1 (None)
+           2032 PRECALL                  2
+           2036 CALL                     2
+           2046 POP_TOP
+           2048 JUMP_FORWARD            11 (to 2072)
+        >> 2050 PUSH_EXC_INFO
+           2052 WITH_EXCEPT_START
+           2054 POP_JUMP_FORWARD_IF_TRUE     4 (to 2064)
+           2056 RERAISE                  2
+        >> 2058 COPY                     3
+           2060 POP_EXCEPT
+           2062 RERAISE                  1
+        >> 2064 POP_TOP
+           2066 POP_EXCEPT
+           2068 POP_TOP
+           2070 POP_TOP
+
+205     >> 2072 PUSH_NULL
+           2074 LOAD_NAME               21 (print)
+           2076 LOAD_CONST              74 ('\nSaved to data_gen/pyrazine/pyrazine_FRHM_results.h5')
+           2078 PRECALL                  1
+           2082 CALL                     1
+           2092 POP_TOP
+           2094 LOAD_CONST               1 (None)
+           2096 RETURN_VALUE
+
+125     >> 2098 LOAD_CONST               1 (None)
+           2100 RETURN_VALUE
+ExceptionTable:
+  180 to 212 -> 238 [1] lasti
+  238 to 244 -> 246 [3] lasti
+  252 to 252 -> 246 [3] lasti
+  1686 to 2024 -> 2050 [1] lasti
+  2050 to 2056 -> 2058 [3] lasti
+  2064 to 2064 -> 2058 [3] lasti
+
+Disassembly of <code object frhm_distance at 0x79a30f3a4b70, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 8>:
+  8           0 RESUME                   0
+
+  9           2 LOAD_FAST                0 (theta_a)
+              4 LOAD_FAST                1 (theta_star)
+              6 BINARY_OP               10 (-)
+             10 STORE_FAST               3 (delta)
+
+ 10          12 LOAD_GLOBAL              1 (NULL + float)
+             24 LOAD_GLOBAL              3 (NULL + np)
+             36 LOAD_ATTR                2 (sqrt)
+             46 LOAD_GLOBAL              3 (NULL + np)
+             58 LOAD_ATTR                3 (maximum)
+             68 LOAD_FAST                3 (delta)
+             70 LOAD_FAST                2 (FIM)
+             72 BINARY_OP                4 (@)
+             76 LOAD_FAST                3 (delta)
+             78 BINARY_OP                4 (@)
+             82 LOAD_CONST               1 (0.0)
+             84 PRECALL                  2
+             88 CALL                     2
+             98 PRECALL                  1
+            102 CALL                     1
+            112 PRECALL                  1
+            116 CALL                     1
+            126 RETURN_VALUE
+
+Disassembly of <code object build_perturbation_grid at 0x59881d533b40, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 13>:
+ 13           0 RESUME                   0
+
+ 21           2 LOAD_GLOBAL              0 (np)
+             14 LOAD_ATTR                1 (random)
+             24 LOAD_METHOD              2 (default_rng)
+             46 LOAD_FAST                3 (seed)
+             48 PRECALL                  1
+             52 CALL                     1
+             62 STORE_FAST               4 (rng)
+
+ 22          64 LOAD_GLOBAL              7 (NULL + len)
+             76 LOAD_FAST                0 (theta_star)
+             78 PRECALL                  1
+             82 CALL                     1
+             92 STORE_FAST               5 (n_params)
+
+ 23          94 LOAD_CONST               1 (6)
+             96 STORE_FAST               6 (lam_idx)
+
+ 24          98 LOAD_CONST               2 (7)
+            100 STORE_FAST               7 (gam_idx)
+
+ 28         102 LOAD_GLOBAL              1 (NULL + np)
+            114 LOAD_ATTR                4 (maximum)
+            124 LOAD_GLOBAL              1 (NULL + np)
+            136 LOAD_ATTR                5 (abs)
+            146 LOAD_FAST                0 (theta_star)
+            148 PRECALL                  1
+            152 CALL                     1
+            162 LOAD_CONST               3 (0.15)
+            164 BINARY_OP                5 (*)
+            168 LOAD_CONST               4 (0.01)
+            170 PRECALL                  2
+            174 CALL                     2
+            184 STORE_FAST               8 (scales)
+
+ 29         186 LOAD_CONST               5 (0.3)
+            188 LOAD_FAST                8 (scales)
+            190 LOAD_CONST               6 (0)
+            192 STORE_SUBSCR
+
+ 30         196 LOAD_CONST               5 (0.3)
+            198 LOAD_FAST                8 (scales)
+            200 LOAD_CONST               7 (1)
+            202 STORE_SUBSCR
+
+ 31         206 LOAD_CONST               8 (0.05)
+            208 LOAD_FAST                8 (scales)
+            210 LOAD_CONST               1 (6)
+            212 STORE_SUBSCR
+
+ 32         216 LOAD_CONST               8 (0.05)
+            218 LOAD_FAST                8 (scales)
+            220 LOAD_CONST               2 (7)
+            222 STORE_SUBSCR
+
+ 34         226 BUILD_LIST               0
+            228 STORE_FAST               9 (all_theta)
+
+ 35         230 BUILD_LIST               0
+            232 STORE_FAST              10 (all_labels)
+
+ 38         234 LOAD_GLOBAL             13 (NULL + range)
+            246 LOAD_FAST                2 (n_per_stratum)
+            248 PRECALL                  1
+            252 CALL                     1
+            262 GET_ITER
+        >>  264 FOR_ITER               129 (to 524)
+            266 STORE_FAST              11 (_)
+
+ 39         268 LOAD_FAST                4 (rng)
+            270 LOAD_METHOD              7 (normal)
+            292 LOAD_CONST               6 (0)
+            294 LOAD_FAST                8 (scales)
+            296 PRECALL                  2
+            300 CALL                     2
+            310 STORE_FAST              12 (delta)
+
+ 40         312 LOAD_FAST               12 (delta)
+            314 LOAD_FAST                6 (lam_idx)
+            316 COPY                     2
+            318 COPY                     2
+            320 BINARY_SUBSCR
+            330 LOAD_CONST               9 (0.1)
+            332 BINARY_OP               18 (*=)
+            336 SWAP                     3
+            338 SWAP                     2
+            340 STORE_SUBSCR
+
+ 41         344 LOAD_FAST               12 (delta)
+            346 LOAD_FAST                7 (gam_idx)
+            348 COPY                     2
+            350 COPY                     2
+            352 BINARY_SUBSCR
+            362 LOAD_CONST              10 (3.0)
+            364 BINARY_OP               18 (*=)
+            368 SWAP                     3
+            370 SWAP                     2
+            372 STORE_SUBSCR
+
+ 42         376 LOAD_FAST                4 (rng)
+            378 LOAD_METHOD              8 (choice)
+            400 LOAD_CONST              11 (-1)
+            402 LOAD_CONST               7 (1)
+            404 BUILD_LIST               2
+            406 LOAD_FAST                5 (n_params)
+            408 KW_NAMES                12
+            410 PRECALL                  2
+            414 CALL                     2
+            424 STORE_FAST              13 (signs)
+
+ 43         426 LOAD_FAST                9 (all_theta)
+            428 LOAD_METHOD              9 (append)
+            450 LOAD_FAST                0 (theta_star)
+            452 LOAD_FAST               12 (delta)
+            454 LOAD_FAST               13 (signs)
+            456 BINARY_OP                5 (*)
+            460 BINARY_OP                0 (+)
+            464 PRECALL                  1
+            468 CALL                     1
+            478 POP_TOP
+
+ 44         480 LOAD_FAST               10 (all_labels)
+            482 LOAD_METHOD              9 (append)
+            504 LOAD_CONST              13 ('A')
+            506 PRECALL                  1
+            510 CALL                     1
+            520 POP_TOP
+            522 JUMP_BACKWARD          130 (to 264)
+
+ 47     >>  524 LOAD_GLOBAL             13 (NULL + range)
+            536 LOAD_FAST                2 (n_per_stratum)
+            538 PRECALL                  1
+            542 CALL                     1
+            552 GET_ITER
+        >>  554 FOR_ITER               129 (to 814)
+            556 STORE_FAST              11 (_)
+
+ 48         558 LOAD_FAST                4 (rng)
+            560 LOAD_METHOD              7 (normal)
+            582 LOAD_CONST               6 (0)
+            584 LOAD_FAST                8 (scales)
+            586 PRECALL                  2
+            590 CALL                     2
+            600 STORE_FAST              12 (delta)
+
+ 49         602 LOAD_FAST               12 (delta)
+            604 LOAD_FAST                6 (lam_idx)
+            606 COPY                     2
+            608 COPY                     2
+            610 BINARY_SUBSCR
+            620 LOAD_CONST              10 (3.0)
+            622 BINARY_OP               18 (*=)
+            626 SWAP                     3
+            628 SWAP                     2
+            630 STORE_SUBSCR
+
+ 50         634 LOAD_FAST               12 (delta)
+            636 LOAD_FAST                7 (gam_idx)
+            638 COPY                     2
+            640 COPY                     2
+            642 BINARY_SUBSCR
+            652 LOAD_CONST               9 (0.1)
+            654 BINARY_OP               18 (*=)
+            658 SWAP                     3
+            660 SWAP                     2
+            662 STORE_SUBSCR
+
+ 51         666 LOAD_FAST                4 (rng)
+            668 LOAD_METHOD              8 (choice)
+            690 LOAD_CONST              11 (-1)
+            692 LOAD_CONST               7 (1)
+            694 BUILD_LIST               2
+            696 LOAD_FAST                5 (n_params)
+            698 KW_NAMES                12
+            700 PRECALL                  2
+            704 CALL                     2
+            714 STORE_FAST              13 (signs)
+
+ 52         716 LOAD_FAST                9 (all_theta)
+            718 LOAD_METHOD              9 (append)
+            740 LOAD_FAST                0 (theta_star)
+            742 LOAD_FAST               12 (delta)
+            744 LOAD_FAST               13 (signs)
+            746 BINARY_OP                5 (*)
+            750 BINARY_OP                0 (+)
+            754 PRECALL                  1
+            758 CALL                     1
+            768 POP_TOP
+
+ 53         770 LOAD_FAST               10 (all_labels)
+            772 LOAD_METHOD              9 (append)
+            794 LOAD_CONST              14 ('B')
+            796 PRECALL                  1
+            800 CALL                     1
+            810 POP_TOP
+            812 JUMP_BACKWARD          130 (to 554)
+
+ 56     >>  814 LOAD_GLOBAL             13 (NULL + range)
+            826 LOAD_FAST                2 (n_per_stratum)
+            828 PRECALL                  1
+            832 CALL                     1
+            842 GET_ITER
+        >>  844 FOR_ITER                97 (to 1040)
+            846 STORE_FAST              11 (_)
+
+ 57         848 LOAD_FAST                4 (rng)
+            850 LOAD_METHOD              7 (normal)
+            872 LOAD_CONST               6 (0)
+            874 LOAD_FAST                8 (scales)
+            876 PRECALL                  2
+            880 CALL                     2
+            890 STORE_FAST              12 (delta)
+
+ 58         892 LOAD_FAST                4 (rng)
+            894 LOAD_METHOD              8 (choice)
+            916 LOAD_CONST              11 (-1)
+            918 LOAD_CONST               7 (1)
+            920 BUILD_LIST               2
+            922 LOAD_FAST                5 (n_params)
+            924 KW_NAMES                12
+            926 PRECALL                  2
+            930 CALL                     2
+            940 STORE_FAST              13 (signs)
+
+ 59         942 LOAD_FAST                9 (all_theta)
+            944 LOAD_METHOD              9 (append)
+            966 LOAD_FAST                0 (theta_star)
+            968 LOAD_FAST               12 (delta)
+            970 LOAD_FAST               13 (signs)
+            972 BINARY_OP                5 (*)
+            976 BINARY_OP                0 (+)
+            980 PRECALL                  1
+            984 CALL                     1
+            994 POP_TOP
+
+ 60         996 LOAD_FAST               10 (all_labels)
+            998 LOAD_METHOD              9 (append)
+           1020 LOAD_CONST              15 ('C')
+           1022 PRECALL                  1
+           1026 CALL                     1
+           1036 POP_TOP
+           1038 JUMP_BACKWARD           98 (to 844)
+
+ 63     >> 1040 LOAD_GLOBAL             13 (NULL + range)
+           1052 LOAD_FAST                2 (n_per_stratum)
+           1054 PRECALL                  1
+           1058 CALL                     1
+           1068 GET_ITER
+        >> 1070 FOR_ITER               107 (to 1286)
+           1072 STORE_FAST              11 (_)
+
+ 64        1074 LOAD_FAST                4 (rng)
+           1076 LOAD_METHOD             10 (uniform)
+           1098 LOAD_CONST              16 (-2)
+           1100 LOAD_CONST              17 (0.5)
+           1102 LOAD_FAST                5 (n_params)
+           1104 KW_NAMES                12
+           1106 PRECALL                  3
+           1110 CALL                     3
+           1120 STORE_FAST              14 (log_scale)
+
+ 65        1122 LOAD_FAST                8 (scales)
+           1124 LOAD_CONST              18 (10)
+           1126 LOAD_FAST               14 (log_scale)
+           1128 BINARY_OP                8 (**)
+           1132 BINARY_OP                5 (*)
+           1136 STORE_FAST              12 (delta)
+
+ 66        1138 LOAD_FAST                4 (rng)
+           1140 LOAD_METHOD              8 (choice)
+           1162 LOAD_CONST              11 (-1)
+           1164 LOAD_CONST               7 (1)
+           1166 BUILD_LIST               2
+           1168 LOAD_FAST                5 (n_params)
+           1170 KW_NAMES                12
+           1172 PRECALL                  2
+           1176 CALL                     2
+           1186 STORE_FAST              13 (signs)
+
+ 67        1188 LOAD_FAST                9 (all_theta)
+           1190 LOAD_METHOD              9 (append)
+           1212 LOAD_FAST                0 (theta_star)
+           1214 LOAD_FAST               12 (delta)
+           1216 LOAD_FAST               13 (signs)
+           1218 BINARY_OP                5 (*)
+           1222 BINARY_OP                0 (+)
+           1226 PRECALL                  1
+           1230 CALL                     1
+           1240 POP_TOP
+
+ 68        1242 LOAD_FAST               10 (all_labels)
+           1244 LOAD_METHOD              9 (append)
+           1266 LOAD_CONST              19 ('D')
+           1268 PRECALL                  1
+           1272 CALL                     1
+           1282 POP_TOP
+           1284 JUMP_BACKWARD          108 (to 1070)
+
+ 70     >> 1286 LOAD_GLOBAL              1 (NULL + np)
+           1298 LOAD_ATTR               11 (array)
+           1308 LOAD_FAST                9 (all_theta)
+           1310 PRECALL                  1
+           1314 CALL                     1
+           1324 LOAD_FAST               10 (all_labels)
+           1326 BUILD_TUPLE              2
+           1328 RETURN_VALUE
+
+Disassembly of <code object compute_all_metrics at 0x59881d534660, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 73>:
+ 73           0 RESUME                   0
+
+ 77           2 LOAD_CONST               1 (0)
+              4 LOAD_CONST               2 (('build_H_KDC_from_theta',))
+              6 IMPORT_NAME              0 (core.hamiltonian)
+              8 IMPORT_FROM              1 (build_H_KDC_from_theta)
+             10 STORE_FAST               6 (build_H_KDC_from_theta)
+             12 POP_TOP
+
+ 79          14 LOAD_FAST                0 (theta_a)
+             16 LOAD_FAST                1 (theta_star)
+             18 BINARY_OP               10 (-)
+             22 STORE_FAST               7 (delta)
+
+ 80          24 LOAD_GLOBAL              5 (NULL + len)
+             36 LOAD_FAST                1 (theta_star)
+             38 PRECALL                  1
+             42 CALL                     1
+             52 STORE_FAST               8 (n)
+
+ 83          54 LOAD_GLOBAL              7 (NULL + np)
+             66 LOAD_ATTR                4 (mean)
+             76 LOAD_GLOBAL              7 (NULL + np)
+             88 LOAD_ATTR                5 (abs)
+             98 LOAD_FAST                7 (delta)
+            100 PRECALL                  1
+            104 CALL                     1
+            114 LOAD_GLOBAL              7 (NULL + np)
+            126 LOAD_ATTR                5 (abs)
+            136 LOAD_FAST                1 (theta_star)
+            138 PRECALL                  1
+            142 CALL                     1
+            152 LOAD_CONST               3 (1e-08)
+            154 BINARY_OP                0 (+)
+            158 BINARY_OP               11 (/)
+            162 PRECALL                  1
+            166 CALL                     1
+            176 LOAD_CONST               4 (100)
+            178 BINARY_OP                5 (*)
+            182 STORE_FAST               9 (mpe)
+
+ 86         184 LOAD_GLOBAL              7 (NULL + np)
+            196 LOAD_ATTR                6 (maximum)
+            206 LOAD_GLOBAL              7 (NULL + np)
+            218 LOAD_ATTR                5 (abs)
+            228 LOAD_FAST                1 (theta_star)
+            230 PRECALL                  1
+            234 CALL                     1
+            244 LOAD_CONST               5 (0.15)
+            246 BINARY_OP                5 (*)
+            250 LOAD_CONST               6 (0.01)
+            252 PRECALL                  2
+            256 CALL                     2
+            266 STORE_FAST              10 (scales)
+
+ 87         268 LOAD_GLOBAL              7 (NULL + np)
+            280 LOAD_ATTR                4 (mean)
+            290 LOAD_GLOBAL              7 (NULL + np)
+            302 LOAD_ATTR                5 (abs)
+            312 LOAD_FAST                7 (delta)
+            314 PRECALL                  1
+            318 CALL                     1
+            328 LOAD_FAST               10 (scales)
+            330 BINARY_OP               11 (/)
+            334 PRECALL                  1
+            338 CALL                     1
+            348 LOAD_CONST               4 (100)
+            350 BINARY_OP                5 (*)
+            354 STORE_FAST              11 (wmpe)
+
+ 90         356 PUSH_NULL
+            358 LOAD_FAST                6 (build_H_KDC_from_theta)
+            360 LOAD_FAST                1 (theta_star)
+            362 LOAD_CONST               1 (0)
+            364 LOAD_CONST               1 (0)
+            366 LOAD_CONST               1 (0)
+            368 PRECALL                  4
+            372 CALL                     4
+            382 STORE_FAST              12 (H_star)
+
+ 91         384 PUSH_NULL
+            386 LOAD_FAST                6 (build_H_KDC_from_theta)
+            388 LOAD_FAST                0 (theta_a)
+            390 LOAD_CONST               1 (0)
+            392 LOAD_CONST               1 (0)
+            394 LOAD_CONST               1 (0)
+            396 PRECALL                  4
+            400 CALL                     4
+            410 STORE_FAST              13 (H_a)
+
+ 92         412 LOAD_GLOBAL              6 (np)
+            424 LOAD_ATTR                7 (linalg)
+            434 LOAD_METHOD              8 (norm)
+            456 LOAD_FAST               13 (H_a)
+            458 LOAD_FAST               12 (H_star)
+            460 BINARY_OP               10 (-)
+            464 LOAD_CONST               7 ('fro')
+            466 PRECALL                  2
+            470 CALL                     2
+            480 STORE_FAST              14 (frob)
+
+ 96         482 LOAD_GLOBAL              6 (np)
+            494 LOAD_ATTR                7 (linalg)
+            504 LOAD_METHOD              9 (eigh)
+            526 LOAD_FAST               12 (H_star)
+            528 PRECALL                  1
+            532 CALL                     1
+            542 UNPACK_SEQUENCE          2
+            546 STORE_FAST              15 (evals_s)
+            548 STORE_FAST              16 (evecs_s)
+
+ 97         550 LOAD_GLOBAL              6 (np)
+            562 LOAD_ATTR                7 (linalg)
+            572 LOAD_METHOD              9 (eigh)
+            594 LOAD_FAST               13 (H_a)
+            596 PRECALL                  1
+            600 CALL                     1
+            610 UNPACK_SEQUENCE          2
+            614 STORE_FAST              17 (evals_a)
+            616 STORE_FAST              18 (evecs_a)
+
+ 99         618 LOAD_GLOBAL              7 (NULL + np)
+            630 LOAD_ATTR                5 (abs)
+            640 LOAD_FAST               16 (evecs_s)
+            642 LOAD_CONST               8 (None)
+            644 LOAD_CONST               8 (None)
+            646 BUILD_SLICE              2
+            648 LOAD_CONST               1 (0)
+            650 BUILD_TUPLE              2
+            652 BINARY_SUBSCR
+            662 LOAD_METHOD             10 (conj)
+            684 PRECALL                  0
+            688 CALL                     0
+            698 LOAD_FAST               18 (evecs_a)
+            700 LOAD_CONST               8 (None)
+            702 LOAD_CONST               8 (None)
+            704 BUILD_SLICE              2
+            706 LOAD_CONST               1 (0)
+            708 BUILD_TUPLE              2
+            710 BINARY_SUBSCR
+            720 BINARY_OP                4 (@)
+            724 PRECALL                  1
+            728 CALL                     1
+            738 LOAD_CONST               9 (2)
+            740 BINARY_OP                8 (**)
+            744 STORE_FAST              19 (fidelity)
+
+102         746 LOAD_GLOBAL              7 (NULL + np)
+            758 LOAD_ATTR                4 (mean)
+            768 LOAD_GLOBAL              7 (NULL + np)
+            780 LOAD_ATTR                5 (abs)
+            790 LOAD_FAST               17 (evals_a)
+            792 LOAD_FAST               15 (evals_s)
+            794 BINARY_OP               10 (-)
+            798 PRECALL                  1
+            802 CALL                     1
+            812 PRECALL                  1
+            816 CALL                     1
+            826 STORE_FAST              20 (eval_mae)
+
+105         828 LOAD_GLOBAL             23 (NULL + frhm_distance)
+            840 LOAD_FAST                0 (theta_a)
+            842 LOAD_FAST                1 (theta_star)
+            844 LOAD_FAST                2 (FIM)
+            846 PRECALL                  3
+            850 CALL                     3
+            860 STORE_FAST              21 (d_frhm)
+
+108         862 LOAD_FAST                3 (pops_ref)
+            864 LOAD_CONST               8 (None)
+            866 LOAD_CONST               8 (None)
+            868 BUILD_SLICE              2
+            870 LOAD_CONST               1 (0)
+            872 BUILD_TUPLE              2
+            874 BINARY_SUBSCR
+            884 STORE_FAST              22 (P_ref)
+
+109         886 LOAD_FAST                4 (pops_a)
+            888 LOAD_CONST               8 (None)
+            890 LOAD_CONST               8 (None)
+            892 BUILD_SLICE              2
+            894 LOAD_CONST               1 (0)
+            896 BUILD_TUPLE              2
+            898 BINARY_SUBSCR
+            908 STORE_FAST              23 (P_a)
+
+110         910 LOAD_GLOBAL              7 (NULL + np)
+            922 LOAD_ATTR               12 (sqrt)
+            932 LOAD_GLOBAL              7 (NULL + np)
+            944 LOAD_ATTR                4 (mean)
+            954 LOAD_FAST               23 (P_a)
+            956 LOAD_FAST               22 (P_ref)
+            958 BINARY_OP               10 (-)
+            962 LOAD_CONST               9 (2)
+            964 BINARY_OP                8 (**)
+            968 PRECALL                  1
+            972 CALL                     1
+            982 PRECALL                  1
+            986 CALL                     1
+            996 STORE_FAST              24 (d_dyn)
+
+113         998 LOAD_FAST                9 (mpe)
+
+114        1000 LOAD_FAST               11 (wmpe)
+
+115        1002 LOAD_GLOBAL             27 (NULL + float)
+           1014 LOAD_FAST               14 (frob)
+           1016 LOAD_ATTR               14 (real)
+           1026 PRECALL                  1
+           1030 CALL                     1
+
+116        1040 LOAD_GLOBAL             27 (NULL + float)
+           1052 LOAD_FAST               19 (fidelity)
+           1054 LOAD_ATTR               14 (real)
+           1064 PRECALL                  1
+           1068 CALL                     1
+
+117        1078 LOAD_GLOBAL             27 (NULL + float)
+           1090 LOAD_FAST               20 (eval_mae)
+           1092 LOAD_ATTR               14 (real)
+           1102 PRECALL                  1
+           1106 CALL                     1
+
+118        1116 LOAD_FAST               21 (d_frhm)
+
+119        1118 LOAD_FAST               24 (d_dyn)
+
+120        1120 LOAD_GLOBAL             27 (NULL + float)
+           1132 LOAD_GLOBAL             11 (NULL + abs)
+           1144 LOAD_FAST                7 (delta)
+           1146 LOAD_CONST              10 (6)
+           1148 BINARY_SUBSCR
+           1158 PRECALL                  1
+           1162 CALL                     1
+           1172 PRECALL                  1
+           1176 CALL                     1
+
+121        1186 LOAD_GLOBAL             27 (NULL + float)
+           1198 LOAD_GLOBAL             11 (NULL + abs)
+           1210 LOAD_FAST                7 (delta)
+           1212 LOAD_CONST              11 (7)
+           1214 BINARY_SUBSCR
+           1224 PRECALL                  1
+           1228 CALL                     1
+           1238 PRECALL                  1
+           1242 CALL                     1
+
+112        1252 LOAD_CONST              12 (('mpe', 'wmpe', 'frob', 'fidelity', 'eval_mae', 'frhm', 'd_dyn', 'lambda_err', 'gamma_err'))
+           1254 BUILD_CONST_KEY_MAP      9
+           1256 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f204e30, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 171>:
+171           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('d_dyn')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f205370, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 172>:
+172           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('frhm')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f205fb0, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 173>:
+173           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('mpe')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f205df0, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 174>:
+174           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('wmpe')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f205ed0, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 175>:
+175           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('frob')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f207670, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 176>:
+176           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('fidelity')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f206170, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 177>:
+177           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('eval_mae')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f207590, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 198>:
+198           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                15 (to 38)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_GLOBAL              0 (key)
+             24 BINARY_SUBSCR
+             34 LIST_APPEND              2
+             36 JUMP_BACKWARD           16 (to 6)
+        >>   38 RETURN_VALUE
+
+Disassembly of <code object <listcomp> at 0x79a30f206090, file "/home/wordson22/projects/HELIOS/core/frhm.py", line 200>:
+200           0 RESUME                   0
+              2 BUILD_LIST               0
+              4 LOAD_FAST                0 (.0)
+        >>    6 FOR_ITER                10 (to 28)
+              8 STORE_FAST               1 (r)
+             10 LOAD_FAST                1 (r)
+             12 LOAD_CONST               0 ('stratum')
+             14 BINARY_SUBSCR
+             24 LIST_APPEND              2
+             26 JUMP_BACKWARD           11 (to 6)
+        >>   28 RETURN_VALUE

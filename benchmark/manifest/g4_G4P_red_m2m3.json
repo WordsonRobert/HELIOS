@@ -1,0 +1,44 @@
+{
+ "script": "scripts/g4/runs.py red",
+ "registration": "R4",
+ "model": "G4P_red",
+ "nbasis": [
+  6,
+  6,
+  4,
+  4
+ ],
+ "dim": 1152,
+ "params": [
+  "E_S1",
+  "E_S2",
+  "kappa_S1_nu6a",
+  "kappa_S1_nu1",
+  "kappa_S1_nu9a",
+  "kappa_S2_nu6a",
+  "kappa_S2_nu1",
+  "kappa_S2_nu9a",
+  "lambda_nu10a"
+ ],
+ "tl_info": {
+  "cheb_terms_tl": 22,
+  "R": 2.6011117711857894,
+  "Emin": -0.4689833486267928,
+  "Emax": 2.955182389693682,
+  "max_norm_dev": 3.6193270602780103e-14
+ },
+ "wall_tl_s": 7.8772783279418945,
+ "wall_s": 2499.0982432365417,
+ "torch": "2.5.1+cu121",
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_red_m2m3.npz",
+ "maxrss_MB": 1955.55078125,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "4562678865dedc4944adea221903f0333e050284",
+ "git_worktree_clean": true
+}

@@ -1,0 +1,14 @@
+total 104
+drwxrwxr-x 2 wordson22 wordson22  4096 2026-06-06 13:55 .
+drwxrwxr-x 3 wordson22 wordson22  4096 2026-06-06 13:54 ..
+-rw-rw-r-- 1 wordson22 wordson22  6855 2026-05-28 22:50 fisher.cpython-311.pyc
+-rw-r--r-- 1 wordson22 wordson22  7365 2026-06-06 13:55 fisher.cpython-313.pyc
+-rw-rw-r-- 1 wordson22 wordson22 12027 2026-05-28 21:23 frhm.cpython-311.pyc
+-rw-rw-r-- 1 wordson22 wordson22 17422 2026-05-30 12:01 hamiltonian.cpython-311.pyc
+-rw-r--r-- 1 wordson22 wordson22  3832 2026-06-06 13:55 hamiltonian.cpython-313.pyc
+-rw-rw-r-- 1 wordson22 wordson22   157 2026-05-28 21:11 __init__.cpython-311.pyc
+-rw-rw-r-- 1 wordson22 wordson22   145 2026-05-29 06:46 __init__.cpython-313.pyc
+-rw-rw-r-- 1 wordson22 wordson22  6639 2026-05-28 21:11 propagator.cpython-311.pyc
+-rw-rw-r-- 1 wordson22 wordson22  7781 2026-05-29 05:49 wavepacket3d.cpython-311.pyc
+-rw-rw-r-- 1 wordson22 wordson22  7069 2026-05-29 06:46 wavepacket3d.cpython-313.pyc
+-rw-rw-r-- 1 wordson22 wordson22  8754 2026-05-28 21:17 wavepacket.cpython-311.pyc

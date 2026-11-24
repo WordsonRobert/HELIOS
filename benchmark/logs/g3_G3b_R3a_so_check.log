@@ -1,0 +1,80 @@
+G3b SO grid [90, 90, 120] box [(-12.0, 12.0), (-10.0, 12.0), (-13.0, 12.0)] dt 0.025 out every 20 setup 1 s, maxrss 160 MB
+  t=   25.50 fs  P2=0.47578  norm-1=-1.1e-13  wall 61 s
+  t=   51.50 fs  P2=0.17648  norm-1=-2.7e-13  wall 121 s
+  t=   80.50 fs  P2=0.55454  norm-1=-4.6e-13  wall 182 s
+  t=  108.50 fs  P2=0.23615  norm-1=-6.6e-13  wall 243 s
+  t=  134.00 fs  P2=0.16006  norm-1=-8.3e-13  wall 304 s
+  t=  160.00 fs  P2=0.52008  norm-1=-9.9e-13  wall 365 s
+  t=  188.00 fs  P2=0.37243  norm-1=-1.2e-12  wall 426 s
+  t=  216.00 fs  P2=0.25635  norm-1=-1.4e-12  wall 487 s
+  t=  240.50 fs  P2=0.22935  norm-1=-1.5e-12  wall 547 s
+  t=  263.50 fs  P2=0.45393  norm-1=-1.7e-12  wall 608 s
+  t=  279.50 fs  P2=0.37143  norm-1=-1.8e-12  wall 670 s
+  t=  300.50 fs  P2=0.27800  norm-1=-1.9e-12  wall 731 s
+  t=  323.50 fs  P2=0.30531  norm-1=-2.0e-12  wall 792 s
+  t=  339.00 fs  P2=0.43461  norm-1=-2.1e-12  wall 852 s
+  t=  351.50 fs  P2=0.37063  norm-1=-2.2e-12  wall 914 s
+  t=  364.00 fs  P2=0.33949  norm-1=-2.3e-12  wall 975 s
+  t=  376.50 fs  P2=0.27026  norm-1=-2.4e-12  wall 1035 s
+  t=  390.00 fs  P2=0.25758  norm-1=-2.5e-12  wall 1096 s
+  t=  402.00 fs  P2=0.37064  norm-1=-2.5e-12  wall 1156 s
+  t=  414.00 fs  P2=0.35375  norm-1=-2.6e-12  wall 1217 s
+  t=  426.50 fs  P2=0.32453  norm-1=-2.7e-12  wall 1278 s
+  t=  439.50 fs  P2=0.35547  norm-1=-2.8e-12  wall 1339 s
+  t=  451.50 fs  P2=0.30642  norm-1=-2.9e-12  wall 1401 s
+  t=  463.00 fs  P2=0.30463  norm-1=-2.9e-12  wall 1462 s
+  t=  474.50 fs  P2=0.35611  norm-1=-3.0e-12  wall 1524 s
+  t=  488.00 fs  P2=0.31523  norm-1=-3.1e-12  wall 1584 s
+  t=  499.50 fs  P2=0.31777  norm-1=-3.2e-12  wall 1646 s
+  t=  510.00 fs  P2=0.36575  norm-1=-3.2e-12  wall 1709 s
+  t=  522.50 fs  P2=0.32414  norm-1=-3.3e-12  wall 1769 s
+  t=  540.00 fs  P2=0.34588  norm-1=-3.4e-12  wall 1830 s
+  t=  558.00 fs  P2=0.30669  norm-1=-3.5e-12  wall 1892 s
+  t=  576.00 fs  P2=0.31801  norm-1=-3.7e-12  wall 1953 s
+  t=  591.50 fs  P2=0.36832  norm-1=-3.7e-12  wall 2014 s
+  t=  604.00 fs  P2=0.36818  norm-1=-3.8e-12  wall 2076 s
+  t=  615.00 fs  P2=0.33858  norm-1=-3.9e-12  wall 2137 s
+  t=  626.50 fs  P2=0.29987  norm-1=-4.0e-12  wall 2197 s
+  t=  639.00 fs  P2=0.29705  norm-1=-4.0e-12  wall 2259 s
+  t=  654.00 fs  P2=0.34643  norm-1=-4.1e-12  wall 2321 s
+  t=  670.00 fs  P2=0.35410  norm-1=-4.2e-12  wall 2382 s
+  t=  687.50 fs  P2=0.39625  norm-1=-4.3e-12  wall 2443 s
+  t=  705.50 fs  P2=0.30193  norm-1=-4.5e-12  wall 2503 s
+  t=  723.50 fs  P2=0.32478  norm-1=-4.6e-12  wall 2564 s
+  t=  741.00 fs  P2=0.31934  norm-1=-4.7e-12  wall 2625 s
+  t=  758.50 fs  P2=0.33760  norm-1=-4.8e-12  wall 2685 s
+  t=  775.00 fs  P2=0.32823  norm-1=-4.9e-12  wall 2747 s
+  t=  790.50 fs  P2=0.34745  norm-1=-5.0e-12  wall 2807 s
+  t=  807.50 fs  P2=0.34348  norm-1=-5.1e-12  wall 2868 s
+  t=  825.00 fs  P2=0.32197  norm-1=-5.2e-12  wall 2929 s
+  t=  840.00 fs  P2=0.32664  norm-1=-5.3e-12  wall 2989 s
+  t=  855.00 fs  P2=0.33944  norm-1=-5.4e-12  wall 3049 s
+  t=  871.50 fs  P2=0.38635  norm-1=-5.5e-12  wall 3111 s
+  t=  886.00 fs  P2=0.30983  norm-1=-5.6e-12  wall 3171 s
+  t=  901.00 fs  P2=0.30929  norm-1=-5.7e-12  wall 3233 s
+  t=  915.50 fs  P2=0.29715  norm-1=-5.8e-12  wall 3294 s
+  t=  938.50 fs  P2=0.36495  norm-1=-5.9e-12  wall 3355 s
+  t=  965.50 fs  P2=0.31762  norm-1=-6.1e-12  wall 3416 s
+  t=  991.50 fs  P2=0.33621  norm-1=-6.2e-12  wall 3477 s
+  t= 1016.50 fs  P2=0.31668  norm-1=-6.4e-12  wall 3537 s
+  t= 1041.00 fs  P2=0.34232  norm-1=-6.6e-12  wall 3598 s
+  t= 1063.50 fs  P2=0.34707  norm-1=-6.7e-12  wall 3659 s
+  t= 1083.00 fs  P2=0.33373  norm-1=-6.8e-12  wall 3721 s
+  t= 1103.00 fs  P2=0.31955  norm-1=-7.0e-12  wall 3782 s
+  t= 1123.50 fs  P2=0.35742  norm-1=-7.1e-12  wall 3843 s
+  t= 1144.00 fs  P2=0.32246  norm-1=-7.2e-12  wall 3903 s
+  t= 1162.50 fs  P2=0.33044  norm-1=-7.3e-12  wall 3965 s
+  t= 1181.50 fs  P2=0.35465  norm-1=-7.5e-12  wall 4025 s
+{
+ "X": {
+  "G3b": 0.3353450693673198,
+  "diag": {
+   "n_samples_600_1200": 1201,
+   "t_first_P2_below_0.5": 25.0
+  }
+ },
+ "edge_norm_max": 3.254403451664324e-15,
+ "max_norm_dev": 7.572609206363268e-12,
+ "wall_s": 4080.8689048290253,
+ "maxrss_MB": 381.47265625
+}

@@ -1,0 +1,57 @@
+{
+ "FIM_v1_vs_FIM_h5_maxabs": 0.0,
+ "rows": [
+  {
+   "idx": 0,
+   "stratum": "A",
+   "d_dyn_stored": 0.046634265829658475,
+   "d_dyn_recomputed": 0.04663426582965844,
+   "frhm_stored": 2246.7280078784365,
+   "frhm_recomputed": 2246.7280078784365
+  },
+  {
+   "idx": 1,
+   "stratum": "A",
+   "d_dyn_stored": 0.05048416135712675,
+   "d_dyn_recomputed": 0.050484161357126786,
+   "frhm_stored": 3442.2530893646444,
+   "frhm_recomputed": 3442.2530893646444
+  },
+  {
+   "idx": 50,
+   "stratum": "B",
+   "d_dyn_stored": 0.05573478911216242,
+   "d_dyn_recomputed": 0.05573478911216242,
+   "frhm_stored": 3223.0408465835594,
+   "frhm_recomputed": 3223.0408465835594
+  },
+  {
+   "idx": 100,
+   "stratum": "C",
+   "d_dyn_stored": 0.03799247787421202,
+   "d_dyn_recomputed": 0.03799247787421196,
+   "frhm_stored": 2273.6334099851124,
+   "frhm_recomputed": 2273.6334099851124
+  },
+  {
+   "idx": 150,
+   "stratum": "D",
+   "d_dyn_stored": 0.04835544005894686,
+   "d_dyn_recomputed": 0.04835544005894694,
+   "frhm_stored": 615.8223628095241,
+   "frhm_recomputed": 615.8223628095241
+  },
+  {
+   "idx": 199,
+   "stratum": "D",
+   "d_dyn_stored": 0.04117457006012477,
+   "d_dyn_recomputed": 0.04117457006012471,
+   "frhm_stored": 2765.8561629506466,
+   "frhm_recomputed": 2765.8561629506466
+  }
+ ],
+ "P_S2_ref_at_50_200": [
+  0.9905838314664217,
+  0.97840001892549
+ ]
+}

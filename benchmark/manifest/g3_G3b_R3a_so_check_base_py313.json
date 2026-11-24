@@ -1,0 +1,50 @@
+{
+ "script": "scripts/g3/g3_so.py",
+ "model": "G3b",
+ "role": "check",
+ "registration": "R3a",
+ "git_commit": "7e3446da4a0dcf89580930cb4ac050790a7421bf",
+ "npts": [
+  90,
+  90,
+  120
+ ],
+ "box": [
+  [
+   -12.0,
+   12.0
+  ],
+  [
+   -10.0,
+   12.0
+  ],
+  [
+   -13.0,
+   12.0
+  ]
+ ],
+ "lowmem_path": false,
+ "dt": 0.025,
+ "dt_out": 0.5,
+ "X": {
+  "G3b": 0.3353450693673198,
+  "diag": {
+   "n_samples_600_1200": 1201,
+   "t_first_P2_below_0.5": 25.0
+  }
+ },
+ "edge_norm_max": 3.254403451664324e-15,
+ "edge_by_end": {
+  "mode0_lo": 1.4284047737915093e-20,
+  "mode0_hi": 4.2689332480443073e-19,
+  "mode1_lo": 9.761032714598722e-20,
+  "mode1_hi": 2.6432025599013816e-22,
+  "mode2_lo": 5.756334154346865e-20,
+  "mode2_hi": 3.2542573455354573e-15
+ },
+ "max_norm_dev": 7.572498184060805e-12,
+ "wall_s": 2715.1104888916016,
+ "maxrss_MB": 387.015625,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g3/G3b_R3a_so_check_base_py313.npz",
+ "env_known_not_recorded": "base miniconda Python 3.13.11, numpy 2.4.6 (established 2026-11-24 from the relaunch command; not recorded by the script). Renamed from g3_G3b_R3a_so_check.json under R3b; kept for the comparison, not scored."
+}

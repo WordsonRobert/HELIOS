@@ -1,0 +1,53 @@
+  t= 38.000 fs  wall 136 s
+  t= 76.500 fs  wall 258 s
+  t=114.500 fs  wall 380 s
+  t=152.500 fs  wall 501 s
+  t=190.500 fs  wall 622 s
+  t=227.500 fs  wall 743 s
+  t=265.000 fs  wall 864 s
+  t=303.000 fs  wall 985 s
+  t=341.000 fs  wall 1105 s
+  t=379.500 fs  wall 1227 s
+  t=417.000 fs  wall 1347 s
+  t=455.000 fs  wall 1468 s
+  t=493.000 fs  wall 1588 s
+  t=531.000 fs  wall 1710 s
+  t=568.500 fs  wall 1830 s
+  t=606.500 fs  wall 1951 s
+  t=644.500 fs  wall 2071 s
+  t=682.500 fs  wall 2192 s
+  t=700.000 fs  wall 2248 s
+{
+ "script": "scripts/g2/d2_state_set.py",
+ "diagnostic": "D2b",
+ "removed_state_indices": [
+  3
+ ],
+ "removed_labels": [
+  "S4"
+ ],
+ "nbasis": [
+  46,
+  46,
+  30
+ ],
+ "Y700": 0.3606372837629995,
+ "Y700_full_L3": 0.36063729748005974,
+ "dY": -1.371706020991681e-08,
+ "registered_prediction": "|dY| <= 1e-3",
+ "prediction_holds": true,
+ "top2": [
+  4.730114424922173e-05,
+  8.235248050804287e-09,
+  1.3501957546728832e-17
+ ],
+ "cheb": {
+  "Emin": -0.2998321045535839,
+  "Emax": 24.956740720535045,
+  "cheb_terms": {
+   "0.5": 34
+  },
+  "max_norm_dev": 9.126033262418787e-13
+ },
+ "wall_s": 2247.7944309711456
+}

@@ -1,0 +1,360 @@
+{
+ "script": "scripts/box_rule_r3b.py",
+ "registration": "R3b",
+ "dE_cap_eV": 0.5,
+ "tail_margin_widths": 5.0,
+ "scan": [
+  -40.0,
+  40.0,
+  0.05
+ ],
+ "verification": {
+  "G2 (R2a)": {
+   "label": "G2 (R2a)",
+   "E0_initial_state": 4.418187864088526,
+   "E_cap": 4.918187864088526,
+   "V_min_lower_adiabatic": -0.004670486479552593,
+   "modes": {
+    "mode7": {
+     "accessible_lo": -12.098386016646257,
+     "accessible_hi": 12.64687543249096,
+     "stretches_along_axis": 1,
+     "box": [
+      -18.0,
+      18.0
+     ],
+     "p_max": 12.372612399736544,
+     "npts": 200,
+     "npts_big": 250
+    },
+    "mode8": {
+     "accessible_lo": -8.08325820931774,
+     "accessible_hi": 8.427936434692446,
+     "stretches_along_axis": 1,
+     "box": [
+      -14.0,
+      14.0
+     ],
+     "p_max": 8.255546357302807,
+     "npts": 120,
+     "npts_big": 150
+    },
+    "mode9": {
+     "accessible_lo": -8.607465730470702,
+     "accessible_hi": 8.60739125496243,
+     "stretches_along_axis": 1,
+     "box": [
+      -14.0,
+      14.0
+     ],
+     "p_max": 7.517357675175481,
+     "npts": 120,
+     "npts_big": 150
+    }
+   },
+   "box": [
+    [
+     -18.0,
+     18.0
+    ],
+    [
+     -14.0,
+     14.0
+    ],
+    [
+     -14.0,
+     14.0
+    ]
+   ],
+   "npts": [
+    200,
+    120,
+    120
+   ],
+   "npts_big": [
+    250,
+    150,
+    150
+   ],
+   "grid_points": 2880000,
+   "grid_points_big": 5625000,
+   "held": {
+    "box": [
+     [
+      -14.0,
+      14.0
+     ],
+     [
+      -12.0,
+      10.0
+     ],
+     [
+      -10.0,
+      10.0
+     ]
+    ],
+    "X_ind_npts": [
+     64,
+     64,
+     64
+    ],
+    "check_npts": [
+     80,
+     80,
+     80
+    ],
+    "X_ind_edge_norm_max": 3.0194733733257575e-10,
+    "check_edge_norm_max": 5.778609934642987e-10,
+    "manifests": [
+     "manifest/g2_R2a_so_n64_dt0.05.json",
+     "manifest/g2_R2a_so_n80_dt0.025.json"
+    ]
+   },
+   "contains_held_box": true,
+   "equals_held_box": false
+  },
+  "G3a (R3)": {
+   "label": "G3a (R3)",
+   "E0_initial_state": 0.68755,
+   "E_cap": 1.1875499999999999,
+   "V_min_lower_adiabatic": -0.6141881814594907,
+   "modes": {
+    "nu10a": {
+     "accessible_lo": -7.666133842747556,
+     "accessible_hi": 7.666133842747555,
+     "stretches_along_axis": 1,
+     "box": [
+      -13.0,
+      13.0
+     ],
+     "p_max": 6.204730380203056,
+     "npts": 96,
+     "npts_big": 120
+    },
+    "nu6a": {
+     "accessible_lo": -6.782670422965209,
+     "accessible_hi": 8.280927815170363,
+     "stretches_along_axis": 1,
+     "box": [
+      -12.0,
+      14.0
+     ],
+     "p_max": 6.978225170194222,
+     "npts": 100,
+     "npts_big": 128
+    },
+    "nu1": {
+     "accessible_lo": -5.751841369274061,
+     "accessible_hi": 4.951222217601056,
+     "stretches_along_axis": 1,
+     "box": [
+      -11.0,
+      10.0
+     ],
+     "p_max": 5.320428816181239,
+     "npts": 72,
+     "npts_big": 90
+    },
+    "nu9a": {
+     "accessible_lo": -5.810468819378342,
+     "accessible_hi": 3.777305400986292,
+     "stretches_along_axis": 1,
+     "box": [
+      -11.0,
+      9.0
+     ],
+     "p_max": 4.793887186339562,
+     "npts": 64,
+     "npts_big": 80
+    }
+   },
+   "box": [
+    [
+     -13.0,
+     13.0
+    ],
+    [
+     -12.0,
+     14.0
+    ],
+    [
+     -11.0,
+     10.0
+    ],
+    [
+     -11.0,
+     9.0
+    ]
+   ],
+   "npts": [
+    96,
+    100,
+    72,
+    64
+   ],
+   "npts_big": [
+    120,
+    128,
+    90,
+    80
+   ],
+   "grid_points": 44236800,
+   "grid_points_big": 110592000,
+   "held": {
+    "box": [
+     [
+      -11.0,
+      11.0
+     ],
+     [
+      -11.0,
+      11.0
+     ],
+     [
+      -10.0,
+      8.0
+     ],
+     [
+      -9.0,
+      7.0
+     ]
+    ],
+    "X_ind_npts": [
+     60,
+     64,
+     48,
+     40
+    ],
+    "check_npts": [
+     80,
+     80,
+     60,
+     50
+    ],
+    "X_ind_edge_norm_max": 8.52546916231501e-11,
+    "check_edge_norm_max": 5.0772941479682906e-12,
+    "manifests": [
+     "manifest/g3_G3a_so_ind.json",
+     "manifest/g3_G3a_so_check.json"
+    ]
+   },
+   "contains_held_box": true,
+   "equals_held_box": false
+  },
+  "G3b (R3a)": {
+   "label": "G3b (R3a)",
+   "E0_initial_state": 4.999,
+   "E_cap": 5.499,
+   "V_min_lower_adiabatic": 3.8600742170742173,
+   "modes": {
+    "nu10a": {
+     "accessible_lo": -7.223514221710359,
+     "accessible_hi": 7.223514221710359,
+     "stretches_along_axis": 1,
+     "box": [
+      -13.0,
+      13.0
+     ],
+     "p_max": 5.270522089929706,
+     "npts": 90,
+     "npts_big": 120
+    },
+    "nu1": {
+     "accessible_lo": -5.394111049023455,
+     "accessible_hi": 6.127456581151586,
+     "stretches_along_axis": 1,
+     "box": [
+      -11.0,
+      12.0
+     ],
+     "p_max": 5.100460270120326,
+     "npts": 80,
+     "npts_big": 100
+    },
+    "nu6a": {
+     "accessible_lo": -7.37862247623145,
+     "accessible_hi": 8.074389708790186,
+     "stretches_along_axis": 1,
+     "box": [
+      -13.0,
+      14.0
+     ],
+     "p_max": 6.655470789540478,
+     "npts": 108,
+     "npts_big": 144
+    }
+   },
+   "box": [
+    [
+     -13.0,
+     13.0
+    ],
+    [
+     -11.0,
+     12.0
+    ],
+    [
+     -13.0,
+     14.0
+    ]
+   ],
+   "npts": [
+    90,
+    80,
+    108
+   ],
+   "npts_big": [
+    120,
+    100,
+    144
+   ],
+   "grid_points": 777600,
+   "grid_points_big": 1728000,
+   "held": {
+    "box": [
+     [
+      -12.0,
+      12.0
+     ],
+     [
+      -10.0,
+      12.0
+     ],
+     [
+      -13.0,
+      12.0
+     ]
+    ],
+    "X_ind_npts": [
+     72,
+     72,
+     90
+    ],
+    "check_npts": [
+     90,
+     90,
+     120
+    ],
+    "X_ind_edge_norm_max": 6.184701993485607e-14,
+    "check_edge_norm_max": 3.254403451664324e-15,
+    "manifests": [
+     "manifest/g3_G3b_R3a_so_ind.json",
+     "manifest/g3_G3b_R3a_so_check_base_py313.json"
+    ]
+   },
+   "contains_held_box": true,
+   "equals_held_box": false
+  }
+ },
+ "all_contain_held": true,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "e31a88804a29de71c1b9c551fcdb950f4ab995d4",
+ "git_worktree_clean": false,
+ "note": "computed from the working tree that is committed as R3b"
+}

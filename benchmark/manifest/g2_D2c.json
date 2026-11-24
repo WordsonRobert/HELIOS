@@ -1,0 +1,36 @@
+{
+ "script": "scripts/g2/d2_state_set.py",
+ "diagnostic": "D2c",
+ "removed_state_indices": [
+  0,
+  3
+ ],
+ "removed_labels": [
+  "S1",
+  "S4"
+ ],
+ "nbasis": [
+  46,
+  46,
+  30
+ ],
+ "Y700": 0.36063728393085914,
+ "Y700_full_L3": 0.36063729748005974,
+ "dY": -1.3549200594820121e-08,
+ "registered_prediction": "|dY| <= 1e-3",
+ "prediction_holds": true,
+ "top2": [
+  4.7301144254332255e-05,
+  8.235248051022075e-09,
+  1.3501957563637896e-17
+ ],
+ "cheb": {
+  "Emin": 2.950837175396965,
+  "Emax": 24.893002107202655,
+  "cheb_terms": {
+   "0.5": 32
+  },
+  "max_norm_dev": 1.1450840275983865e-12
+ },
+ "wall_s": 1964.733458518982
+}

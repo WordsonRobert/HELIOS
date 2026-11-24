@@ -1,0 +1,388 @@
+Tue Nov 24 03:53:22 AM IST 2026
+⚠ [1684/1887] Replayed HeliosLean.FisherNull
+warning: HeliosLean/FisherNull.lean:74:2: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HeliosLean/FisherNull.lean:74:16: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HeliosLean/FisherNull.lean:74:2: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HeliosLean/FisherNull.lean:74:16: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HeliosLean/FisherNull.lean:86:13: This simp argument is unused:
+  hermH_00
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, h̵e̵r̵m̵H̵_̵0̵0̵,̵ ̵hermH_01, hermH_10, hermH_11, Xobs_00, Xobs_01,
+  ̲  ̲ ̲ ̲Xobs_10, Xobs_11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:86:23: This simp argument is unused:
+  hermH_01
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, hermH_00, h̵e̵r̵m̵H̵_̵0̵1̵,̵ ̵hermH_10, hermH_11, Xobs_00, Xobs_01,
+  ̲  ̲ ̲ ̲Xobs_10, Xobs_11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:86:33: This simp argument is unused:
+  hermH_10
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, hermH_00, hermH_01, h̵e̵r̵m̵H̵_̵1̵0̵,̵ ̵hermH_11, Xobs_00, Xobs_01,
+  ̲  ̲ ̲ ̲Xobs_10, Xobs_11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:86:43: This simp argument is unused:
+  hermH_11
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, hermH_00, hermH_01, hermH_10, h̵e̵r̵m̵H̵_̵1̵1̵,̵Xobs_00, Xobs_01,
+  ̲  ̲ ̲ ̲Xobs_10, Xobs_11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:87:13: This simp argument is unused:
+  Xobs_00
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, hermH_00, hermH_01, hermH_10, hermH_11, X̵o̵b̵s̵_̵0̵0̵,̵ ̵Xobs_01,
+  ̲  ̲ ̲ ̲Xobs_10, Xobs_11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:87:22: This simp argument is unused:
+  Xobs_01
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, hermH_00, hermH_01, hermH_10, hermH_11, Xobs_00,
+  ̲  ̲ ̲ ̲X̵o̵b̵s̵_̵0̵1̵,̵ ̵Xobs_10, Xobs_11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:87:31: This simp argument is unused:
+  Xobs_10
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, hermH_00, hermH_01, hermH_10, hermH_11, Xobs_00,
+  ̲  ̲ ̲ ̲Xobs_01, X̵o̵b̵s̵_̵1̵0̵,̵ ̵Xobs_11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:87:40: This simp argument is unused:
+  Xobs_11
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply2, Matrix.sub_apply, hermH_00, hermH_01, hermH_10, hermH_11, Xobs_00,
+  ̲  ̲ ̲ ̲Xobs_01, X̵o̵b̵s̵_̵1̵0̵,̵ ̵X̵o̵b̵s̵_̵1̵1̵]̵X̲o̲b̲s̲_̲1̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNull.lean:135:38: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.smul_apply,̵ ̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1685/1887] Replayed HeliosLean.FisherNullN3
+warning: HeliosLean/FisherNullN3.lean:126:5: Variable name `hX02` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HeliosLean/FisherNullN3.lean:134:39: This simp argument is unused:
+  X12_10
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X̵1̵2̵_̵1̵0̵,̵ ̵X12_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_12, X12_20, X12_21, X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:134:47: This simp argument is unused:
+  X12_11
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X̵1̵2̵_̵1̵1̵,̵ ̵X12_12, X12_20, X12_21, X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:135:15: This simp argument is unused:
+  X12_20
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_11, X12_12, X̵1̵2̵_̵2̵0̵,̵ ̵X12_21, X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:135:23: This simp argument is unused:
+  X12_21
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_11, X12_12, X12_20, X̵1̵2̵_̵2̵1̵,̵ ̵X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:141:23: This simp argument is unused:
+  X12_01
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X̵1̵2̵_̵0̵1̵,̵ ̵X12_02, X12_10, X12_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_12, X12_20, X12_21, X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:141:31: This simp argument is unused:
+  X12_02
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X̵1̵2̵_̵0̵2̵,̵ ̵X12_10, X12_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_12, X12_20, X12_21, X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:141:47: This simp argument is unused:
+  X12_11
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X̵1̵2̵_̵1̵1̵,̵ ̵X12_12, X12_20, X12_21, X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:141:55: This simp argument is unused:
+  X12_12
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_11, X̵1̵2̵_̵1̵2̵,̵X12_20, X12_21, X12_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:148:39: This simp argument is unused:
+  X01_10
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X̵0̵1̵_̵1̵0̵,̵ ̵X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:148:47: This simp argument is unused:
+  X01_11
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X̵0̵1̵_̵1̵1̵,̵ ̵X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:149:15: This simp argument is unused:
+  X01_20
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X01_12, X̵0̵1̵_̵2̵0̵,̵ ̵X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:149:23: This simp argument is unused:
+  X01_21
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X01_12, X01_20, X̵0̵1̵_̵2̵1̵,̵ ̵X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:155:23: This simp argument is unused:
+  X01_01
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X̵0̵1̵_̵0̵1̵,̵ ̵X01_02, X01_10, X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:155:31: This simp argument is unused:
+  X01_02
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X̵0̵1̵_̵0̵2̵,̵ ̵X01_10, X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:155:47: This simp argument is unused:
+  X01_11
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X̵0̵1̵_̵1̵1̵,̵ ̵X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:155:55: This simp argument is unused:
+  X01_12
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X̵0̵1̵_̵1̵2̵,̵X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:162:15: This simp argument is unused:
+  X01_00
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X̵0̵1̵_̵0̵0̵,̵ ̵X01_01, X01_02, X01_10, X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:162:23: This simp argument is unused:
+  X01_01
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X̵0̵1̵_̵0̵1̵,̵ ̵X01_02, X01_10, X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:163:15: This simp argument is unused:
+  X01_20
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X01_12, X̵0̵1̵_̵2̵0̵,̵ ̵X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:163:23: This simp argument is unused:
+  X01_21
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X01_12, X01_20, X̵0̵1̵_̵2̵1̵,̵ ̵X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:169:15: This simp argument is unused:
+  X01_00
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X̵0̵1̵_̵0̵0̵,̵ ̵X01_01, X01_02, X01_10, X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:169:31: This simp argument is unused:
+  X01_02
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X̵0̵1̵_̵0̵2̵,̵ ̵X01_10, X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:169:39: This simp argument is unused:
+  X01_10
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X̵0̵1̵_̵1̵0̵,̵ ̵X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:169:55: This simp argument is unused:
+  X01_12
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X̵0̵1̵_̵1̵2̵,̵X01_20, X01_21, X01_22] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:176:39: This simp argument is unused:
+  X01_10
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X̵0̵1̵_̵1̵0̵,̵ ̵X01_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_12, X01_20, X01_21, X01_22, h01, h10] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:176:55: This simp argument is unused:
+  X01_12
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X̵0̵1̵_̵1̵2̵,̵X01_20, X01_21, X01_22, h01, h10] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:177:15: This simp argument is unused:
+  X01_20
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X01_12, X̵0̵1̵_̵2̵0̵,̵ ̵X01_21, X01_22, h01, h10] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:177:31: This simp argument is unused:
+  X01_22
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X01_12, X01_20, X01_21, X̵0̵1̵_̵2̵2̵,̵ ̵h01, h10] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:177:44: This simp argument is unused:
+  h10
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X01_00, X01_01, X01_02, X01_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X01_11, X01_12, X01_20, X01_21, X01_22, h̵0̵1̵,̵ ̵h̵1̵0̵]̵h̲0̲1̲]̲ at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:183:15: This simp argument is unused:
+  X12_00
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X̵1̵2̵_̵0̵0̵,̵ ̵X12_01, X12_02, X12_10, X12_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_12, X12_20, X12_21, X12_22, h12, h21] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:183:23: This simp argument is unused:
+  X12_01
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X̵1̵2̵_̵0̵1̵,̵ ̵X12_02, X12_10, X12_11,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_12, X12_20, X12_21, X12_22, h12, h21] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:184:15: This simp argument is unused:
+  X12_20
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_11, X12_12, X̵1̵2̵_̵2̵0̵,̵ ̵X12_21, X12_22, h12, h21] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:184:23: This simp argument is unused:
+  X12_21
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_11, X12_12, X12_20, X̵1̵2̵_̵2̵1̵,̵ ̵X12_22, h12, h21] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:184:44: This simp argument is unused:
+  h21
+
+Hint: Omit it from the simp argument list.
+  simp only [lb, mulApply3, Matrix.sub_apply, Matrix.zero_apply, X12_00, X12_01, X12_02, X12_10,
+  ̲  ̲ ̲ ̲ ̲ ̲X12_11, X12_12, X12_20, X12_21, X12_22, h̵1̵2̵,̵ ̵h̵2̵1̵]̵h̲1̲2̲]̲ at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HeliosLean/FisherNullN3.lean:203:5: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HeliosLean/FisherNullN3.lean:203:7: Variable name `b` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HeliosLean/FisherNullN3.lean:203:9: Variable name `c` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HeliosLean/FisherNullN3.lean:217:38: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.smul_apply,̵ ̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (2953 jobs).
+EXIT STATUS 0
+Tue Nov 24 03:53:24 AM IST 2026

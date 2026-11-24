@@ -1,0 +1,5 @@
+'HELIOS.N2.fisher_null_N2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HELIOS.N2.null_is_real_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HELIOS.N3.fisher_null_N3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HELIOS.N3.null_is_real_shift_N3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HELIOS.GeneralN.fisher_null_generalN' depends on axioms: [propext, Classical.choice, Quot.sound]

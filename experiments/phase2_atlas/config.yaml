@@ -1,0 +1,17 @@
+# Phase 2 — identifiability atlas. DRAFT: values here are a plan, not a registration.
+# Copy into REGISTRATION.md (with tolerances + noise threshold) and commit BEFORE any run.
+molecules:            # keys in helios/models/library.py; only "gate-validated" ones can run
+  - pyrazine_4mode_wmc1996
+  - pyrazine_3mode_sd1988
+  - so2_lvc_mrcisd_plasser2019
+  - butatriene_cation_cattarius2001   # todo: transcribe + gate first
+  - fulvene_lvc_gsw2024               # todo
+  - ethene_lvc_gsw2024                # todo
+observables: [diabatic_pops, adiabatic_pops, absorption, trpes_like]
+initial_states: ["S_bright x |0>", "S_dark x |0>", "(S1+S2)/sqrt2 x |0>", "S_bright x |1 coupling mode>"]
+windows_fs: [[0, 50], [0, 200], [0, 1000]]
+noise: ["white:0.01", "white:0.05"]
+identifiability_threshold: "TO REGISTER (noise-scaled, e.g. eigval * T_obs >= 1 / sigma^2)"
+compute:
+  backend: jax_fp64        # helios/jaxprop.py; needs a FP64-capable GPU (A100/H100) for >4 modes
+  basis: "per molecule, from the gate's converged ladder (s_ref), never smaller"

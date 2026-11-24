@@ -1,0 +1,9 @@
+Tue Nov 24 03:52:58 AM IST 2026
+Lake version 5.0.0-src+fd00994 (Lean version 4.31.0-rc1)
+Lean (version 4.31.0-rc1, x86_64-unknown-linux-gnu, commit fd009949156901e6cf15b6d9bf1122294b8e697a, Release)
+warning: no targets specified and no default targets configured
+  Note: This will be an error in a future version of Lake.
+  Hint: This warning (or error) can be suppressed with '--allow-empty'.
+Nothing to build.
+EXIT STATUS 0
+Tue Nov 24 03:53:02 AM IST 2026

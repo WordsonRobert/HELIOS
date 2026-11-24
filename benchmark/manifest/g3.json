@@ -1,0 +1,508 @@
+{
+ "script": "scripts/g3/g3_score.py",
+ "registration": "R3",
+ "git_commit": "e08a7d2a21f503f86fde5e0842fcf35c84e3e549",
+ "G3a": {
+  "source": "Worth, Meyer, Cederbaum, JCP 105, 4412 (1996), doi:10.1063/1.472327, Table I p. 4414, Eq. (10)",
+  "fock": {
+   "1": {
+    "nbasis": [
+     20,
+     28,
+     20,
+     14
+    ],
+    "X_out0.1": {
+     "G3a.1": 0.1382562893231241,
+     "G3a.2": 0.48434946554167885,
+     "G3a.3": 0.14940101942483763,
+     "diag": {
+      "t_m1": 65.4,
+      "t_p": 84.0,
+      "t_m3": 103.9
+     }
+    },
+    "X_out0.05": {
+     "G3a.1": 0.1382562893231241,
+     "G3a.2": 0.4843570301923481,
+     "G3a.3": 0.1493966112508003,
+     "diag": {
+      "t_m1": 65.4,
+      "t_p": 83.95,
+      "t_m3": 103.95
+     }
+    },
+    "top2": [
+     0.0013811860262792734,
+     0.0002928570266915241,
+     2.6218864210350003e-06,
+     1.4788288825785522e-06
+    ],
+    "norm_dev": 3.459454944731988e-13,
+    "wall_s": 635.0897116661072
+   },
+   "2": {
+    "nbasis": [
+     26,
+     36,
+     26,
+     18
+    ],
+    "X_out0.1": {
+     "G3a.1": 0.13822786913182614,
+     "G3a.2": 0.48431356829200367,
+     "G3a.3": 0.14902836713515422,
+     "diag": {
+      "t_m1": 65.4,
+      "t_p": 84.0,
+      "t_m3": 104.0
+     }
+    },
+    "X_out0.05": {
+     "G3a.1": 0.13822764805323218,
+     "G3a.2": 0.48431898796846135,
+     "G3a.3": 0.14902345415468768,
+     "diag": {
+      "t_m1": 65.45,
+      "t_p": 83.95,
+      "t_m3": 103.95
+     }
+    },
+    "top2": [
+     1.6880562202570239e-06,
+     2.1061494147047744e-07,
+     6.439306682899274e-10,
+     1.0654682163379827e-09
+    ],
+    "norm_dev": 3.4772185131259903e-13,
+    "wall_s": 1791.944244146347
+   },
+   "3": null,
+   "4": null
+  },
+  "ladder_pairs": {
+   "L1_vs_L2": {
+    "E_big": {
+     "G3a.1": 2.8641269891910293e-05,
+     "G3a.2": 3.047757321750222e-05,
+     "G3a.3": 0.00037756527014995434
+    },
+    "pass": true
+   }
+  },
+  "s_ref_rung": 1,
+  "so_registration": "R3",
+  "so": {
+   "X_ind": {
+    "npts": [
+     60,
+     64,
+     48,
+     40
+    ],
+    "box": [
+     [
+      -11.0,
+      11.0
+     ],
+     [
+      -11.0,
+      11.0
+     ],
+     [
+      -10.0,
+      8.0
+     ],
+     [
+      -9.0,
+      7.0
+     ]
+    ],
+    "dt": 0.1,
+    "X": {
+     "G3a.1": 0.13822114772177546,
+     "G3a.2": 0.484302528133061,
+     "G3a.3": 0.1490166715847926,
+     "diag": {
+      "t_m1": 65.4,
+      "t_p": 84.0,
+      "t_m3": 104.0
+     }
+    },
+    "edge_norm_max": 8.52546916231501e-11,
+    "edge_by_end": {
+     "mode0_lo": 7.34797771977329e-17,
+     "mode0_hi": 4.213816512310456e-15,
+     "mode1_lo": 1.1422172799543062e-17,
+     "mode1_hi": 8.525091219755344e-11,
+     "mode2_lo": 1.2610452921822093e-15,
+     "mode2_hi": 7.247612217256764e-11,
+     "mode3_lo": 7.939271914415345e-16,
+     "mode3_hi": 2.9007865288718844e-13
+    },
+    "max_norm_dev": 8.72635297355373e-14,
+    "wall_s": 1245.9527139663696,
+    "maxrss_MB": 1351.97265625
+   },
+   "check": {
+    "npts": [
+     80,
+     80,
+     60,
+     50
+    ],
+    "box": [
+     [
+      -11.0,
+      11.0
+     ],
+     [
+      -11.0,
+      11.0
+     ],
+     [
+      -10.0,
+      8.0
+     ],
+     [
+      -9.0,
+      7.0
+     ]
+    ],
+    "dt": 0.05,
+    "X": {
+     "G3a.1": 0.1382261648279946,
+     "G3a.2": 0.48430932342230143,
+     "G3a.3": 0.1490252658437945,
+     "diag": {
+      "t_m1": 65.4,
+      "t_p": 84.0,
+      "t_m3": 104.0
+     }
+    },
+    "edge_norm_max": 5.0772941479682906e-12,
+    "edge_by_end": {
+     "mode0_lo": 2.2769972869452117e-18,
+     "mode0_hi": 5.662315961190662e-17,
+     "mode1_lo": 6.991525778900305e-18,
+     "mode1_hi": 5.077220212755213e-12,
+     "mode2_lo": 8.34028703091455e-17,
+     "mode2_hi": 3.414747881122466e-12,
+     "mode3_lo": 3.9779868897286113e-17,
+     "mode3_hi": 8.060730769561411e-15
+    },
+    "max_norm_dev": 1.2934098236883074e-13,
+    "wall_s": 6120.319772005081,
+    "maxrss_MB": 3048.41015625
+   }
+  },
+  "so_self_check": {
+   "E": {
+    "G3a.1": 5.0171062191406435e-06,
+    "G3a.2": 6.7952892404132825e-06,
+    "G3a.3": 8.594259001903914e-06
+   },
+   "check_edge_ok": true
+  },
+  "so_valid": true,
+  "so_reason": null,
+  "scored": {
+   "G3a.1": {
+    "X": 0.1382562893231241,
+    "target": 0.14,
+    "tol": 0.03,
+    "dev": -0.0017437106768759258,
+    "E_big": 2.8641269891910293e-05,
+    "E_ind": 3.5141601348626095e-05,
+    "errbar": 3.5141601348626095e-05,
+    "bar": 0.01,
+    "within_tol": true
+   },
+   "G3a.2": {
+    "X": 0.48434946554167885,
+    "target": 0.48,
+    "tol": 0.03,
+    "dev": 0.004349465541678865,
+    "E_big": 3.047757321750222e-05,
+    "E_ind": 4.693740861783091e-05,
+    "errbar": 4.693740861783091e-05,
+    "bar": 0.01,
+    "within_tol": true
+   },
+   "G3a.3": {
+    "X": 0.14940101942483763,
+    "target": 0.2,
+    "tol": null,
+    "dev": -0.05059898057516238,
+    "E_big": 0.00037756527014995434,
+    "E_ind": 0.00038434784004504063,
+    "errbar": 0.00038434784004504063,
+    "bar": 0.01,
+    "within_tol": true,
+    "margin_below_0.2": 0.05059898057516238
+   }
+  },
+  "convergence_demonstrated": true,
+  "diag_s_ref": {
+   "t_m1": 65.4,
+   "t_p": 84.0,
+   "t_m3": 103.9
+  },
+  "verdict": "PASS"
+ },
+ "G3b": {
+  "source": "Schneider, Domcke, CPL 150, 235 (1988), doi:10.1016/0009-2614(88)80034-4, Table 1 p. 237, Eq. (1)",
+  "fock": {
+   "1": {
+    "nbasis": [
+     21,
+     16,
+     26
+    ],
+    "X_out0.5": {
+     "G3b": 0.33566029992106555,
+     "diag": {
+      "n_samples_600_1200": 1201,
+      "t_first_P2_below_0.5": 24.5
+     }
+    },
+    "X_out0.25": {
+     "G3b": 0.33565951247668496,
+     "diag": {
+      "n_samples_600_1200": 2401,
+      "t_first_P2_below_0.5": 24.5
+     }
+    },
+    "top2": [
+     0.004706206975402476,
+     0.009345029094487823,
+     0.004188177191558968
+    ],
+    "norm_dev": 2.9004576518332215e-12,
+    "wall_s": 78.4516351222992
+   },
+   "2": {
+    "nbasis": [
+     27,
+     21,
+     33
+    ],
+    "X_out0.5": {
+     "G3b": 0.3353326640301147,
+     "diag": {
+      "n_samples_600_1200": 1201,
+      "t_first_P2_below_0.5": 25.0
+     }
+    },
+    "X_out0.25": {
+     "G3b": 0.33533190644778943,
+     "diag": {
+      "n_samples_600_1200": 2401,
+      "t_first_P2_below_0.5": 24.75
+     }
+    },
+    "top2": [
+     7.361986148404476e-05,
+     0.00023015898751698914,
+     4.468926666943354e-05
+    ],
+    "norm_dev": 2.3094859358252506e-12,
+    "wall_s": 149.48386597633362
+   },
+   "3": null,
+   "4": null
+  },
+  "ladder_pairs": {
+   "L1_vs_L2": {
+    "E_big": {
+     "G3b": 0.0003283934732761229
+    },
+    "pass": true
+   }
+  },
+  "s_ref_rung": 1,
+  "R3_record": {
+   "verdict_under_R3": "BLOCKED",
+   "X_ind_edge_norm_max": 4.472575123579723e-06,
+   "box": [
+    [
+     -10.0,
+     10.0
+    ],
+    [
+     -8.0,
+     10.0
+    ],
+    [
+     -11.0,
+     10.0
+    ]
+   ],
+   "npts": [
+    48,
+    48,
+    60
+   ],
+   "X": {
+    "G3b": 0.33534570796436924,
+    "diag": {
+     "n_samples_600_1200": 1201,
+     "t_first_P2_below_0.5": 25.0
+    }
+   }
+  },
+  "so_registration": "R3a",
+  "so": {
+   "X_ind": {
+    "npts": [
+     72,
+     72,
+     90
+    ],
+    "box": [
+     [
+      -12.0,
+      12.0
+     ],
+     [
+      -10.0,
+      12.0
+     ],
+     [
+      -13.0,
+      12.0
+     ]
+    ],
+    "dt": 0.05,
+    "X": {
+     "G3b": 0.3353457079614506,
+     "diag": {
+      "n_samples_600_1200": 1201,
+      "t_first_P2_below_0.5": 25.0
+     }
+    },
+    "edge_norm_max": 6.184701993485607e-14,
+    "edge_by_end": {
+     "mode0_lo": 2.274126730692892e-19,
+     "mode0_hi": 1.3268889512521195e-17,
+     "mode1_lo": 1.3107451668993235e-18,
+     "mode1_hi": 8.118164487232686e-21,
+     "mode2_lo": 6.394780598791071e-20,
+     "mode2_hi": 6.18439175869514e-14
+    },
+    "max_norm_dev": 9.91173809694601e-12,
+    "wall_s": 456.38857412338257,
+    "maxrss_MB": 209.1796875
+   },
+   "check": {
+    "npts": [
+     90,
+     90,
+     120
+    ],
+    "box": [
+     [
+      -12.0,
+      12.0
+     ],
+     [
+      -10.0,
+      12.0
+     ],
+     [
+      -13.0,
+      12.0
+     ]
+    ],
+    "dt": 0.025,
+    "X": {
+     "G3b": 0.3353450693673198,
+     "diag": {
+      "n_samples_600_1200": 1201,
+      "t_first_P2_below_0.5": 25.0
+     }
+    },
+    "edge_norm_max": 3.254403451664324e-15,
+    "edge_by_end": {
+     "mode0_lo": 1.428404773791509e-20,
+     "mode0_hi": 4.268933248044307e-19,
+     "mode1_lo": 9.761032714598722e-20,
+     "mode1_hi": 2.6432025599013816e-22,
+     "mode2_lo": 5.756334154346865e-20,
+     "mode2_hi": 3.2542573455354573e-15
+    },
+    "max_norm_dev": 7.572609206363268e-12,
+    "wall_s": 4080.8689048290253,
+    "maxrss_MB": 381.47265625
+   }
+  },
+  "so_self_check": {
+   "E": {
+    "G3b": 6.385941307973653e-07
+   },
+   "check_edge_ok": true
+  },
+  "so_valid": true,
+  "so_reason": null,
+  "scored": {
+   "G3b": {
+    "X": 0.33566029992106555,
+    "target": 0.3,
+    "tol": 0.05,
+    "dev": 0.035660299921065564,
+    "E_big": 0.0003283934732761229,
+    "E_ind": 0.00031459195961497377,
+    "errbar": 0.0003283934732761229,
+    "bar": 0.016666666666666666,
+    "within_tol": true
+   }
+  },
+  "convergence_demonstrated": true,
+  "diag_s_ref": {
+   "n_samples_600_1200": 1201,
+   "t_first_P2_below_0.5": 24.5
+  },
+  "verdict": "PASS",
+  "check_env_comparison": {
+   "base_py313_X": 0.3353450693673198,
+   "helios_X": 0.3353450693673198,
+   "abs_diff_X": 0.0,
+   "max_abs_diff_populations_all_t": 7.771561172376096e-16,
+   "same_output_times": true,
+   "edge_norm_max": {
+    "base_py313": 3.254403451664324e-15,
+    "helios": 3.254403451664324e-15
+   },
+   "bar_G3b": 0.016666666666666666
+  },
+  "so_environment_note": "The first R3a check run was cut off at t = 1118 fs by an abrupt reboot (logs/g3_G3b_R3a_so_check_INTERRUPTED.log). It was relaunched under base Python 3.13.11 / numpy 2.4.6 by mistake (logs/g3_G3b_R3a_so_check_base_py313.log), then rerun under the helios env as R3b requires (logs/g3_G3b_R3a_so_check.log); only the helios run is scored."
+ },
+ "pytest": {
+  "returncode": 0,
+  "summary": "41 passed in 30.23s",
+  "python": "3.11.15",
+  "numpy": "1.26.4"
+ },
+ "verdict": "PASS",
+ "verdict_note": "PASS additionally requires the full pytest suite (rule 0.6): 41 passed in 30.23s (Python 3.11.15)",
+ "figure_digitisation": "None. Every G3 target is a number stated in the papers' text (Worth 1996 p. 4421; Schneider & Domcke 1988 p. 241). No value was read from a published figure, so no digitisation method or digitisation uncertainty applies. R3 registered no digitised target.",
+ "manifest_provenance": {
+  "g3_G3a_fock_L1.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3a_fock_L2.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3a_so_ind.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3a_so_check.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3b_fock_L1.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3b_fock_L2.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3b_so_ind.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3b_R3a_so_ind.json": "env provenance unrecorded (pre-R3b)",
+  "g3_G3b_R3a_so_check.json": "helios env recorded"
+ },
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_worktree_clean": true
+}

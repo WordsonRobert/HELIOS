@@ -1,0 +1,19 @@
+G4S SO grid [200, 120, 120] dt 0.005 every 200 setup 7 s, maxrss 753 MB
+Traceback (most recent call last):
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/runs.py", line 204, in <module>
+    main()
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/runs.py", line 199, in main
+    {"tl": run_tl, "fd": run_fd, "red": run_red, "so": run_so, "sofd": run_sofd, "expm": run_expm,
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/runs.py", line 136, in run_so
+    tt, pops, edge, g, npts, dt = _so(f, f.theta_star, a.role == "check", t0)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wordson22/projects/HELIOS/benchmark/scripts/g4/runs.py", line 129, in _so
+    tt, pops, edge, _ = g.propagate_lean(psi0, [(fam.T_F, dt, every)], monitor=monitor_factory(t0))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wordson22/projects/HELIOS/benchmark/helios_ref/grid_so.py", line 187, in propagate_lean
+    pool = ThreadPoolExecutor(nthr)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wordson22/miniconda3/envs/helios/lib/python3.11/concurrent/futures/thread.py", line 150, in __init__
+    self._work_queue = queue.SimpleQueue()
+                       ^^^^^^^^^^^^^^^^^
+AttributeError: module 'queue' has no attribute 'SimpleQueue'

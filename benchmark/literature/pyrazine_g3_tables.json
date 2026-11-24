@@ -1,0 +1,33 @@
+{
+ "_note": "Hand transcription, checked against page images (Schneider-Domcke Table 1 also at 300 dpi). Units eV. Used by scripts/g3/common.py; tests/gate/test_g3_reference.py asserts common.py equals this file.",
+ "G3a": {
+  "citation": "G. A. Worth, H.-D. Meyer, L. S. Cederbaum, J. Chem. Phys. 105, 4412 (1996), doi:10.1063/1.472327",
+  "file": "benchmark_data/literature/PDF.js viewer6.pdf (md5 4ced659e5ab1765c302b0ebad8ead07c)",
+  "table": "Table I, p. 4414 ('Parameters for the 4-mode system Hamiltonian, taken from Krempl et al. (Ref. 4). All values are in eV.')",
+  "hamiltonian": "Eq. (10), p. 4414: sum_V w_V/2 (-d2/dQ2 + Q2) + [[-D,0],[0,D]] + Q10a [[0,l],[l,0]] + sum_T Q_T [[k1,0],[0,k2]]",
+  "rows": {
+   "nu10a": {"omega": 0.0936, "kappa1": null, "kappa2": null},
+   "nu6a": {"omega": 0.0740, "kappa1": -0.0964, "kappa2": 0.1194},
+   "nu1": {"omega": 0.1273, "kappa1": 0.0470, "kappa2": 0.2012},
+   "nu9a": {"omega": 0.1568, "kappa1": 0.1594, "kappa2": 0.0484}
+  },
+  "Delta": 0.4617,
+  "lambda": 0.1825
+ },
+ "G3b": {
+  "citation": "R. Schneider, W. Domcke, Chem. Phys. Lett. 150, 235 (1988), doi:10.1016/0009-2614(88)80034-4",
+  "file": "benchmark_data/literature/PII_ 0009-2614(88)80034-4 - 1-s2.0-0009261488800344-main.pdf (md5 feac8195d1cceb963075b298c9f54eb6)",
+  "table": "Table 1, p. 237. Values in parentheses are those of ref. [14] 'for comparison' and are not used.",
+  "hamiltonian": "Eq. (1a,b), p. 236: [[E1 + H0 + sum_i k_i(1) Q_gi, l Q10a], [l Q10a, E2 + H0 + sum_i k_i(2) Q_gi]], H0 = sum w/2 (-d2/dQ2 + Q2)",
+  "E": {"S1_1B3u": 3.94, "S2_1B2u": 4.84, "E2_minus_E1": 0.90},
+  "rows": {
+   "nu1": {"kappa1": 0.037, "kappa2": -0.254, "omega": 0.126},
+   "nu6a": {"kappa1": -0.105, "kappa2": 0.149, "omega": 0.074},
+   "nu10a": {"lambda": 0.262, "omega": 0.118}
+  },
+  "parenthesised_ref14_not_used": {
+   "E2_minus_E1": 1.16, "nu1": {"kappa1": 0.034, "kappa2": 0.178, "omega": 0.120},
+   "nu6a": {"kappa1": -0.084, "kappa2": -0.028, "omega": 0.073}, "nu10a": {"lambda": 0.251, "omega": 0.114}
+  }
+ }
+}

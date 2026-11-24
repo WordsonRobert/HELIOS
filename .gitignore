@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+!benchmark/evidence/old_pyc/**/*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+env/
+# large / non-redistributable data lives in $HELIOS_DATA, never in git
+benchmark_data/
+*.npz
+*.h5
+*.hdf5
+*.pdf
+checkpoints/
+# Lean build outputs
+frhm_LEAN/.lake/

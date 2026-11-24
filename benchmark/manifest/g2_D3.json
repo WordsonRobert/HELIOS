@@ -1,0 +1,20 @@
+{
+ "script": "scripts/g2/d3_soc_convention.py",
+ "sources": [
+  "SHARC manual 6.9.1 (pp. 80-81), 8.16 eqs 8.84-8.90 (p. 159)",
+  "sharc/bin/SHARC_LVC.py read_LVC_mat (R + i*I, mat[i][j] = row i, col j), itnmstates",
+  "sharc/bin/create_LVCparam.py:79,253-283 (SOC I written only if some |Im| > 1e-5 Eh)"
+ ],
+ "max_abs_W0_minus_SHARC_definition_eV": 0.0,
+ "orientation_check_row0_col7": [
+  -0.01813268791230302,
+  -0.01813268791230302
+ ],
+ "SOC_I_block_present": false,
+ "imag_part_used": 0.0,
+ "W0_hermitian_max_dev": 0.0,
+ "state_order_matches_SHARC_docstring": true,
+ "omitted_imag_bound_Eh": 1e-05,
+ "omitted_imag_bound_cm": 2.1947460000000003,
+ "convention_error_found": false
+}

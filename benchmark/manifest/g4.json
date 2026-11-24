@@ -1,0 +1,128 @@
+{
+ "script": "scripts/g4/g4_score.py",
+ "registration": "R1, R1a, R4",
+ "G4P": {
+  "source": "Worth, Meyer, Cederbaum, JCP 105, 4412 (1996), doi:10.1063/1.472327, Table I p. 4414, Eq. (10)",
+  "params": [
+   "E_S1",
+   "E_S2",
+   "kappa_S1_nu6a",
+   "kappa_S1_nu1",
+   "kappa_S1_nu9a",
+   "kappa_S2_nu6a",
+   "kappa_S2_nu1",
+   "kappa_S2_nu9a",
+   "lambda_nu10a"
+  ],
+  "theta_star": [
+   -0.4617,
+   0.4617,
+   -0.0964,
+   0.047,
+   0.1594,
+   0.1194,
+   0.2012,
+   0.0484,
+   0.1825
+  ],
+  "T_F": 120.0,
+  "dt_F": 1.0,
+  "init_state": "S2",
+  "ladder_pairs": {},
+  "s_ref_rung": null,
+  "G4.0": "PENDING",
+  "verdict": "PENDING"
+ },
+ "G4S": {
+  "source": "Plasser et al., PCCP 21, 57 (2019), doi:10.1039/C8CP05662E, ESI zip Fig4/Params_MR-CISD (singlet block)",
+  "params": [
+   "eps_1A1",
+   "eps_1B1",
+   "eps_1A2",
+   "eps_1B2",
+   "kappa_1A1_mode7",
+   "kappa_1B1_mode7",
+   "kappa_1A2_mode7",
+   "kappa_1B2_mode7",
+   "kappa_1A1_mode8",
+   "kappa_1B1_mode8",
+   "kappa_1A2_mode8",
+   "kappa_1B2_mode8",
+   "lambda_1A1_1B2_mode9",
+   "lambda_1B1_1A2_mode9"
+  ],
+  "theta_star": [
+   0.0,
+   4.226684322435169,
+   4.595058714084891,
+   8.403897710649845,
+   -0.017640842378020778,
+   0.028991283020330615,
+   -0.21573050958882506,
+   -0.13062172894113275,
+   -0.0249083505710524,
+   0.29438638210214546,
+   0.44453609026884405,
+   0.46366297366114406,
+   0.4514913205933167,
+   -0.15127054516617053
+  ],
+  "T_F": 100.0,
+  "dt_F": 1.0,
+  "init_state": "1B1",
+  "ladder_pairs": {},
+  "s_ref_rung": null,
+  "G4.0": "PENDING",
+  "verdict": "PENDING"
+ },
+ "G4.1": {
+  "G4P_red": null,
+  "M2": {
+   "nbasis": [
+    40
+   ],
+   "dim": 80,
+   "E_rel": 6.822712220971165e-13,
+   "y_diff": 4.64184246595778e-13,
+   "bar": 1e-08,
+   "pass": true,
+   "torch": "2.5.1+cu121"
+  }
+ },
+ "G4.1_verdict": "PENDING",
+ "G4.4": false,
+ "method4": {
+  "object": "frozen-nuclei electronic dynamics averaged over 20 Wigner geometries, 3 states, I = mean_Q sum_t J^T J dt (no sigma); differs from the G4 vibronic FIM",
+  "eig_old": [
+   -1.6539690854284905e-14,
+   0.0,
+   3.2509697461256405e-31,
+   4.5276094405269444e-15,
+   1.2685301728788481e-14,
+   4.551205750937453e-14,
+   29.380596257865747,
+   68.5583996884317,
+   271.92944126237956,
+   614.5807281287048
+  ],
+  "numerical_rank_old": 4
+ },
+ "pytest": {
+  "returncode": 0,
+  "summary": "41 passed in 46.90s"
+ },
+ "verdict": "PENDING",
+ "manifest_provenance": {
+  "g4_M2_m2m3": "helios env recorded",
+  "g4_method4": "helios env recorded"
+ },
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "fcf2f72818ae5efd4e31ea4ef73eb30086c624f3",
+ "git_worktree_clean": true
+}

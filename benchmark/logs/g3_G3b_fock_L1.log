@@ -1,0 +1,46 @@
+G3b L1 nbasis (21, 16, 26) dim 17472 bounds (3.8025, 13.3069) dt_out 0.25
+  t=  921.50 fs  P2=0.29691  norm-1=-2.2e-12  wall 60 s
+{
+ "script": "scripts/g3/g3_fock.py",
+ "model": "G3b",
+ "rung": 1,
+ "nbasis": [
+  21,
+  16,
+  26
+ ],
+ "git_commit": "082b266d71e36191bf0cb821a80ede0ee50f13c9",
+ "dt_out_run": 0.25,
+ "dt_ref": 0.5,
+ "t_end": 1200.0,
+ "X_out0.5": {
+  "G3b": 0.33566029992106555,
+  "diag": {
+   "n_samples_600_1200": 1201,
+   "t_first_P2_below_0.5": 24.5
+  }
+ },
+ "X_out0.25": {
+  "G3b": 0.33565951247668496,
+  "diag": {
+   "n_samples_600_1200": 2401,
+   "t_first_P2_below_0.5": 24.5
+  }
+ },
+ "top2_level_weight_max_per_mode": [
+  0.004706206975402476,
+  0.009345029094487823,
+  0.004188177191558968
+ ],
+ "cheb": {
+  "Emin": 3.802537064209668,
+  "Emax": 13.30685616155861,
+  "cheb_terms": {
+   "0.25": 17
+  },
+  "max_norm_dev": 2.9004576518332215e-12
+ },
+ "wall_s": 78.4516351222992,
+ "maxrss_MB": 61.71484375,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g3/G3b_fock_L1.npz"
+}

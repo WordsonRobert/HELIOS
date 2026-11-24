@@ -1,0 +1,103 @@
+{
+ "registration": "R3b",
+ "meaning": "Manifests written before R3b. They carry no env record; the env they were made under is unrecorded (except where known_env says otherwise). Accepted by scorers only with these exact bytes, and flagged 'env provenance unrecorded (pre-R3b)'.",
+ "manifests": {
+  "diag_old3d_discrepancy.json": {
+   "sha256": "5c2af7618649dedd467997fce2e576c5fe09ac003489f2665ffd1500b4b2f787"
+  },
+  "diag_table1_propagator.json": {
+   "sha256": "fafefcce2625d9b2e48fef9196ebd41890d8c668aedfb5fd5d77d3156b56d61a"
+  },
+  "diag_window_analysis.json": {
+   "sha256": "a7df96d600984fd4bb3a8fb1e7f863e2e8162629376a37377a1d9b7c494cee13"
+  },
+  "g1.json": {
+   "sha256": "73c4967235a04b0942c937027a77fb9d2ceaea14d35843193553ad2f2ea470c0"
+  },
+  "g1_run1.json": {
+   "sha256": "459915bf640b8216ceefafc87220f37d284eb0a9e288ceee56112a177e218ba5"
+  },
+  "g2.json": {
+   "sha256": "e600fa50ecb4318a6595be99aa0e4ad8c3a856155457131758e494a8e40eb843"
+  },
+  "g2_D2a.json": {
+   "sha256": "b7e7646c6478a8be6eba1c400213923d334f128c0be58975c3fe5045fa5857e6"
+  },
+  "g2_D2b.json": {
+   "sha256": "ca16fe871307de8fc783a2cb84d01f55f464265db55776e7aea32a670c63c14e"
+  },
+  "g2_D2c.json": {
+   "sha256": "69cdf43819c943935ee79ffaa8909477e309d96b3a431618f82db3838eff4b23"
+  },
+  "g2_D3.json": {
+   "sha256": "26c50ea0f9cff6a0827490cc8deeaeb979c18555bdd573702ea51d1b823260f8"
+  },
+  "g2_R2.json": {
+   "sha256": "2a11a209e0a956c6252d6eaa11212c4949f8b0775aec66adb12019cc0edc15d6"
+  },
+  "g2_R2a_so_n64_dt0.05.json": {
+   "sha256": "ba75c610d688f93e99f42c2361a7029db8553a1e811c2ab6970a1a2152f43ff9"
+  },
+  "g2_R2a_so_n80_dt0.025.json": {
+   "sha256": "67e2f5e6d9c3bdd34680c7f35692ec419a15efeb1771d1858b64e40593238355"
+  },
+  "g2_esi_diff.json": {
+   "sha256": "8f3939d31cbc4020b2045a47f47b5ebcef52faf16db7c2f837bf047d38458323"
+  },
+  "g2_fock_L1.json": {
+   "sha256": "dc7d7daaa4de01e72886e66d930e2f128bc3a9cd3d6adcaea76481867e419604"
+  },
+  "g2_fock_L2.json": {
+   "sha256": "0ecae61ab91d7ff2245429864f5df7ab4da424c4569d39e1933967e1cc9743e6"
+  },
+  "g2_fock_L3.json": {
+   "sha256": "bd79ba4d478c10d8b19cb432f09ed68f5039bbf3fba71e1bb58b5aae2b1596ec"
+  },
+  "g2_fock_L4.json": {
+   "sha256": "a1118e77a8afee40bd7446c08e52478a8e35a40fdf2e9932862be13ceeda4419"
+  },
+  "g2_so_n64_dt0.05.json": {
+   "sha256": "801827b6938d158fd3e3caedbc58264e9135100dc521caa46053392b6f0b7791"
+  },
+  "g2_so_n80x64x64_dt0.1_DIAG_box-14_14__-12_10__-10_10.json": {
+   "sha256": "84e9451e215310eee7f8536e73e948984f6ae09516377cc687ef5153746bdcaf"
+  },
+  "g3.json": {
+   "sha256": "467e0e7b89e44a7d446f282ab5adc2f6ecffba4890e46d5b340d742fcb4f1a6f"
+  },
+  "g3_G3a_fock_L1.json": {
+   "sha256": "91eeca2aefe14ed2e0ecf44285154300b7abc598428a7d68caaec1becb2af1ae"
+  },
+  "g3_G3a_fock_L2.json": {
+   "sha256": "bd1d1135ac861d47402f96adc4d5437aa5dbc0c99ce1d79449e0a6e7fb5c0f1b"
+  },
+  "g3_G3a_so_check.json": {
+   "sha256": "fcf94f8dc2626bbf38aee9340ab00ad864918e16fc9560cae5c65d36708ca207"
+  },
+  "g3_G3a_so_ind.json": {
+   "sha256": "631caf377a3a097ad159a1250b76214ef40bc1e16b1d7e2551dcd8c22921dcdb"
+  },
+  "g3_G3b_R3a_so_check_base_py313.json": {
+   "sha256": "20e9fa423c49c71d22a2c90e0e183ff55b94b38b35413ec121c6ec936e0fc3d6",
+   "known_env": "base Python 3.13.11 / numpy 2.4.6 (not the helios env)"
+  },
+  "g3_G3b_R3a_so_ind.json": {
+   "sha256": "9e567fe239248fcb492c54bed13c496757eea03eff20f6ae127f1c8c68586965"
+  },
+  "g3_G3b_fock_L1.json": {
+   "sha256": "5de2ae3d5ca07af934e802fa6a04826776fc9687f8db482f4772de1abf5a6111"
+  },
+  "g3_G3b_fock_L2.json": {
+   "sha256": "bb141e3ff552aef8530253dffd239311ad829e6605f545d94da50fbff48c0db3"
+  },
+  "g3_G3b_so_ind.json": {
+   "sha256": "6231647deacd0a1f71306c73a49d45c4dac7cfc42127c8a0b9e9e3094900e99d"
+  },
+  "g3_box_rule.json": {
+   "sha256": "fa3583479aba24120a7bcec846b1928131f3f3e74dd137b85061aa9e63fe4bc0"
+  },
+  "g3_box_rule_R3a.json": {
+   "sha256": "0090061aaf07f4553b1abc6a9dc8ed9c201d96231232cea3848e6e16b3274733"
+  }
+ }
+}

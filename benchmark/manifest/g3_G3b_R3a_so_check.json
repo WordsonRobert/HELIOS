@@ -1,0 +1,57 @@
+{
+ "script": "scripts/g3/g3_so.py",
+ "model": "G3b",
+ "role": "check",
+ "registration": "R3a",
+ "git_commit": "e08a7d2a21f503f86fde5e0842fcf35c84e3e549",
+ "npts": [
+  90,
+  90,
+  120
+ ],
+ "box": [
+  [
+   -12.0,
+   12.0
+  ],
+  [
+   -10.0,
+   12.0
+  ],
+  [
+   -13.0,
+   12.0
+  ]
+ ],
+ "lowmem_path": false,
+ "dt": 0.025,
+ "dt_out": 0.5,
+ "X": {
+  "G3b": 0.3353450693673198,
+  "diag": {
+   "n_samples_600_1200": 1201,
+   "t_first_P2_below_0.5": 25.0
+  }
+ },
+ "edge_norm_max": 3.254403451664324e-15,
+ "edge_by_end": {
+  "mode0_lo": 1.428404773791509e-20,
+  "mode0_hi": 4.268933248044307e-19,
+  "mode1_lo": 9.761032714598722e-20,
+  "mode1_hi": 2.6432025599013816e-22,
+  "mode2_lo": 5.756334154346865e-20,
+  "mode2_hi": 3.2542573455354573e-15
+ },
+ "max_norm_dev": 7.572609206363268e-12,
+ "wall_s": 4080.8689048290253,
+ "maxrss_MB": 381.47265625,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g3/G3b_R3a_so_check.npz",
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_worktree_clean": true
+}

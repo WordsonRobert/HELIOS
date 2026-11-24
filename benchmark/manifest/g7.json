@@ -1,0 +1,103 @@
+{
+ "script": "scripts/g7_record.py",
+ "registration": "R1 (G7)",
+ "registered_command": "lake build (in frhm_LEAN)",
+ "registered": {
+  "log": "logs/lake_build_gate.log",
+  "exit_status": 0,
+  "error_lines": 0,
+  "sorry_warnings": 0,
+  "warning_lines": 1,
+  "nothing_to_build": true,
+  "no_default_target_warning": true,
+  "build_completed": false,
+  "modules": [],
+  "toolchain": "Lean (version 4.31.0-rc1, x86_64-unknown-linux-gnu, commit fd009949156901e6cf15b6d9bf1122294b8e697a, Release)"
+ },
+ "verdict": "PASS",
+ "finding_vacuous": true,
+ "finding_text": "The registered command built nothing: lakefile.lean declares lean_lib HeliosLean without @[default_target], so `lake build` reports 'no targets specified and no default targets configured ... Nothing to build.' Exit 0 with no error lines meets the R1 bar, but vacuously; the bar is not moved (rule: a badly chosen bar is recorded as a finding, the verdict under it stands).",
+ "lakefile_has_default_target": false,
+ "diagnostic_explicit_target": {
+  "command": "lake build HeliosLean",
+  "log": "logs/lake_build_gate_HeliosLean_DIAG.log",
+  "exit_status": 0,
+  "error_lines": 0,
+  "sorry_warnings": 0,
+  "warning_lines": 52,
+  "nothing_to_build": false,
+  "no_default_target_warning": false,
+  "build_completed": true,
+  "modules": [
+   "HeliosLean.FisherNull",
+   "HeliosLean.FisherNullN3"
+  ],
+  "toolchain": null,
+  "label": "diagnostic, not the registered command, not scored"
+ },
+ "lean_sources_git_status": "clean",
+ "theorems": [
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNull.lean",
+   "line": 111,
+   "statement": "theorem schur_N2 (δH : Mat2) (hX : lb δH Xobs = 0) (hZ : lb δH Zobs = 0) : ∃ c : ℂ, δH = c • (1 : Mat2)"
+  },
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNull.lean",
+   "line": 123,
+   "statement": "theorem fisher_null_N2 (a b : ℝ) (z : ℂ) (_hIrr : z ≠ 0) (_hND : IsNonDegenerate a b z) (δH : Mat2) (_hHerm : δH.IsHermitian) (hComm_X : lb δH Xobs = 0) (hComm_Z : lb δH Zobs = 0) : ∃ c : ℂ, δH = c • (1 : Mat2)"
+  },
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNull.lean",
+   "line": 132,
+   "statement": "theorem null_is_real_shift (δH : Mat2) (hHerm : δH.IsHermitian) (c : ℂ) (hc : δH = c • (1 : Mat2)) : c.im = 0"
+  },
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNullGeneralN.lean",
+   "line": 304,
+   "statement": "theorem schur_generalN (N : ℕ) [NeZero N] (δH : Matrix (Fin N) (Fin N) ℂ) (hHerm  : Matrix.IsHermitian δH) (hcommX : ∀ (k : Fin N) (hk : k.val + 1 < N), lbN N δH (XchainN N k hk) = 0) (hcommY : ∀ (k : Fin N) (hk : k.val + 1 < N), lbN N δH (YchainN N k hk) = 0) : ∃ c : ℂ, δH = c • (1 : Matrix (Fin N) (Fin N) ℂ)"
+  },
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNullGeneralN.lean",
+   "line": 324,
+   "statement": "theorem fisher_null_generalN (N : ℕ) [NeZero N] (δH : Matrix (Fin N) (Fin N) ℂ) (hHerm  : Matrix.IsHermitian δH) (hcommX : ∀ (k : Fin N) (hk : k.val + 1 < N), lbN N δH (XchainN N k hk) = 0) (hcommY : ∀ (k : Fin N) (hk : k.val + 1 < N), lbN N δH (YchainN N k hk) = 0) : ∃ c : ℂ, δH = c • (1 : Matrix (Fin N) (Fin N) ℂ)"
+  },
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNullN3.lean",
+   "line": 123,
+   "statement": "theorem schur_N3 (δH : Mat3) (hX01 : lb δH X01 = 0) (hX12 : lb δH X12 = 0) (hX02 : lb δH X02 = 0) : ∃ c : ℂ, δH = c • (1 : Mat3)"
+  },
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNullN3.lean",
+   "line": 202,
+   "statement": "theorem fisher_null_N3 (a b c : ℝ) (z01 z12 z02 : ℂ) (_hIrr01 : z01 ≠ 0 ∨ z02 ≠ 0) (_hIrr12 : z12 ≠ 0 ∨ z02 ≠ 0) (δH : Mat3) (_hHerm : δH.IsHermitian) (hC_X01 : lb δH X01 = 0) (hC_X12 : lb δH X12 = 0) (hC_X02 : lb δH X02 = 0) : ∃ c : ℂ, δH = c • (1 : Mat3)"
+  },
+  {
+   "file": "frhm_LEAN/HeliosLean/FisherNullN3.lean",
+   "line": 214,
+   "statement": "theorem null_is_real_shift_N3 (δH : Mat3) (hHerm : δH.IsHermitian) (c : ℂ) (hc : δH = c • (1 : Mat3)) : c.im = 0"
+  }
+ ],
+ "axioms_DIAG": {
+  "log": "logs/lean_print_axioms_DIAG.log",
+  "lines": [
+   "'HELIOS.N2.fisher_null_N2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'HELIOS.N2.null_is_real_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'HELIOS.N3.fisher_null_N3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'HELIOS.N3.null_is_real_shift_N3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'HELIOS.GeneralN.fisher_null_generalN' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "sorryAx_used": false
+ },
+ "what_is_formalised": "Schur-type linear algebra for N = 2, N = 3 and general N: a Hermitian δH that commutes with a set of observable matrices (X/Z for N = 2; X01, X12, X02 for N = 3; adjacent X and Y chains for general N) equals c·I with c real. It neither formalises the γ² parameterisation nor a vibronic mechanism: no γ, no nuclear coordinates and no dynamics appear. The step 'Fisher-null direction ⇔ δH commutes with the observables' is assumed through the hypotheses, not proved, and the irreducibility hypotheses of fisher_null_N2/N3 are unused (underscore-prefixed). The content matches the energy-shift null direction that G4 reports descriptively.",
+ "G6_comparison": "pending: G6 has not been run, so there is no G6 classification to compare against",
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "e4b710c597bc41dcc5052b5c62f6edc23966d56b",
+ "git_worktree_clean": false
+}

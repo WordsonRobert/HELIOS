@@ -1,0 +1,82 @@
+G3a L2 nbasis (26, 36, 26, 18) dim 876096 bounds (-0.6825, 13.7969) dt_out 0.05
+  t=    3.85 fs  P2=0.95145  norm-1=-1.1e-14  wall 76 s
+  t=    7.70 fs  P2=0.93066  norm-1=-2.3e-14  wall 136 s
+  t=   11.65 fs  P2=0.86110  norm-1=-3.4e-14  wall 196 s
+  t=   15.60 fs  P2=0.72728  norm-1=-4.6e-14  wall 256 s
+  t=   19.50 fs  P2=0.63920  norm-1=-5.7e-14  wall 317 s
+  t=   23.45 fs  P2=0.54768  norm-1=-6.8e-14  wall 377 s
+  t=   27.45 fs  P2=0.43138  norm-1=-8.0e-14  wall 437 s
+  t=   31.40 fs  P2=0.34733  norm-1=-9.1e-14  wall 498 s
+  t=   35.35 fs  P2=0.28679  norm-1=-1.0e-13  wall 558 s
+  t=   39.30 fs  P2=0.23466  norm-1=-1.1e-13  wall 618 s
+  t=   43.25 fs  P2=0.18175  norm-1=-1.3e-13  wall 679 s
+  t=   47.25 fs  P2=0.14537  norm-1=-1.4e-13  wall 739 s
+  t=   51.45 fs  P2=0.13978  norm-1=-1.5e-13  wall 800 s
+  t=   55.55 fs  P2=0.14480  norm-1=-1.6e-13  wall 860 s
+  t=   59.70 fs  P2=0.13901  norm-1=-1.7e-13  wall 920 s
+  t=   63.90 fs  P2=0.13962  norm-1=-1.9e-13  wall 981 s
+  t=   68.05 fs  P2=0.14453  norm-1=-2.0e-13  wall 1041 s
+  t=   72.20 fs  P2=0.13637  norm-1=-2.1e-13  wall 1101 s
+  t=   76.35 fs  P2=0.21070  norm-1=-2.2e-13  wall 1162 s
+  t=   80.50 fs  P2=0.41861  norm-1=-2.3e-13  wall 1222 s
+  t=   84.65 fs  P2=0.48302  norm-1=-2.5e-13  wall 1282 s
+  t=   88.80 fs  P2=0.45102  norm-1=-2.6e-13  wall 1343 s
+  t=   93.00 fs  P2=0.35544  norm-1=-2.7e-13  wall 1403 s
+  t=   97.20 fs  P2=0.23971  norm-1=-2.8e-13  wall 1463 s
+  t=  101.40 fs  P2=0.16809  norm-1=-2.9e-13  wall 1523 s
+  t=  105.55 fs  P2=0.15159  norm-1=-3.1e-13  wall 1583 s
+  t=  109.70 fs  P2=0.17541  norm-1=-3.2e-13  wall 1643 s
+  t=  113.90 fs  P2=0.20049  norm-1=-3.3e-13  wall 1704 s
+  t=  118.05 fs  P2=0.20179  norm-1=-3.4e-13  wall 1764 s
+{
+ "script": "scripts/g3/g3_fock.py",
+ "model": "G3a",
+ "rung": 2,
+ "nbasis": [
+  26,
+  36,
+  26,
+  18
+ ],
+ "git_commit": "3b7cb9e00dd0039551eaae75297c61e6b335cf3d",
+ "dt_out_run": 0.05,
+ "dt_ref": 0.1,
+ "t_end": 120.0,
+ "X_out0.1": {
+  "G3a.1": 0.13822786913182614,
+  "G3a.2": 0.48431356829200367,
+  "G3a.3": 0.14902836713515422,
+  "diag": {
+   "t_m1": 65.4,
+   "t_p": 84.0,
+   "t_m3": 104.0
+  }
+ },
+ "X_out0.05": {
+  "G3a.1": 0.13822764805323218,
+  "G3a.2": 0.48431898796846135,
+  "G3a.3": 0.14902345415468768,
+  "diag": {
+   "t_m1": 65.45,
+   "t_p": 83.95,
+   "t_m3": 103.95
+  }
+ },
+ "top2_level_weight_max_per_mode": [
+  1.6880562202570239e-06,
+  2.1061494147047744e-07,
+  6.439306682899274e-10,
+  1.0654682163379827e-09
+ ],
+ "cheb": {
+  "Emin": -0.6825211071438013,
+  "Emax": 13.796932025383322,
+  "cheb_terms": {
+   "0.05": 12
+  },
+  "max_norm_dev": 3.4772185131259903e-13
+ },
+ "wall_s": 1791.944244146347,
+ "maxrss_MB": 280.2421875,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g3/G3a_fock_L2.npz"
+}

@@ -1,0 +1,81 @@
+{
+ "label": "G4S",
+ "E0_initial_state": 4.418187864088526,
+ "E_cap": 4.918187864088526,
+ "V_min_lower_adiabatic": -0.004566625779485774,
+ "modes": {
+  "mode7": {
+   "accessible_lo": -12.098201466010813,
+   "accessible_hi": 12.646762298089099,
+   "stretches_along_axis": 1,
+   "box": [
+    -18.0,
+    18.0
+   ],
+   "p_max": 12.372481882578441,
+   "npts": 200,
+   "npts_big": 250
+  },
+  "mode8": {
+   "accessible_lo": -8.083038586843792,
+   "accessible_hi": 8.427879869431273,
+   "stretches_along_axis": 1,
+   "box": [
+    -14.0,
+    14.0
+   ],
+   "p_max": 8.255459270565234,
+   "npts": 120,
+   "npts_big": 150
+  },
+  "mode9": {
+   "accessible_lo": -8.6073676179935,
+   "accessible_hi": 8.607367617993502,
+   "stretches_along_axis": 1,
+   "box": [
+    -14.0,
+    14.0
+   ],
+   "p_max": 7.517278375499025,
+   "npts": 120,
+   "npts_big": 150
+  }
+ },
+ "box": [
+  [
+   -18.0,
+   18.0
+  ],
+  [
+   -14.0,
+   14.0
+  ],
+  [
+   -14.0,
+   14.0
+  ]
+ ],
+ "npts": [
+  200,
+  120,
+  120
+ ],
+ "npts_big": [
+  250,
+  150,
+  150
+ ],
+ "grid_points": 2880000,
+ "grid_points_big": 5625000,
+ "script": "scripts/g4/box_g4s.py",
+ "rule": "R3b (REGISTRATION.md 0.7)",
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "ab555ce4996f01721ae950b340fdc00f45ccda60",
+ "git_worktree_clean": true
+}

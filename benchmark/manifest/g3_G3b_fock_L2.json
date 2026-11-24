@@ -1,0 +1,44 @@
+{
+ "script": "scripts/g3/g3_fock.py",
+ "model": "G3b",
+ "rung": 2,
+ "nbasis": [
+  27,
+  21,
+  33
+ ],
+ "git_commit": "082b266d71e36191bf0cb821a80ede0ee50f13c9",
+ "dt_out_run": 0.25,
+ "dt_ref": 0.5,
+ "t_end": 1200.0,
+ "X_out0.5": {
+  "G3b": 0.3353326640301147,
+  "diag": {
+   "n_samples_600_1200": 1201,
+   "t_first_P2_below_0.5": 25.0
+  }
+ },
+ "X_out0.25": {
+  "G3b": 0.33533190644778943,
+  "diag": {
+   "n_samples_600_1200": 2401,
+   "t_first_P2_below_0.5": 24.75
+  }
+ },
+ "top2_level_weight_max_per_mode": [
+  7.361986148404476e-05,
+  0.00023015898751698914,
+  4.468926666943354e-05
+ ],
+ "cheb": {
+  "Emin": 3.757722405016081,
+  "Emax": 15.592403780431624,
+  "cheb_terms": {
+   "0.25": 19
+  },
+  "max_norm_dev": 2.3094859358252506e-12
+ },
+ "wall_s": 149.48386597633362,
+ "maxrss_MB": 66.51953125,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g3/G3b_fock_L2.npz"
+}

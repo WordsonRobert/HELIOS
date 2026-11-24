@@ -1,0 +1,11 @@
+52c2555601a74e1aa50ff5ca4c6b70f16c54ca69a3fc10984d12af0efab32268  /home/wordson22/projects/HELIOS/core/__pycache__/fisher.cpython-311.pyc
+b1fdf81b41a0862984d7113368e087633163038ff125abfc809facf08f5489ea  /home/wordson22/projects/HELIOS/core/__pycache__/fisher.cpython-313.pyc
+25c89f6eca2cb4d6a11ebe64a2e747e7d3608d2edab6c7380cc75ad9634523cb  /home/wordson22/projects/HELIOS/core/__pycache__/frhm.cpython-311.pyc
+410ce6b6b4056d526ae3e3d47e9ef06852d217ee609a9202a49c6ad923c2c0db  /home/wordson22/projects/HELIOS/core/__pycache__/hamiltonian.cpython-311.pyc
+acfbd5a09f72ecf3a8ab65c49b4866a5494c5e4dfdf4f401e828c2d41849eca1  /home/wordson22/projects/HELIOS/core/__pycache__/hamiltonian.cpython-313.pyc
+b2bc3a905870c736eb22387df2920a7e643d6ee93a3c950f978422aa1f3abf54  /home/wordson22/projects/HELIOS/core/__pycache__/__init__.cpython-311.pyc
+64338453b9231a18850c1b9e321d2493d86c8347f5fb9947596cd763c3539e50  /home/wordson22/projects/HELIOS/core/__pycache__/__init__.cpython-313.pyc
+057a3b6e1af36a30cb4a5104317109b542897de40aa55ef78c9822a0ec2b6b4c  /home/wordson22/projects/HELIOS/core/__pycache__/propagator.cpython-311.pyc
+20e85b17ec0cb8bcb5f8476777396729b4aa26e2105f6ada9a9752366a0ebc16  /home/wordson22/projects/HELIOS/core/__pycache__/wavepacket3d.cpython-311.pyc
+4ef4b590cb519e22cf4699d03936b45bd770d0d95ab3d4e4abdd0d474fb6cb18  /home/wordson22/projects/HELIOS/core/__pycache__/wavepacket3d.cpython-313.pyc
+d099ebd0f3023d3bb69029cd14b2240995e63ae4bd14ef0702bafda32782e50f  /home/wordson22/projects/HELIOS/core/__pycache__/wavepacket.cpython-311.pyc

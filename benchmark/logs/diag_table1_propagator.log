@@ -1,0 +1,7 @@
+idx   0 A: D_dyn stored 4.663426582966e-02 recomputed 4.663426582966e-02 rel 7.77e-16 | FRHM rel 0.00e+00
+idx   1 A: D_dyn stored 5.048416135713e-02 recomputed 5.048416135713e-02 rel 6.66e-16 | FRHM rel 0.00e+00
+idx  50 B: D_dyn stored 5.573478911216e-02 recomputed 5.573478911216e-02 rel 0.00e+00 | FRHM rel 0.00e+00
+idx 100 C: D_dyn stored 3.799247787421e-02 recomputed 3.799247787421e-02 rel 1.44e-15 | FRHM rel 0.00e+00
+idx 150 D: D_dyn stored 4.835544005895e-02 recomputed 4.835544005895e-02 rel 1.55e-15 | FRHM rel 0.00e+00
+idx 199 D: D_dyn stored 4.117457006012e-02 recomputed 4.117457006012e-02 rel 1.33e-15 | FRHM rel 0.00e+00
+FIM v1 vs pyrazine_FIM.h5: 0.0 | 3D ref P_S2(50,200): [0.9905838314664217, 0.97840001892549]

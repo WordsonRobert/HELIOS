@@ -1,0 +1,114 @@
+G3a SO grid [80, 80, 60, 50] box [(-11.0, 11.0), (-11.0, 11.0), (-10.0, 8.0), (-9.0, 7.0)] dt 0.05 out every 2 setup 15 s, maxrss 1806 MB
+  t=    1.00 fs  P2=0.96787  norm-1=2.0e-15  wall 76 s
+  t=    2.10 fs  P2=0.92326  norm-1=1.6e-15  wall 141 s
+  t=    3.20 fs  P2=0.93520  norm-1=1.3e-15  wall 206 s
+  t=    4.30 fs  P2=0.95783  norm-1=-5.6e-16  wall 271 s
+  t=    5.40 fs  P2=0.95321  norm-1=0.0e+00  wall 334 s
+  t=    6.50 fs  P2=0.94004  norm-1=-5.6e-16  wall 398 s
+  t=    7.60 fs  P2=0.93138  norm-1=2.2e-16  wall 462 s
+  t=    8.70 fs  P2=0.92156  norm-1=-6.7e-16  wall 527 s
+  t=    9.70 fs  P2=0.90703  norm-1=-2.2e-15  wall 588 s
+  t=   10.80 fs  P2=0.88387  norm-1=-2.0e-15  wall 652 s
+  t=   11.90 fs  P2=0.85366  norm-1=-2.7e-15  wall 712 s
+  t=   13.00 fs  P2=0.81775  norm-1=-3.0e-15  wall 777 s
+  t=   14.00 fs  P2=0.78236  norm-1=-3.3e-15  wall 838 s
+  t=   15.10 fs  P2=0.74374  norm-1=-3.9e-15  wall 903 s
+  t=   16.10 fs  P2=0.71191  norm-1=-3.8e-15  wall 964 s
+  t=   17.10 fs  P2=0.68516  norm-1=-3.3e-15  wall 1024 s
+  t=   18.10 fs  P2=0.66372  norm-1=-3.8e-15  wall 1085 s
+  t=   19.10 fs  P2=0.64593  norm-1=-2.7e-15  wall 1146 s
+  t=   20.10 fs  P2=0.62887  norm-1=-2.4e-15  wall 1207 s
+  t=   21.20 fs  P2=0.60738  norm-1=-2.7e-15  wall 1272 s
+  t=   22.30 fs  P2=0.58077  norm-1=-4.6e-15  wall 1336 s
+  t=   23.40 fs  P2=0.54919  norm-1=-4.9e-15  wall 1398 s
+  t=   24.50 fs  P2=0.51504  norm-1=-4.4e-15  wall 1462 s
+  t=   25.70 fs  P2=0.47856  norm-1=-5.4e-15  wall 1526 s
+  t=   26.90 fs  P2=0.44539  norm-1=-6.6e-15  wall 1590 s
+  t=   28.10 fs  P2=0.41564  norm-1=-6.1e-15  wall 1655 s
+  t=   29.20 fs  P2=0.39084  norm-1=-7.2e-15  wall 1720 s
+  t=   30.30 fs  P2=0.36819  norm-1=-7.8e-15  wall 1785 s
+  t=   31.40 fs  P2=0.34732  norm-1=-7.5e-15  wall 1847 s
+  t=   32.50 fs  P2=0.32822  norm-1=-7.2e-15  wall 1910 s
+  t=   33.60 fs  P2=0.31121  norm-1=-7.4e-15  wall 1971 s
+  t=   34.70 fs  P2=0.29567  norm-1=-9.1e-15  wall 2031 s
+  t=   35.80 fs  P2=0.28073  norm-1=-1.1e-14  wall 2091 s
+  t=   36.90 fs  P2=0.26626  norm-1=-1.2e-14  wall 2151 s
+  t=   38.00 fs  P2=0.25194  norm-1=-1.3e-14  wall 2212 s
+  t=   39.20 fs  P2=0.23600  norm-1=-1.4e-14  wall 2277 s
+  t=   40.30 fs  P2=0.22107  norm-1=-1.7e-14  wall 2340 s
+  t=   41.40 fs  P2=0.20593  norm-1=-1.7e-14  wall 2400 s
+  t=   42.50 fs  P2=0.19112  norm-1=-2.0e-14  wall 2461 s
+  t=   43.60 fs  P2=0.17766  norm-1=-2.1e-14  wall 2523 s
+  t=   44.70 fs  P2=0.16587  norm-1=-2.2e-14  wall 2585 s
+  t=   45.80 fs  P2=0.15537  norm-1=-2.3e-14  wall 2646 s
+  t=   47.00 fs  P2=0.14658  norm-1=-2.6e-14  wall 2711 s
+  t=   48.20 fs  P2=0.14304  norm-1=-2.7e-14  wall 2776 s
+  t=   49.40 fs  P2=0.14296  norm-1=-3.0e-14  wall 2840 s
+  t=   50.60 fs  P2=0.14151  norm-1=-3.3e-14  wall 2905 s
+  t=   51.80 fs  P2=0.13935  norm-1=-3.5e-14  wall 2969 s
+  t=   53.00 fs  P2=0.13996  norm-1=-3.4e-14  wall 3033 s
+  t=   54.10 fs  P2=0.14148  norm-1=-3.8e-14  wall 3094 s
+  t=   55.30 fs  P2=0.14384  norm-1=-4.0e-14  wall 3157 s
+  t=   56.70 fs  P2=0.15041  norm-1=-4.2e-14  wall 3218 s
+  t=   58.10 fs  P2=0.14816  norm-1=-4.4e-14  wall 3281 s
+  t=   59.50 fs  P2=0.13915  norm-1=-4.5e-14  wall 3342 s
+  t=   60.90 fs  P2=0.14426  norm-1=-4.7e-14  wall 3404 s
+  t=   62.30 fs  P2=0.14573  norm-1=-5.0e-14  wall 3465 s
+  t=   63.70 fs  P2=0.14012  norm-1=-5.3e-14  wall 3526 s
+  t=   65.10 fs  P2=0.13829  norm-1=-5.3e-14  wall 3588 s
+  t=   66.50 fs  P2=0.13931  norm-1=-5.5e-14  wall 3653 s
+  t=   67.90 fs  P2=0.14401  norm-1=-5.6e-14  wall 3717 s
+  t=   69.30 fs  P2=0.14631  norm-1=-6.1e-14  wall 3781 s
+  t=   70.70 fs  P2=0.14172  norm-1=-6.3e-14  wall 3846 s
+  t=   72.10 fs  P2=0.13648  norm-1=-6.5e-14  wall 3910 s
+  t=   73.50 fs  P2=0.14119  norm-1=-6.6e-14  wall 3973 s
+  t=   74.90 fs  P2=0.16384  norm-1=-6.8e-14  wall 4038 s
+  t=   76.30 fs  P2=0.20870  norm-1=-7.0e-14  wall 4102 s
+  t=   77.70 fs  P2=0.27429  norm-1=-7.3e-14  wall 4166 s
+  t=   79.10 fs  P2=0.35013  norm-1=-7.6e-14  wall 4226 s
+  t=   80.50 fs  P2=0.41862  norm-1=-7.8e-14  wall 4288 s
+  t=   82.00 fs  P2=0.46630  norm-1=-8.2e-14  wall 4351 s
+  t=   83.50 fs  P2=0.48357  norm-1=-8.4e-14  wall 4415 s
+  t=   84.90 fs  P2=0.48205  norm-1=-8.5e-14  wall 4478 s
+  t=   86.30 fs  P2=0.47423  norm-1=-8.6e-14  wall 4542 s
+  t=   87.70 fs  P2=0.46354  norm-1=-8.7e-14  wall 4605 s
+  t=   89.10 fs  P2=0.44662  norm-1=-8.9e-14  wall 4669 s
+  t=   90.50 fs  P2=0.42020  norm-1=-9.0e-14  wall 4732 s
+  t=   91.90 fs  P2=0.38596  norm-1=-9.2e-14  wall 4796 s
+  t=   93.20 fs  P2=0.34979  norm-1=-9.1e-14  wall 4856 s
+  t=   94.50 fs  P2=0.31375  norm-1=-9.5e-14  wall 4917 s
+  t=   95.80 fs  P2=0.27678  norm-1=-9.5e-14  wall 4979 s
+  t=   97.10 fs  P2=0.24209  norm-1=-9.6e-14  wall 5039 s
+  t=   98.40 fs  P2=0.21255  norm-1=-9.8e-14  wall 5100 s
+  t=   99.70 fs  P2=0.18729  norm-1=-9.8e-14  wall 5161 s
+  t=  101.00 fs  P2=0.17212  norm-1=-1.0e-13  wall 5221 s
+  t=  102.30 fs  P2=0.15838  norm-1=-1.0e-13  wall 5282 s
+  t=  103.60 fs  P2=0.14940  norm-1=-1.0e-13  wall 5343 s
+  t=  104.90 fs  P2=0.15044  norm-1=-1.1e-13  wall 5404 s
+  t=  106.20 fs  P2=0.15255  norm-1=-1.1e-13  wall 5464 s
+  t=  107.50 fs  P2=0.15821  norm-1=-1.1e-13  wall 5525 s
+  t=  108.80 fs  P2=0.16935  norm-1=-1.1e-13  wall 5586 s
+  t=  110.10 fs  P2=0.17752  norm-1=-1.1e-13  wall 5648 s
+  t=  111.40 fs  P2=0.18685  norm-1=-1.2e-13  wall 5710 s
+  t=  112.70 fs  P2=0.19940  norm-1=-1.2e-13  wall 5772 s
+  t=  114.00 fs  P2=0.20004  norm-1=-1.2e-13  wall 5833 s
+  t=  115.30 fs  P2=0.19507  norm-1=-1.2e-13  wall 5894 s
+  t=  116.60 fs  P2=0.20075  norm-1=-1.2e-13  wall 5956 s
+  t=  117.90 fs  P2=0.20250  norm-1=-1.3e-13  wall 6019 s
+  t=  119.20 fs  P2=0.19332  norm-1=-1.3e-13  wall 6081 s
+{
+ "X": {
+  "G3a.1": 0.1382261648279946,
+  "G3a.2": 0.48430932342230143,
+  "G3a.3": 0.1490252658437945,
+  "diag": {
+   "t_m1": 65.4,
+   "t_p": 84.0,
+   "t_m3": 104.0
+  }
+ },
+ "edge_norm_max": 5.0772941479682906e-12,
+ "max_norm_dev": 1.2934098236883074e-13,
+ "wall_s": 6120.319772005081,
+ "maxrss_MB": 3048.41015625
+}

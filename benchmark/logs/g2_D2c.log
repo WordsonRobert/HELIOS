@@ -1,0 +1,53 @@
+  t= 44.500 fs  wall 142 s
+  t= 89.000 fs  wall 263 s
+  t=132.500 fs  wall 384 s
+  t=176.000 fs  wall 505 s
+  t=219.500 fs  wall 627 s
+  t=263.000 fs  wall 747 s
+  t=306.000 fs  wall 868 s
+  t=349.500 fs  wall 990 s
+  t=392.500 fs  wall 1111 s
+  t=436.000 fs  wall 1232 s
+  t=480.500 fs  wall 1353 s
+  t=524.000 fs  wall 1474 s
+  t=568.000 fs  wall 1595 s
+  t=611.000 fs  wall 1716 s
+  t=654.500 fs  wall 1836 s
+  t=697.000 fs  wall 1956 s
+  t=700.000 fs  wall 1965 s
+{
+ "script": "scripts/g2/d2_state_set.py",
+ "diagnostic": "D2c",
+ "removed_state_indices": [
+  0,
+  3
+ ],
+ "removed_labels": [
+  "S1",
+  "S4"
+ ],
+ "nbasis": [
+  46,
+  46,
+  30
+ ],
+ "Y700": 0.36063728393085914,
+ "Y700_full_L3": 0.36063729748005974,
+ "dY": -1.3549200594820121e-08,
+ "registered_prediction": "|dY| <= 1e-3",
+ "prediction_holds": true,
+ "top2": [
+  4.7301144254332255e-05,
+  8.235248051022075e-09,
+  1.3501957563637896e-17
+ ],
+ "cheb": {
+  "Emin": 2.950837175396965,
+  "Emax": 24.893002107202655,
+  "cheb_terms": {
+   "0.5": 32
+  },
+  "max_norm_dev": 1.1450840275983865e-12
+ },
+ "wall_s": 1964.733458518982
+}

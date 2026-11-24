@@ -1,0 +1,13 @@
+# Phase-1 gate environment (R3b). The gate test suite refuses any other env.
+name: helios
+channels: [conda-forge]
+dependencies:
+  - python=3.11.15
+  - numpy=1.26.4
+  - scipy=1.17.1
+  - matplotlib
+  - pytest
+  - pyyaml
+  - pip
+  - pip:
+      - torch        # helios_ref/jac_torch.py (version not recorded by the gate)

@@ -1,0 +1,48 @@
+{
+ "script": "scripts/g4/runs.py so",
+ "registration": "R4 (box R3b)",
+ "role": "check",
+ "npts": [
+  250,
+  150,
+  150
+ ],
+ "dt": 0.0025,
+ "edge_norm_max": 4.09513466902262e-26,
+ "edge_by_end": {
+  "mode0_lo": 7.540388498686397e-29,
+  "mode0_hi": 9.091828410292051e-29,
+  "mode1_lo": 4.058375497724104e-26,
+  "mode1_hi": 1.0938512145522733e-28,
+  "mode2_lo": 1.2381030099446695e-28,
+  "mode2_hi": 1.2626158195246594e-28
+ },
+ "max_norm_dev": 3.831823747191265e-12,
+ "wall_s_this_process": 29161.54718208313,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_so_check.npz",
+ "maxrss_MB": 4177.484375,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_so_check.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 15,
+  "resumes": [],
+  "first_started_at": "2026-11-24 05:05:39"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "b53fe4980d20d218aefa2d1846a46d732a39783f",
+ "git_worktree_clean": true
+}
