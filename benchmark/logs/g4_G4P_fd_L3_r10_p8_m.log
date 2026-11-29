@@ -1,0 +1,81 @@
+  t=   2.000 fs  P=[0.07492, 0.92508]  wall 75 s
+  t=   4.000 fs  P=[0.04582, 0.95418]  wall 149 s
+  t=   6.000 fs  P=[0.05439, 0.94561]  wall 210 s
+  t=   9.000 fs  P=[0.08215, 0.91785]  wall 281 s
+  t=  12.000 fs  P=[0.1494, 0.8506]  wall 352 s
+  t=  15.000 fs  P=[0.25286, 0.74714]  wall 423 s
+  t=  18.000 fs  P=[0.33433, 0.66567]  wall 494 s
+  t=  21.000 fs  P=[0.38836, 0.61164]  wall 565 s
+  t=  24.000 fs  P=[0.46932, 0.53068]  wall 626 s
+  t=  28.000 fs  P=[0.58199, 0.41801]  wall 698 s
+  t=  32.000 fs  P=[0.66334, 0.33666]  wall 770 s
+  t=  36.000 fs  P=[0.72194, 0.27806]  wall 842 s
+  t=  40.000 fs  P=[0.77483, 0.22517]  wall 915 s
+  t=  44.000 fs  P=[0.82679, 0.17321]  wall 987 s
+  t=  48.000 fs  P=[0.85674, 0.14326]  wall 1060 s
+  t=  52.000 fs  P=[0.86076, 0.13924]  wall 1132 s
+  t=  56.000 fs  P=[0.85303, 0.14697]  wall 1205 s
+  t=  60.000 fs  P=[0.86045, 0.13955]  wall 1277 s
+  t=  64.000 fs  P=[0.86058, 0.13942]  wall 1348 s
+  t=  68.000 fs  P=[0.85564, 0.14436]  wall 1420 s
+  t=  72.000 fs  P=[0.86336, 0.13664]  wall 1492 s
+  t=  76.000 fs  P=[0.80284, 0.19716]  wall 1563 s
+  t=  80.000 fs  P=[0.60385, 0.39615]  wall 1634 s
+  t=  84.000 fs  P=[0.51569, 0.48431]  wall 1704 s
+  t=  88.000 fs  P=[0.53938, 0.46062]  wall 1776 s
+  t=  92.000 fs  P=[0.61671, 0.38329]  wall 1836 s
+  t=  97.000 fs  P=[0.75548, 0.24452]  wall 1903 s
+  t= 102.000 fs  P=[0.83837, 0.16163]  wall 1971 s
+  t= 107.000 fs  P=[0.84489, 0.15511]  wall 2039 s
+  t= 112.000 fs  P=[0.80691, 0.19309]  wall 2106 s
+  t= 117.000 fs  P=[0.79729, 0.20271]  wall 2172 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4P",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "ri": 10,
+ "rel": 1e-07,
+ "param": 8,
+ "sign": -1,
+ "h": 1.8249999999999998e-08,
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.08162434143378e-14
+ },
+ "wall_s_this_process": 2195.3056881427765,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r10_p8_m.npz",
+ "maxrss_MB": 496.27734375,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4P_fd_L3_r10_p8_m.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-11-29 15:21:26"
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

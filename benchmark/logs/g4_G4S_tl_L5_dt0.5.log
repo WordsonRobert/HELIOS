@@ -83,3 +83,97 @@ G4S TL L5 (73, 73, 48) dim 1023168 step 0.5 bounds [-0.5917235527830605, 39.1860
   t=  82.000 fs  P=[0.0, 0.50713, 0.49287, 0.0]  wall 12477 s
   t=  83.000 fs  P=[0.0, 0.55182, 0.44818, 0.0]  wall 12610 s
   t=  84.000 fs  P=[0.0, 0.59818, 0.40182, 0.0]  wall 12742 s
+  t=  85.000 fs  P=[0.0, 0.64156, 0.35844, 0.0]  wall 12879 s
+  t=  86.000 fs  P=[0.0, 0.67889, 0.32111, 0.0]  wall 13023 s
+  t=  87.000 fs  P=[0.0, 0.70957, 0.29043, 0.0]  wall 13168 s
+  t=  88.000 fs  P=[0.0, 0.73501, 0.26499, 0.0]  wall 13302 s
+  t=  89.000 fs  P=[0.0, 0.75598, 0.24402, 0.0]  wall 13460 s
+  t=  90.000 fs  P=[0.0, 0.7704, 0.2296, 0.0]  wall 13603 s
+  t=  91.000 fs  P=[0.0, 0.77421, 0.22579, 0.0]  wall 13738 s
+  t=  92.000 fs  P=[0.0, 0.76492, 0.23508, 0.0]  wall 13873 s
+  t=  93.000 fs  P=[0.0, 0.74562, 0.25438, 0.0]  wall 14010 s
+  t=  94.000 fs  P=[0.0, 0.725, 0.275, 0.0]  wall 14151 s
+  t=  95.000 fs  P=[0.0, 0.70824, 0.29176, 0.0]  wall 14288 s
+  t=  96.000 fs  P=[0.0, 0.69078, 0.30922, 0.0]  wall 14420 s
+  t=  97.000 fs  P=[0.0, 0.6691, 0.3309, 0.0]  wall 14564 s
+  t=  98.000 fs  P=[0.0, 0.64534, 0.35466, 0.0]  wall 14709 s
+  t=  99.000 fs  P=[0.0, 0.61957, 0.38043, 0.0]  wall 14841 s
+  t= 100.000 fs  P=[0.0, 0.59114, 0.40886, 0.0]  wall 14974 s
+{
+ "script": "scripts/g4/runs.py tl",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 5,
+ "nbasis": [
+  73,
+  73,
+  48
+ ],
+ "dim": 1023168,
+ "step": 0.5,
+ "dt_out": 1.0,
+ "T_F": 100.0,
+ "params": [
+  "eps_1A1",
+  "eps_1B1",
+  "eps_1A2",
+  "eps_1B2",
+  "kappa_1A1_mode7",
+  "kappa_1B1_mode7",
+  "kappa_1A2_mode7",
+  "kappa_1B2_mode7",
+  "kappa_1A1_mode8",
+  "kappa_1B1_mode8",
+  "kappa_1A2_mode8",
+  "kappa_1B2_mode8",
+  "lambda_1A1_1B2_mode9",
+  "lambda_1B1_1A2_mode9"
+ ],
+ "theta_star": [
+  0.0,
+  4.226684322435169,
+  4.595058714084891,
+  8.403897710649845,
+  -0.017640842378020778,
+  0.028991283020330615,
+  -0.21573050958882506,
+  -0.13062172894113275,
+  -0.0249083505710524,
+  0.29438638210214546,
+  0.44453609026884405,
+  0.46366297366114406,
+  0.4514913205933167,
+  -0.15127054516617053
+ ],
+ "bounds": [
+  -0.5917235527830605,
+  39.18607813926657
+ ],
+ "info": {
+  "cheb_terms_tl": 47,
+  "R": 15.10827981472558,
+  "Emin": -0.5917235527830605,
+  "Emax": 39.18607813926657,
+  "max_norm_dev": 1.141309269314661e-13
+ },
+ "wall_s_this_process": 14974.31637763977,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_tl_L5_dt0.5.npz",
+ "maxrss_MB": 1529.59765625,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_tl_L5_dt0.5.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 7,
+  "resumes": [],
+  "first_started_at": "2026-11-24 17:17:52"
+ },
+ "resumed": false,
+ "git_commit": "b1b5d9e779617a20fdf7935af15c92f03df43578",
+ "git_worktree_clean": true
+}

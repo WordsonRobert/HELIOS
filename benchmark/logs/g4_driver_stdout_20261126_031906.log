@@ -1,0 +1,721 @@
+2026-11-26 03:19:06 driver start, pid 10883, headroom 1536 MB, threads per job 2
+2026-11-26 03:19:06 plan: 26 jobs needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 03:19:06 start G4P_tl_L4_dt0.5 (attempt 1, est 7074 MB, avail 9864 MB, reserved 0 MB, running 1)
+2026-11-26 03:31:28 start G4S_sofd_r8_p1_m (attempt 1, est 2468 MB, avail 5947 MB, reserved 1907 MB, running 2)
+2026-11-26 04:22:02 done G4S_sofd_r8_p1_m (0.84 h)
+2026-11-26 04:22:05 plan: 24 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 04:22:05 start G4S_sofd_r8_p2_p (attempt 1, est 2468 MB, avail 8016 MB, reserved 2876 MB, running 2)
+2026-11-26 06:01:35 done G4S_sofd_r8_p2_p (1.66 h)
+2026-11-26 06:01:38 plan: 23 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 06:01:38 start G4S_sofd_r8_p2_m (attempt 1, est 2468 MB, avail 8101 MB, reserved 3403 MB, running 2)
+2026-11-26 07:48:46 done G4S_sofd_r8_p2_m (1.79 h)
+2026-11-26 07:48:49 plan: 22 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 07:48:49 start G4S_sofd_r8_p3_p (attempt 1, est 2468 MB, avail 6567 MB, reserved 2060 MB, running 2)
+2026-11-26 10:16:05 done G4S_sofd_r8_p3_p (2.45 h)
+2026-11-26 10:16:08 plan: 21 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 10:16:08 start G4S_sofd_r8_p3_m (attempt 1, est 2468 MB, avail 7363 MB, reserved 2557 MB, running 2)
+2026-11-26 12:49:45 done G4S_sofd_r8_p3_m (2.56 h)
+2026-11-26 12:49:47 plan: 20 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 12:49:48 start G4S_sofd_r8_p4_p (attempt 1, est 2468 MB, avail 6435 MB, reserved 2050 MB, running 2)
+2026-11-26 15:21:46 done G4S_sofd_r8_p4_p (2.53 h)
+2026-11-26 15:21:48 plan: 19 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 15:21:48 start G4S_sofd_r8_p4_m (attempt 1, est 2468 MB, avail 6395 MB, reserved 1962 MB, running 2)
+2026-11-26 17:51:47 done G4S_sofd_r8_p4_m (2.50 h)
+2026-11-26 17:51:50 plan: 18 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-26 17:51:50 start G4S_sofd_r8_p5_p (attempt 1, est 2468 MB, avail 6732 MB, reserved 2045 MB, running 2)
+2026-11-26 20:19:11 done G4S_sofd_r8_p5_p (2.46 h)
+2026-11-26 20:19:14 plan: 17 jobs still needed; {'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 02:43:29 done G4P_tl_L4_dt0.5 (23.41 h)
+2026-11-27 02:43:32 plan: 217 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 02:43:32 start G4S_sofd_r8_p5_m (attempt 1, est 2468 MB, avail 9688 MB, reserved 0 MB, running 1)
+2026-11-27 02:43:52 start G4S_sofd_r8_p6_p (attempt 1, est 2468 MB, avail 7594 MB, reserved 490 MB, running 2)
+2026-11-27 02:44:12 start G4S_sofd_r8_p6_m (attempt 1, est 2468 MB, avail 5514 MB, reserved 797 MB, running 3)
+2026-11-27 02:55:38 start G4P_fd_L3_r0_p0_p (attempt 1, est 916 MB, avail 4208 MB, reserved 1708 MB, running 4)
+2026-11-27 04:44:44 done G4P_fd_L3_r0_p0_p (1.82 h)
+2026-11-27 04:44:49 plan: 213 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 08:59:15 done G4S_sofd_r8_p5_m (6.26 h)
+2026-11-27 08:59:21 plan: 213 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 09:00:01 done G4S_sofd_r8_p6_p (6.27 h)
+2026-11-27 09:00:02 plan: 213 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 09:00:02 start G4S_sofd_r8_p7_p (attempt 1, est 2468 MB, avail 5350 MB, reserved 556 MB, running 2)
+2026-11-27 09:00:22 done G4S_sofd_r8_p6_m (6.27 h)
+2026-11-27 09:00:23 plan: 212 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 09:00:23 start G4S_sofd_r8_p7_m (attempt 1, est 2468 MB, avail 5239 MB, reserved 489 MB, running 2)
+2026-11-27 12:39:47 done G4S_sofd_r8_p7_p (3.66 h)
+2026-11-27 12:39:48 plan: 211 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 12:39:48 start G4S_sofd_r8_p8_p (attempt 1, est 2468 MB, avail 4731 MB, reserved 462 MB, running 2)
+2026-11-27 12:40:08 done G4S_sofd_r8_p7_m (3.66 h)
+2026-11-27 12:40:09 plan: 210 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 12:40:09 start G4S_sofd_r8_p8_m (attempt 1, est 2468 MB, avail 4949 MB, reserved 612 MB, running 2)
+2026-11-27 16:23:52 done G4S_sofd_r8_p8_p (3.73 h)
+2026-11-27 16:23:55 plan: 209 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 16:23:55 start G4S_sofd_r8_p9_p (attempt 1, est 2468 MB, avail 4844 MB, reserved 525 MB, running 2)
+2026-11-27 16:24:15 done G4S_sofd_r8_p8_m (3.73 h)
+2026-11-27 16:24:16 plan: 208 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 16:24:16 start G4S_sofd_r8_p9_m (attempt 1, est 2468 MB, avail 4779 MB, reserved 487 MB, running 2)
+2026-11-27 20:29:59 done G4S_sofd_r8_p9_p (4.10 h)
+2026-11-27 20:30:04 plan: 207 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 20:30:04 start G4P_expm_L3 (attempt 1, est 1933 MB, avail 4344 MB, reserved 493 MB, running 2)
+2026-11-27 20:30:44 done G4S_sofd_r8_p9_m (4.11 h)
+2026-11-27 20:30:44 plan: 206 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 20:30:44 start G4S_sofd_r8_p10_p (attempt 1, est 2468 MB, avail 5675 MB, reserved 1327 MB, running 2)
+2026-11-27 20:59:32 start G4S_sofd_r8_p10_m (attempt 1, est 2468 MB, avail 7290 MB, reserved 1669 MB, running 3)
+2026-11-27 20:59:53 start G4P_fd_L3_r0_p0_m (attempt 1, est 916 MB, avail 5413 MB, reserved 2248 MB, running 4)
+2026-11-27 21:06:56 start G4P_fd_L3_r0_p1_p (attempt 1, est 916 MB, avail 4983 MB, reserved 2500 MB, running 5)
+2026-11-27 22:20:50 done G4P_expm_L3 (1.85 h)
+2026-11-27 22:20:59 plan: 202 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 22:20:59 start G4P_fd_L3_r0_p1_m (attempt 1, est 916 MB, avail 6032 MB, reserved 2133 MB, running 5)
+2026-11-27 22:21:19 start G4P_fd_L3_r0_p2_p (attempt 1, est 916 MB, avail 5909 MB, reserved 2880 MB, running 6)
+2026-11-27 22:28:23 done G4P_fd_L3_r0_p0_m (1.48 h)
+2026-11-27 22:28:30 plan: 200 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 22:28:30 start G4P_fd_L3_r0_p2_m (attempt 1, est 916 MB, avail 5890 MB, reserved 2887 MB, running 6)
+2026-11-27 22:36:35 done G4P_fd_L3_r0_p1_p (1.49 h)
+2026-11-27 22:36:39 plan: 199 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 22:36:39 start G4P_fd_L3_r0_p3_p (attempt 1, est 916 MB, avail 5960 MB, reserved 2958 MB, running 6)
+2026-11-27 23:58:58 done G4P_fd_L3_r0_p1_m (1.63 h)
+2026-11-27 23:59:00 plan: 198 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-27 23:59:00 start G4P_fd_L3_r0_p3_m (attempt 1, est 916 MB, avail 5302 MB, reserved 2572 MB, running 6)
+2026-11-28 00:00:00 done G4P_fd_L3_r0_p2_p (1.64 h)
+2026-11-28 00:00:02 plan: 197 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 00:00:02 start G4P_fd_L3_r0_p4_p (attempt 1, est 916 MB, avail 5285 MB, reserved 2546 MB, running 6)
+2026-11-28 00:07:24 done G4P_fd_L3_r0_p2_m (1.65 h)
+2026-11-28 00:07:25 plan: 196 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 00:07:25 start G4P_fd_L3_r0_p4_m (attempt 1, est 916 MB, avail 5557 MB, reserved 2728 MB, running 6)
+2026-11-28 00:16:28 done G4P_fd_L3_r0_p3_p (1.66 h)
+2026-11-28 00:16:30 plan: 195 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 00:16:30 start G4P_fd_L3_r0_p5_p (attempt 1, est 916 MB, avail 5362 MB, reserved 2544 MB, running 6)
+2026-11-28 01:20:45 done G4S_sofd_r8_p10_p (4.83 h)
+2026-11-28 01:20:48 plan: 194 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 01:20:48 start G4S_sofd_r8_p11_p (attempt 1, est 2468 MB, avail 7181 MB, reserved 2933 MB, running 6)
+2026-11-28 01:38:37 done G4P_fd_L3_r0_p3_m (1.66 h)
+2026-11-28 01:38:39 plan: 193 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 01:38:39 start G4P_fd_L3_r0_p5_m (attempt 1, est 916 MB, avail 5511 MB, reserved 2816 MB, running 6)
+2026-11-28 01:39:19 done G4P_fd_L3_r0_p4_p (1.65 h)
+2026-11-28 01:39:22 plan: 192 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 01:39:22 start G4P_fd_L3_r0_p6_p (attempt 1, est 916 MB, avail 5281 MB, reserved 2545 MB, running 6)
+2026-11-28 01:46:25 done G4P_fd_L3_r0_p4_m (1.65 h)
+2026-11-28 01:46:28 plan: 191 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 01:46:29 start G4P_fd_L3_r0_p6_m (attempt 1, est 916 MB, avail 5546 MB, reserved 2758 MB, running 6)
+2026-11-28 01:54:32 done G4P_fd_L3_r0_p5_p (1.63 h)
+2026-11-28 01:54:35 plan: 190 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 01:54:35 start G4P_fd_L3_r0_p7_p (attempt 1, est 916 MB, avail 5611 MB, reserved 2876 MB, running 6)
+2026-11-28 02:39:50 done G4S_sofd_r8_p10_m (5.67 h)
+2026-11-28 02:39:53 plan: 189 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 02:39:53 start G4S_sofd_r8_p11_m (attempt 1, est 2468 MB, avail 6915 MB, reserved 2605 MB, running 6)
+2026-11-28 03:22:49 done G4P_fd_L3_r0_p5_m (1.74 h)
+2026-11-28 03:22:53 plan: 188 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 03:22:53 start G4P_fd_L3_r0_p7_m (attempt 1, est 916 MB, avail 5621 MB, reserved 2833 MB, running 6)
+2026-11-28 03:24:14 done G4P_fd_L3_r0_p6_p (1.75 h)
+2026-11-28 03:24:17 plan: 187 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 03:24:17 start G4P_fd_L3_r0_p8_p (attempt 1, est 916 MB, avail 5818 MB, reserved 2881 MB, running 6)
+2026-11-28 03:32:00 done G4P_fd_L3_r0_p6_m (1.76 h)
+2026-11-28 03:32:01 plan: 186 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 03:32:01 start G4P_fd_L3_r0_p8_m (attempt 1, est 916 MB, avail 5436 MB, reserved 2605 MB, running 6)
+2026-11-28 03:39:44 done G4P_fd_L3_r0_p7_p (1.75 h)
+2026-11-28 03:39:47 plan: 185 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 03:39:47 start G4P_fd_L3_r1_p0_p (attempt 1, est 916 MB, avail 5579 MB, reserved 2725 MB, running 6)
+2026-11-28 05:02:24 done G4P_fd_L3_r0_p7_m (1.66 h)
+2026-11-28 05:02:30 plan: 184 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 05:02:31 start G4P_fd_L3_r1_p0_m (attempt 1, est 916 MB, avail 6158 MB, reserved 3033 MB, running 6)
+2026-11-28 05:05:32 done G4P_fd_L3_r0_p8_p (1.69 h)
+2026-11-28 05:05:35 plan: 183 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 05:05:35 start G4P_fd_L3_r1_p1_p (attempt 1, est 916 MB, avail 5820 MB, reserved 2683 MB, running 6)
+2026-11-28 05:12:39 done G4P_fd_L3_r0_p8_m (1.68 h)
+2026-11-28 05:12:44 plan: 182 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 05:12:44 start G4P_fd_L3_r1_p1_m (attempt 1, est 916 MB, avail 6139 MB, reserved 2892 MB, running 6)
+2026-11-28 05:13:04 start G4P_fd_L3_r1_p2_p (attempt 1, est 916 MB, avail 5842 MB, reserved 3369 MB, running 7)
+2026-11-28 05:20:47 done G4P_fd_L3_r1_p0_p (1.68 h)
+2026-11-28 05:20:48 plan: 180 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 05:20:48 start G4P_fd_L3_r1_p2_m (attempt 1, est 916 MB, avail 5515 MB, reserved 3037 MB, running 7)
+2026-11-28 06:58:00 done G4P_fd_L3_r1_p0_m (1.92 h)
+2026-11-28 06:58:01 plan: 179 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 07:01:02 done G4P_fd_L3_r1_p1_p (1.92 h)
+2026-11-28 07:01:03 plan: 179 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 07:01:04 start G4P_fd_L3_r1_p3_p (attempt 1, est 916 MB, avail 5863 MB, reserved 2766 MB, running 6)
+2026-11-28 07:09:27 done G4P_fd_L3_r1_p1_m (1.95 h)
+2026-11-28 07:09:27 done G4P_fd_L3_r1_p2_p (1.94 h)
+2026-11-28 07:09:30 plan: 178 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 07:09:30 start G4S_sofd_r8_p12_p (attempt 1, est 2468 MB, avail 6299 MB, reserved 2196 MB, running 5)
+2026-11-28 07:17:13 done G4P_fd_L3_r1_p2_m (1.94 h)
+2026-11-28 07:17:16 plan: 177 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 07:17:17 start G4P_fd_L3_r1_p3_m (attempt 1, est 916 MB, avail 4917 MB, reserved 2388 MB, running 5)
+2026-11-28 07:42:28 done G4S_sofd_r8_p11_p (6.36 h)
+2026-11-28 07:42:31 plan: 176 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 07:42:32 start G4P_fd_L3_r1_p4_p (attempt 1, est 916 MB, avail 6112 MB, reserved 2122 MB, running 5)
+2026-11-28 07:42:52 start G4P_fd_L3_r1_p4_m (attempt 1, est 916 MB, avail 5657 MB, reserved 2539 MB, running 6)
+2026-11-28 08:43:07 done G4P_fd_L3_r1_p3_p (1.70 h)
+2026-11-28 08:43:10 plan: 174 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 08:43:11 start G4P_fd_L3_r1_p5_p (attempt 1, est 916 MB, avail 6055 MB, reserved 2932 MB, running 6)
+2026-11-28 08:54:37 done G4S_sofd_r8_p11_m (6.25 h)
+2026-11-28 08:54:40 plan: 173 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 08:54:40 start G4S_sofd_r8_p12_m (attempt 1, est 2468 MB, avail 6991 MB, reserved 2314 MB, running 6)
+2026-11-28 08:56:41 done G4P_fd_L3_r1_p3_m (1.66 h)
+2026-11-28 08:56:45 plan: 172 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 08:56:45 start G4P_fd_L3_r1_p5_m (attempt 1, est 916 MB, avail 5654 MB, reserved 2452 MB, running 6)
+2026-11-28 09:18:37 done G4P_fd_L3_r1_p4_p (1.60 h)
+2026-11-28 09:18:41 plan: 171 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 09:18:41 start G4P_fd_L3_r1_p6_p (attempt 1, est 916 MB, avail 5605 MB, reserved 2499 MB, running 6)
+2026-11-28 09:19:41 done G4P_fd_L3_r1_p4_m (1.61 h)
+2026-11-28 09:19:45 plan: 170 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 09:19:45 start G4P_fd_L3_r1_p6_m (attempt 1, est 916 MB, avail 5342 MB, reserved 2198 MB, running 6)
+2026-11-28 10:20:37 done G4P_fd_L3_r1_p5_p (1.62 h)
+2026-11-28 10:20:41 plan: 169 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 10:20:41 start G4P_fd_L3_r1_p7_p (attempt 1, est 916 MB, avail 5455 MB, reserved 2357 MB, running 6)
+2026-11-28 10:34:29 done G4P_fd_L3_r1_p5_m (1.63 h)
+2026-11-28 10:34:33 plan: 168 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 10:34:33 start G4P_fd_L3_r1_p7_m (attempt 1, est 916 MB, avail 5658 MB, reserved 2548 MB, running 6)
+2026-11-28 10:56:06 done G4P_fd_L3_r1_p6_p (1.62 h)
+2026-11-28 10:56:10 plan: 167 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 10:56:10 start G4P_fd_L3_r1_p8_p (attempt 1, est 916 MB, avail 5439 MB, reserved 2326 MB, running 6)
+2026-11-28 10:57:11 done G4P_fd_L3_r1_p6_m (1.62 h)
+2026-11-28 10:57:14 plan: 166 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 10:57:15 start G4P_fd_L3_r1_p8_m (attempt 1, est 916 MB, avail 5776 MB, reserved 2732 MB, running 6)
+2026-11-28 11:57:51 done G4P_fd_L3_r1_p7_p (1.62 h)
+2026-11-28 11:57:55 plan: 165 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 11:57:55 start G4P_fd_L3_r2_p0_p (attempt 1, est 916 MB, avail 5153 MB, reserved 2098 MB, running 6)
+2026-11-28 12:11:02 done G4P_fd_L3_r1_p7_m (1.61 h)
+2026-11-28 12:11:06 plan: 164 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 12:11:07 start G4P_fd_L3_r2_p0_m (attempt 1, est 916 MB, avail 5350 MB, reserved 2303 MB, running 6)
+2026-11-28 12:33:19 done G4P_fd_L3_r1_p8_p (1.62 h)
+2026-11-28 12:33:23 plan: 163 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 12:33:23 start G4P_fd_L3_r2_p1_p (attempt 1, est 916 MB, avail 5378 MB, reserved 2313 MB, running 6)
+2026-11-28 12:34:03 done G4P_fd_L3_r1_p8_m (1.61 h)
+2026-11-28 12:34:08 plan: 162 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 12:34:08 start G4P_fd_L3_r2_p1_m (attempt 1, est 916 MB, avail 5221 MB, reserved 2132 MB, running 6)
+2026-11-28 12:52:59 done G4S_sofd_r8_p12_p (5.72 h)
+2026-11-28 12:53:02 plan: 161 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 12:53:02 start G4S_sofd_r8_p13_p (attempt 1, est 2468 MB, avail 6809 MB, reserved 2277 MB, running 6)
+2026-11-28 13:36:01 done G4P_fd_L3_r2_p0_p (1.63 h)
+2026-11-28 13:36:04 plan: 160 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 13:36:04 start G4P_fd_L3_r2_p2_p (attempt 1, est 916 MB, avail 5386 MB, reserved 2489 MB, running 6)
+2026-11-28 13:50:31 done G4P_fd_L3_r2_p0_m (1.66 h)
+2026-11-28 13:50:35 plan: 159 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 13:50:35 start G4P_fd_L3_r2_p2_m (attempt 1, est 916 MB, avail 5323 MB, reserved 2275 MB, running 6)
+2026-11-28 14:13:06 done G4P_fd_L3_r2_p1_p (1.66 h)
+2026-11-28 14:13:10 plan: 158 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 14:13:10 start G4P_fd_L3_r2_p3_p (attempt 1, est 916 MB, avail 5257 MB, reserved 2249 MB, running 6)
+2026-11-28 14:13:51 done G4P_fd_L3_r2_p1_m (1.66 h)
+2026-11-28 14:13:54 plan: 157 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 14:13:55 start G4P_fd_L3_r2_p3_m (attempt 1, est 916 MB, avail 5386 MB, reserved 2429 MB, running 6)
+2026-11-28 14:38:46 done G4S_sofd_r8_p12_m (5.74 h)
+2026-11-28 14:38:49 plan: 156 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 14:38:49 start G4S_sofd_r8_p13_m (attempt 1, est 2468 MB, avail 6979 MB, reserved 2475 MB, running 6)
+2026-11-28 15:15:26 done G4P_fd_L3_r2_p2_p (1.66 h)
+2026-11-28 15:15:30 plan: 155 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 15:15:30 start G4P_fd_L3_r2_p4_p (attempt 1, est 916 MB, avail 5523 MB, reserved 2561 MB, running 6)
+2026-11-28 15:29:17 done G4P_fd_L3_r2_p2_m (1.65 h)
+2026-11-28 15:29:21 plan: 154 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 15:29:21 start G4P_fd_L3_r2_p4_m (attempt 1, est 916 MB, avail 5162 MB, reserved 2408 MB, running 6)
+2026-11-28 15:52:12 done G4P_fd_L3_r2_p3_p (1.65 h)
+2026-11-28 15:52:12 done G4P_fd_L3_r2_p3_m (1.64 h)
+2026-11-28 15:52:16 plan: 153 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 15:52:16 start G4P_fd_L3_r2_p5_p (attempt 1, est 916 MB, avail 5541 MB, reserved 1718 MB, running 5)
+2026-11-28 15:52:36 start G4P_fd_L3_r2_p5_m (attempt 1, est 916 MB, avail 5466 MB, reserved 2539 MB, running 6)
+2026-11-28 16:55:05 done G4P_fd_L3_r2_p4_p (1.66 h)
+2026-11-28 16:55:07 plan: 151 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 16:55:07 start G4P_fd_L3_r2_p6_p (attempt 1, est 916 MB, avail 5233 MB, reserved 2262 MB, running 6)
+2026-11-28 17:09:12 done G4P_fd_L3_r2_p4_m (1.66 h)
+2026-11-28 17:09:14 plan: 150 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 17:09:14 start G4P_fd_L3_r2_p6_m (attempt 1, est 916 MB, avail 5106 MB, reserved 2135 MB, running 6)
+2026-11-28 17:32:43 done G4P_fd_L3_r2_p5_p (1.67 h)
+2026-11-28 17:32:45 plan: 149 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 17:32:45 start G4P_fd_L3_r2_p7_p (attempt 1, est 916 MB, avail 5274 MB, reserved 2392 MB, running 6)
+2026-11-28 17:34:25 done G4P_fd_L3_r2_p5_m (1.70 h)
+2026-11-28 17:34:28 plan: 148 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 17:34:29 start G4P_fd_L3_r2_p7_m (attempt 1, est 916 MB, avail 5382 MB, reserved 2456 MB, running 6)
+2026-11-28 18:37:52 done G4P_fd_L3_r2_p6_p (1.71 h)
+2026-11-28 18:37:54 plan: 147 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 18:37:54 start G4P_fd_L3_r2_p8_p (attempt 1, est 916 MB, avail 5151 MB, reserved 2294 MB, running 6)
+2026-11-28 18:52:58 done G4P_fd_L3_r2_p6_m (1.73 h)
+2026-11-28 18:53:00 plan: 146 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 18:53:00 start G4P_fd_L3_r2_p8_m (attempt 1, est 916 MB, avail 5210 MB, reserved 2347 MB, running 6)
+2026-11-28 18:56:41 done G4S_sofd_r8_p13_p (6.06 h)
+2026-11-28 18:56:44 plan: 145 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 18:56:44 start G4P_fd_L3_r3_p0_p (attempt 1, est 916 MB, avail 6939 MB, reserved 2633 MB, running 6)
+2026-11-28 18:57:04 start G4P_fd_L3_r3_p0_m (attempt 1, est 916 MB, avail 6294 MB, reserved 2970 MB, running 7)
+2026-11-28 18:57:24 start G4P_fd_L3_r3_p1_p (attempt 1, est 916 MB, avail 5938 MB, reserved 3415 MB, running 8)
+2026-11-28 19:14:16 done G4P_fd_L3_r2_p7_p (1.69 h)
+2026-11-28 19:14:19 plan: 142 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 19:14:20 start G4P_fd_L3_r3_p1_m (attempt 1, est 916 MB, avail 5927 MB, reserved 3386 MB, running 8)
+2026-11-28 19:15:41 done G4P_fd_L3_r2_p7_m (1.69 h)
+2026-11-28 19:15:45 plan: 141 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 19:15:45 start G4P_fd_L3_r3_p2_p (attempt 1, est 916 MB, avail 6033 MB, reserved 3542 MB, running 8)
+2026-11-28 20:11:23 done G4P_fd_L3_r2_p8_p (1.56 h)
+2026-11-28 20:11:26 plan: 140 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 20:11:47 start G4P_fd_L3_r3_p2_m (attempt 1, est 916 MB, avail 5905 MB, reserved 3350 MB, running 8)
+2026-11-28 20:25:16 done G4P_fd_L3_r2_p8_m (1.54 h)
+2026-11-28 20:25:16 done G4P_fd_L3_r3_p0_p (1.48 h)
+2026-11-28 20:25:19 plan: 139 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 20:25:20 start G4P_fd_L3_r3_p3_p (attempt 1, est 916 MB, avail 6198 MB, reserved 2841 MB, running 7)
+2026-11-28 20:25:40 start G4P_fd_L3_r3_p3_m (attempt 1, est 916 MB, avail 6218 MB, reserved 3702 MB, running 8)
+2026-11-28 20:26:20 done G4P_fd_L3_r3_p0_m (1.49 h)
+2026-11-28 20:26:24 plan: 137 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 20:26:24 start G4P_fd_L3_r3_p4_p (attempt 1, est 916 MB, avail 5966 MB, reserved 3433 MB, running 8)
+2026-11-28 20:26:44 done G4P_fd_L3_r3_p1_p (1.49 h)
+2026-11-28 20:26:48 plan: 136 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 20:26:48 start G4P_fd_L3_r3_p4_m (attempt 1, est 916 MB, avail 6023 MB, reserved 3485 MB, running 8)
+2026-11-28 20:28:09 done G4S_sofd_r8_p13_m (5.82 h)
+2026-11-28 20:28:12 plan: 135 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 20:28:12 start G4P_fd_L3_r3_p5_p (attempt 1, est 916 MB, avail 7480 MB, reserved 3465 MB, running 8)
+2026-11-28 20:28:32 start G4P_fd_L3_r3_p5_m (attempt 1, est 916 MB, avail 6925 MB, reserved 3938 MB, running 9)
+2026-11-28 20:41:24 done G4P_fd_L3_r3_p1_m (1.45 h)
+2026-11-28 20:41:30 plan: 133 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 20:41:31 start G4P_fd_L3_r3_p6_p (attempt 1, est 916 MB, avail 7019 MB, reserved 3863 MB, running 9)
+2026-11-28 20:43:12 done G4P_fd_L3_r3_p2_p (1.46 h)
+2026-11-28 20:43:18 plan: 132 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 20:43:18 start G4P_fd_L3_r3_p6_m (attempt 1, est 916 MB, avail 7100 MB, reserved 3997 MB, running 9)
+2026-11-28 21:28:39 done G4P_fd_L3_r3_p2_m (1.28 h)
+2026-11-28 21:28:42 plan: 131 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:28:42 start G4P_fd_L3_r3_p7_p (attempt 1, est 916 MB, avail 7050 MB, reserved 3905 MB, running 9)
+2026-11-28 21:38:50 done G4P_fd_L3_r3_p3_p (1.23 h)
+2026-11-28 21:38:55 plan: 130 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:38:55 start G4P_fd_L3_r3_p7_m (attempt 1, est 916 MB, avail 7083 MB, reserved 3980 MB, running 9)
+2026-11-28 21:39:55 done G4P_fd_L3_r3_p4_m (1.22 h)
+2026-11-28 21:39:58 plan: 129 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:39:58 start G4P_fd_L3_r3_p8_p (attempt 1, est 916 MB, avail 7438 MB, reserved 4412 MB, running 9)
+2026-11-28 21:40:18 done G4P_fd_L3_r3_p3_m (1.24 h)
+2026-11-28 21:40:25 plan: 128 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:40:25 start G4P_fd_L3_r3_p8_m (attempt 1, est 916 MB, avail 7085 MB, reserved 4058 MB, running 9)
+2026-11-28 21:40:45 done G4P_fd_L3_r3_p4_p (1.24 h)
+2026-11-28 21:40:49 plan: 127 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:40:49 start G4P_fd_L3_r4_p0_p (attempt 1, est 916 MB, avail 7008 MB, reserved 3943 MB, running 9)
+2026-11-28 21:41:49 done G4P_fd_L3_r3_p5_p (1.23 h)
+2026-11-28 21:41:52 plan: 126 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:41:53 start G4P_fd_L3_r4_p0_m (attempt 1, est 916 MB, avail 7091 MB, reserved 3989 MB, running 9)
+2026-11-28 21:42:33 done G4P_fd_L3_r3_p5_m (1.23 h)
+2026-11-28 21:42:38 plan: 125 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:42:38 start G4P_fd_L3_r4_p1_p (attempt 1, est 916 MB, avail 7066 MB, reserved 4007 MB, running 9)
+2026-11-28 21:55:08 done G4P_fd_L3_r3_p6_p (1.23 h)
+2026-11-28 21:55:11 plan: 124 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:55:11 start G4P_fd_L3_r4_p1_m (attempt 1, est 916 MB, avail 6999 MB, reserved 3865 MB, running 9)
+2026-11-28 21:57:33 done G4P_fd_L3_r3_p6_m (1.24 h)
+2026-11-28 21:57:39 plan: 123 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 21:57:40 start G4P_fd_L3_r4_p2_p (attempt 1, est 916 MB, avail 6899 MB, reserved 3869 MB, running 9)
+2026-11-28 22:41:38 done G4P_fd_L3_r3_p7_p (1.22 h)
+2026-11-28 22:41:43 plan: 122 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 22:41:43 start G4P_fd_L3_r4_p2_m (attempt 1, est 916 MB, avail 6979 MB, reserved 3986 MB, running 9)
+2026-11-28 22:52:33 done G4P_fd_L3_r3_p7_m (1.23 h)
+2026-11-28 22:52:37 plan: 121 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 22:52:37 start G4P_fd_L3_r4_p3_p (attempt 1, est 916 MB, avail 7154 MB, reserved 3990 MB, running 9)
+2026-11-28 22:53:58 done G4P_fd_L3_r3_p8_p (1.23 h)
+2026-11-28 22:54:01 plan: 120 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 22:54:01 start G4P_fd_L3_r4_p3_m (attempt 1, est 916 MB, avail 7470 MB, reserved 4333 MB, running 9)
+2026-11-28 22:54:21 done G4P_fd_L3_r3_p8_m (1.23 h)
+2026-11-28 22:54:21 done G4P_fd_L3_r4_p0_p (1.23 h)
+2026-11-28 22:54:24 plan: 119 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 22:54:24 start G4P_fd_L3_r4_p4_p (attempt 1, est 916 MB, avail 7369 MB, reserved 3424 MB, running 8)
+2026-11-28 22:54:44 start G4P_fd_L3_r4_p4_m (attempt 1, est 916 MB, avail 7062 MB, reserved 3940 MB, running 9)
+2026-11-28 22:55:25 done G4P_fd_L3_r4_p0_m (1.23 h)
+2026-11-28 22:55:31 plan: 117 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 22:55:31 start G4P_fd_L3_r4_p5_p (attempt 1, est 916 MB, avail 7089 MB, reserved 4003 MB, running 9)
+2026-11-28 22:56:12 done G4P_fd_L3_r4_p1_p (1.23 h)
+2026-11-28 22:56:17 plan: 116 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 22:56:17 start G4P_fd_L3_r4_p5_m (attempt 1, est 916 MB, avail 6861 MB, reserved 3784 MB, running 9)
+2026-11-28 23:10:10 done G4P_fd_L3_r4_p1_m (1.25 h)
+2026-11-28 23:10:12 plan: 115 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 23:10:12 start G4P_fd_L3_r4_p6_p (attempt 1, est 916 MB, avail 6971 MB, reserved 3964 MB, running 9)
+2026-11-28 23:10:32 done G4P_fd_L3_r4_p2_p (1.21 h)
+2026-11-28 23:10:38 plan: 114 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 23:10:38 start G4P_fd_L3_r4_p6_m (attempt 1, est 916 MB, avail 7003 MB, reserved 3997 MB, running 9)
+2026-11-28 23:55:17 done G4P_fd_L3_r4_p2_m (1.23 h)
+2026-11-28 23:55:21 plan: 113 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-28 23:55:21 start G4P_fd_L3_r4_p7_p (attempt 1, est 916 MB, avail 7021 MB, reserved 4038 MB, running 9)
+2026-11-29 00:06:31 done G4P_fd_L3_r4_p3_p (1.23 h)
+2026-11-29 00:06:31 done G4P_fd_L3_r4_p3_m (1.21 h)
+2026-11-29 00:06:33 plan: 112 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 00:06:34 start G4P_fd_L3_r4_p7_m (attempt 1, est 916 MB, avail 7340 MB, reserved 3422 MB, running 8)
+2026-11-29 00:06:54 start G4P_fd_L3_r4_p8_p (attempt 1, est 916 MB, avail 7051 MB, reserved 4077 MB, running 9)
+2026-11-29 00:07:54 done G4P_fd_L3_r4_p4_p (1.23 h)
+2026-11-29 00:07:58 plan: 110 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 00:07:58 start G4P_fd_L3_r4_p8_m (attempt 1, est 916 MB, avail 7065 MB, reserved 4033 MB, running 9)
+2026-11-29 00:08:58 done G4P_fd_L3_r4_p4_m (1.24 h)
+2026-11-29 00:09:02 plan: 109 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 00:09:03 start G4P_fd_L3_r5_p0_p (attempt 1, est 916 MB, avail 7040 MB, reserved 4044 MB, running 9)
+2026-11-29 00:09:23 done G4P_fd_L3_r4_p5_p (1.23 h)
+2026-11-29 00:09:29 plan: 108 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 00:09:29 start G4P_fd_L3_r5_p0_m (attempt 1, est 916 MB, avail 6889 MB, reserved 4025 MB, running 9)
+2026-11-29 00:10:50 done G4P_fd_L3_r4_p5_m (1.24 h)
+2026-11-29 00:10:53 plan: 107 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 00:10:53 start G4P_fd_L3_r5_p1_p (attempt 1, est 916 MB, avail 7114 MB, reserved 4089 MB, running 9)
+2026-11-29 00:22:43 done G4P_fd_L3_r4_p6_p (1.21 h)
+2026-11-29 00:22:48 plan: 106 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 00:22:49 start G4P_fd_L3_r5_p1_m (attempt 1, est 916 MB, avail 6992 MB, reserved 3973 MB, running 9)
+2026-11-29 00:24:10 done G4P_fd_L3_r4_p6_m (1.23 h)
+2026-11-29 00:24:13 plan: 105 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 00:24:13 start G4P_fd_L3_r5_p2_p (attempt 1, est 916 MB, avail 6915 MB, reserved 3881 MB, running 9)
+2026-11-29 01:08:12 done G4P_fd_L3_r4_p7_p (1.21 h)
+2026-11-29 01:08:15 plan: 104 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:08:15 start G4P_fd_L3_r5_p2_m (attempt 1, est 916 MB, avail 6922 MB, reserved 4007 MB, running 9)
+2026-11-29 01:20:05 done G4P_fd_L3_r4_p7_m (1.23 h)
+2026-11-29 01:20:05 done G4P_fd_L3_r4_p8_p (1.22 h)
+2026-11-29 01:20:09 plan: 103 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:20:09 start G4P_fd_L3_r5_p3_p (attempt 1, est 916 MB, avail 7420 MB, reserved 3644 MB, running 8)
+2026-11-29 01:20:29 start G4P_fd_L3_r5_p3_m (attempt 1, est 916 MB, avail 6825 MB, reserved 3927 MB, running 9)
+2026-11-29 01:20:49 done G4P_fd_L3_r4_p8_m (1.21 h)
+2026-11-29 01:20:53 plan: 101 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:20:53 start G4P_fd_L3_r5_p4_p (attempt 1, est 916 MB, avail 7050 MB, reserved 4038 MB, running 9)
+2026-11-29 01:22:34 done G4P_fd_L3_r5_p0_p (1.23 h)
+2026-11-29 01:22:37 plan: 100 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:22:37 start G4P_fd_L3_r5_p4_m (attempt 1, est 916 MB, avail 6851 MB, reserved 3896 MB, running 9)
+2026-11-29 01:24:38 done G4P_fd_L3_r5_p0_m (1.25 h)
+2026-11-29 01:24:41 plan: 99 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:24:41 start G4P_fd_L3_r5_p5_p (attempt 1, est 916 MB, avail 7255 MB, reserved 4387 MB, running 9)
+2026-11-29 01:25:01 done G4P_fd_L3_r5_p1_p (1.24 h)
+2026-11-29 01:25:04 plan: 98 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:25:04 start G4P_fd_L3_r5_p5_m (attempt 1, est 916 MB, avail 6871 MB, reserved 3978 MB, running 9)
+2026-11-29 01:35:13 done G4P_fd_L3_r5_p1_m (1.21 h)
+2026-11-29 01:35:18 plan: 97 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:35:19 start G4P_fd_L3_r5_p6_p (attempt 1, est 916 MB, avail 6920 MB, reserved 3989 MB, running 9)
+2026-11-29 01:37:40 done G4P_fd_L3_r5_p2_p (1.22 h)
+2026-11-29 01:37:47 plan: 96 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 01:37:47 start G4P_fd_L3_r5_p6_m (attempt 1, est 916 MB, avail 6896 MB, reserved 3931 MB, running 9)
+2026-11-29 02:22:49 done G4P_fd_L3_r5_p2_m (1.24 h)
+2026-11-29 02:22:52 plan: 95 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:22:52 start G4P_fd_L3_r5_p7_p (attempt 1, est 916 MB, avail 7325 MB, reserved 4074 MB, running 9)
+2026-11-29 02:32:41 done G4P_fd_L3_r5_p3_p (1.21 h)
+2026-11-29 02:32:47 plan: 94 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:32:48 start G4P_fd_L3_r5_p7_m (attempt 1, est 916 MB, avail 7228 MB, reserved 4019 MB, running 9)
+2026-11-29 02:33:48 done G4P_fd_L3_r5_p3_m (1.22 h)
+2026-11-29 02:33:54 plan: 93 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:33:54 start G4P_fd_L3_r5_p8_p (attempt 1, est 916 MB, avail 7162 MB, reserved 4035 MB, running 9)
+2026-11-29 02:35:15 done G4P_fd_L3_r5_p4_p (1.24 h)
+2026-11-29 02:35:18 plan: 92 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:35:18 start G4P_fd_L3_r5_p8_m (attempt 1, est 916 MB, avail 7201 MB, reserved 4019 MB, running 9)
+2026-11-29 02:37:20 done G4P_fd_L3_r5_p4_m (1.25 h)
+2026-11-29 02:37:22 plan: 91 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:37:23 start G4P_fd_L3_r6_p0_p (attempt 1, est 916 MB, avail 7231 MB, reserved 4066 MB, running 9)
+2026-11-29 02:37:43 done G4P_fd_L3_r5_p5_p (1.22 h)
+2026-11-29 02:37:49 plan: 90 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:37:49 start G4P_fd_L3_r6_p0_m (attempt 1, est 916 MB, avail 7129 MB, reserved 4006 MB, running 9)
+2026-11-29 02:38:29 done G4P_fd_L3_r5_p5_m (1.22 h)
+2026-11-29 02:38:33 plan: 89 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:38:33 start G4P_fd_L3_r6_p1_p (attempt 1, est 916 MB, avail 6998 MB, reserved 3910 MB, running 9)
+2026-11-29 02:49:22 done G4P_fd_L3_r5_p6_p (1.23 h)
+2026-11-29 02:49:29 plan: 88 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:49:29 start G4P_fd_L3_r6_p1_m (attempt 1, est 916 MB, avail 7242 MB, reserved 4036 MB, running 9)
+2026-11-29 02:50:30 done G4P_fd_L3_r5_p6_m (1.21 h)
+2026-11-29 02:50:36 plan: 87 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 02:50:36 start G4P_fd_L3_r6_p2_p (attempt 1, est 916 MB, avail 7050 MB, reserved 3896 MB, running 9)
+2026-11-29 03:34:34 done G4P_fd_L3_r5_p7_p (1.20 h)
+2026-11-29 03:34:41 plan: 86 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 03:34:41 start G4P_fd_L3_r6_p2_m (attempt 1, est 916 MB, avail 7171 MB, reserved 4001 MB, running 9)
+2026-11-29 03:45:51 done G4P_fd_L3_r5_p7_m (1.22 h)
+2026-11-29 03:45:55 plan: 85 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 03:45:55 start G4P_fd_L3_r6_p3_p (attempt 1, est 916 MB, avail 7174 MB, reserved 3974 MB, running 9)
+2026-11-29 03:47:16 done G4P_fd_L3_r5_p8_p (1.22 h)
+2026-11-29 03:47:23 plan: 84 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 03:47:23 start G4P_fd_L3_r6_p3_m (attempt 1, est 916 MB, avail 7189 MB, reserved 4039 MB, running 9)
+2026-11-29 03:48:44 done G4P_fd_L3_r5_p8_m (1.22 h)
+2026-11-29 03:48:49 plan: 83 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 03:48:50 start G4P_fd_L3_r6_p4_p (attempt 1, est 916 MB, avail 7053 MB, reserved 3908 MB, running 9)
+2026-11-29 03:50:51 done G4P_fd_L3_r6_p0_m (1.22 h)
+2026-11-29 03:50:55 plan: 82 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 03:50:55 start G4P_fd_L3_r6_p4_m (attempt 1, est 916 MB, avail 7061 MB, reserved 3908 MB, running 9)
+2026-11-29 03:51:15 done G4P_fd_L3_r6_p0_p (1.23 h)
+2026-11-29 03:51:17 plan: 81 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 03:51:17 start G4P_fd_L3_r6_p5_p (attempt 1, est 916 MB, avail 7301 MB, reserved 4186 MB, running 9)
+2026-11-29 03:52:38 done G4P_fd_L3_r6_p1_p (1.23 h)
+2026-11-29 03:52:41 plan: 80 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 03:52:42 start G4P_fd_L3_r6_p5_m (attempt 1, est 916 MB, avail 7136 MB, reserved 4062 MB, running 9)
+2026-11-29 04:03:51 done G4P_fd_L3_r6_p1_m (1.24 h)
+2026-11-29 04:03:51 done G4P_fd_L3_r6_p2_p (1.22 h)
+2026-11-29 04:03:54 plan: 79 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 04:03:54 start G4P_fd_L3_r6_p6_p (attempt 1, est 916 MB, avail 7379 MB, reserved 3435 MB, running 8)
+2026-11-29 04:04:14 start G4P_fd_L3_r6_p6_m (attempt 1, est 916 MB, avail 7193 MB, reserved 4077 MB, running 9)
+2026-11-29 04:47:33 done G4P_fd_L3_r6_p2_m (1.21 h)
+2026-11-29 04:47:37 plan: 77 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 04:47:37 start G4P_fd_L3_r6_p7_p (attempt 1, est 916 MB, avail 7101 MB, reserved 3916 MB, running 9)
+2026-11-29 04:59:29 done G4P_fd_L3_r6_p3_p (1.23 h)
+2026-11-29 04:59:35 plan: 76 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 04:59:35 start G4P_fd_L3_r6_p7_m (attempt 1, est 916 MB, avail 7042 MB, reserved 3854 MB, running 9)
+2026-11-29 05:01:16 done G4P_fd_L3_r6_p3_m (1.23 h)
+2026-11-29 05:01:19 plan: 75 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 05:01:19 start G4P_fd_L3_r6_p8_p (attempt 1, est 916 MB, avail 7127 MB, reserved 3988 MB, running 9)
+2026-11-29 05:03:01 done G4P_fd_L3_r6_p4_p (1.24 h)
+2026-11-29 05:03:07 plan: 74 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 05:03:07 start G4P_fd_L3_r6_p8_m (attempt 1, est 916 MB, avail 7011 MB, reserved 3898 MB, running 9)
+2026-11-29 05:03:27 done G4P_fd_L3_r6_p4_m (1.21 h)
+2026-11-29 05:03:33 plan: 73 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 05:03:33 start G4P_fd_L3_r7_p0_p (attempt 1, est 916 MB, avail 7435 MB, reserved 4336 MB, running 9)
+2026-11-29 05:03:53 done G4P_fd_L3_r6_p5_p (1.21 h)
+2026-11-29 05:03:56 plan: 72 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 05:03:56 start G4P_fd_L3_r7_p0_m (attempt 1, est 916 MB, avail 7137 MB, reserved 3940 MB, running 9)
+2026-11-29 05:06:58 done G4P_fd_L3_r6_p5_m (1.24 h)
+2026-11-29 05:07:05 plan: 71 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 05:07:05 start G4P_fd_L3_r7_p1_p (attempt 1, est 916 MB, avail 7185 MB, reserved 4082 MB, running 9)
+2026-11-29 05:17:34 done G4P_fd_L3_r6_p6_p (1.23 h)
+2026-11-29 05:17:37 plan: 70 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 05:17:37 start G4P_fd_L3_r7_p1_m (attempt 1, est 916 MB, avail 7180 MB, reserved 4018 MB, running 9)
+2026-11-29 05:17:57 done G4P_fd_L3_r6_p6_m (1.23 h)
+2026-11-29 05:18:00 plan: 69 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 05:18:00 start G4P_fd_L3_r7_p2_p (attempt 1, est 916 MB, avail 7115 MB, reserved 3947 MB, running 9)
+2026-11-29 06:01:20 done G4P_fd_L3_r6_p7_p (1.23 h)
+2026-11-29 06:01:26 plan: 68 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 06:01:26 start G4P_fd_L3_r7_p2_m (attempt 1, est 916 MB, avail 7240 MB, reserved 4119 MB, running 9)
+2026-11-29 06:12:16 done G4P_fd_L3_r6_p7_m (1.21 h)
+2026-11-29 06:12:20 plan: 67 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 06:12:20 start G4P_fd_L3_r7_p3_p (attempt 1, est 916 MB, avail 7032 MB, reserved 3901 MB, running 9)
+2026-11-29 06:16:44 done G4P_fd_L3_r6_p8_p (1.26 h)
+2026-11-29 06:16:44 done G4P_fd_L3_r7_p0_p (1.22 h)
+2026-11-29 06:16:47 plan: 66 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 06:16:47 start G4P_fd_L3_r7_p3_m (attempt 1, est 916 MB, avail 7329 MB, reserved 3289 MB, running 8)
+2026-11-29 06:17:07 start G4P_fd_L3_r7_p4_p (attempt 1, est 916 MB, avail 7162 MB, reserved 3993 MB, running 9)
+2026-11-29 06:17:48 done G4P_fd_L3_r6_p8_m (1.24 h)
+2026-11-29 06:17:48 done G4P_fd_L3_r7_p0_m (1.23 h)
+2026-11-29 06:17:50 plan: 64 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 06:17:51 start G4P_fd_L3_r7_p4_m (attempt 1, est 916 MB, avail 7509 MB, reserved 3504 MB, running 8)
+2026-11-29 06:18:11 start G4P_fd_L3_r7_p5_p (attempt 1, est 916 MB, avail 7088 MB, reserved 3934 MB, running 9)
+2026-11-29 06:19:12 done G4P_fd_L3_r7_p1_p (1.20 h)
+2026-11-29 06:19:18 plan: 62 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 06:19:18 start G4P_fd_L3_r7_p5_m (attempt 1, est 916 MB, avail 7188 MB, reserved 4034 MB, running 9)
+2026-11-29 06:31:29 done G4P_fd_L3_r7_p2_p (1.22 h)
+2026-11-29 06:31:32 plan: 61 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 06:31:32 start G4P_fd_L3_r7_p6_p (attempt 1, est 916 MB, avail 7068 MB, reserved 3918 MB, running 9)
+2026-11-29 06:31:52 done G4P_fd_L3_r7_p1_m (1.24 h)
+2026-11-29 06:31:59 plan: 60 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 06:31:59 start G4P_fd_L3_r7_p6_m (attempt 1, est 916 MB, avail 7143 MB, reserved 3993 MB, running 9)
+2026-11-29 07:14:57 done G4P_fd_L3_r7_p2_m (1.23 h)
+2026-11-29 07:15:05 plan: 59 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:15:05 start G4P_fd_L3_r7_p7_p (attempt 1, est 916 MB, avail 7035 MB, reserved 3886 MB, running 9)
+2026-11-29 07:26:15 done G4P_fd_L3_r7_p3_p (1.23 h)
+2026-11-29 07:26:21 plan: 58 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:26:21 start G4P_fd_L3_r7_p7_m (attempt 1, est 916 MB, avail 7247 MB, reserved 4054 MB, running 9)
+2026-11-29 07:28:22 done G4P_fd_L3_r7_p3_m (1.19 h)
+2026-11-29 07:28:28 plan: 57 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:28:28 start G4P_fd_L3_r7_p8_p (attempt 1, est 916 MB, avail 6997 MB, reserved 3866 MB, running 9)
+2026-11-29 07:30:50 done G4P_fd_L3_r7_p4_p (1.23 h)
+2026-11-29 07:30:56 plan: 56 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:30:57 start G4P_fd_L3_r7_p8_m (attempt 1, est 916 MB, avail 6994 MB, reserved 3864 MB, running 9)
+2026-11-29 07:31:57 done G4P_fd_L3_r7_p4_m (1.24 h)
+2026-11-29 07:31:57 done G4P_fd_L3_r7_p5_p (1.23 h)
+2026-11-29 07:32:00 plan: 55 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:32:00 start G4P_fd_L3_r8_p0_p (attempt 1, est 916 MB, avail 7376 MB, reserved 3397 MB, running 8)
+2026-11-29 07:32:21 start G4P_fd_L3_r8_p0_m (attempt 1, est 916 MB, avail 7028 MB, reserved 3856 MB, running 9)
+2026-11-29 07:32:41 done G4P_fd_L3_r7_p5_m (1.22 h)
+2026-11-29 07:32:43 plan: 53 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:32:43 start G4P_fd_L3_r8_p1_p (attempt 1, est 916 MB, avail 7218 MB, reserved 4192 MB, running 9)
+2026-11-29 07:43:33 done G4P_fd_L3_r7_p6_p (1.20 h)
+2026-11-29 07:43:39 plan: 52 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:43:39 start G4P_fd_L3_r8_p1_m (attempt 1, est 916 MB, avail 7131 MB, reserved 4124 MB, running 9)
+2026-11-29 07:45:20 done G4P_fd_L3_r7_p6_m (1.22 h)
+2026-11-29 07:45:26 plan: 51 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 07:45:26 start G4P_fd_L3_r8_p2_p (attempt 1, est 916 MB, avail 7139 MB, reserved 4135 MB, running 9)
+2026-11-29 08:27:23 done G4P_fd_L3_r7_p7_p (1.20 h)
+2026-11-29 08:27:29 plan: 50 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:27:30 start G4P_fd_L3_r8_p2_m (attempt 1, est 916 MB, avail 7217 MB, reserved 4085 MB, running 9)
+2026-11-29 08:39:41 done G4P_fd_L3_r7_p7_m (1.22 h)
+2026-11-29 08:39:46 plan: 49 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:39:46 start G4P_fd_L3_r8_p3_p (attempt 1, est 916 MB, avail 6995 MB, reserved 3911 MB, running 9)
+2026-11-29 08:40:47 done G4P_fd_L3_r7_p8_p (1.21 h)
+2026-11-29 08:40:53 plan: 48 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:40:53 start G4P_fd_L3_r8_p3_m (attempt 1, est 916 MB, avail 7104 MB, reserved 4003 MB, running 9)
+2026-11-29 08:43:35 done G4P_fd_L3_r7_p8_m (1.21 h)
+2026-11-29 08:43:42 plan: 47 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:43:42 start G4P_fd_L3_r8_p4_p (attempt 1, est 916 MB, avail 7001 MB, reserved 3873 MB, running 9)
+2026-11-29 08:45:44 done G4P_fd_L3_r8_p1_p (1.22 h)
+2026-11-29 08:45:48 plan: 46 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:45:48 start G4P_fd_L3_r8_p4_m (attempt 1, est 916 MB, avail 7060 MB, reserved 3879 MB, running 9)
+2026-11-29 08:46:08 done G4P_fd_L3_r8_p0_m (1.23 h)
+2026-11-29 08:46:11 plan: 45 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:46:11 start G4P_fd_L3_r8_p5_p (attempt 1, est 916 MB, avail 7134 MB, reserved 4042 MB, running 9)
+2026-11-29 08:46:51 done G4P_fd_L3_r8_p0_p (1.25 h)
+2026-11-29 08:46:55 plan: 44 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:46:55 start G4P_fd_L3_r8_p5_m (attempt 1, est 916 MB, avail 7064 MB, reserved 3975 MB, running 9)
+2026-11-29 08:57:03 done G4P_fd_L3_r8_p1_m (1.22 h)
+2026-11-29 08:57:11 plan: 43 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:57:11 start G4P_fd_L3_r8_p6_p (attempt 1, est 916 MB, avail 7054 MB, reserved 3910 MB, running 9)
+2026-11-29 08:59:33 done G4P_fd_L3_r8_p2_p (1.24 h)
+2026-11-29 08:59:35 plan: 42 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 08:59:35 start G4P_fd_L3_r8_p6_m (attempt 1, est 916 MB, avail 7060 MB, reserved 3976 MB, running 9)
+2026-11-29 09:40:11 done G4P_fd_L3_r8_p2_m (1.21 h)
+2026-11-29 09:40:14 plan: 41 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 09:40:14 start G4P_fd_L3_r8_p7_p (attempt 1, est 916 MB, avail 6940 MB, reserved 3963 MB, running 9)
+2026-11-29 09:53:04 done G4P_fd_L3_r8_p3_p (1.22 h)
+2026-11-29 09:53:12 plan: 40 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 09:53:12 start G4P_fd_L3_r8_p7_m (attempt 1, est 916 MB, avail 7044 MB, reserved 3939 MB, running 9)
+2026-11-29 09:54:12 done G4P_fd_L3_r8_p3_m (1.22 h)
+2026-11-29 09:54:19 plan: 39 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 09:54:20 start G4P_fd_L3_r8_p8_p (attempt 1, est 916 MB, avail 7112 MB, reserved 4026 MB, running 9)
+2026-11-29 09:58:03 done G4P_fd_L3_r8_p4_p (1.24 h)
+2026-11-29 09:58:08 plan: 38 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 09:58:08 start G4P_fd_L3_r8_p8_m (attempt 1, est 916 MB, avail 7017 MB, reserved 3937 MB, running 9)
+2026-11-29 09:59:50 done G4P_fd_L3_r8_p4_m (1.23 h)
+2026-11-29 09:59:50 done G4P_fd_L3_r8_p5_p (1.23 h)
+2026-11-29 09:59:50 done G4P_fd_L3_r8_p5_m (1.22 h)
+2026-11-29 09:59:52 plan: 37 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 09:59:52 start G4P_fd_L3_r9_p0_p (attempt 1, est 916 MB, avail 7682 MB, reserved 2903 MB, running 7)
+2026-11-29 10:00:12 start G4P_fd_L3_r9_p0_m (attempt 1, est 916 MB, avail 7375 MB, reserved 3393 MB, running 8)
+2026-11-29 10:00:33 start G4P_fd_L3_r9_p1_p (attempt 1, est 916 MB, avail 7044 MB, reserved 3935 MB, running 9)
+2026-11-29 10:09:40 done G4P_fd_L3_r8_p6_p (1.21 h)
+2026-11-29 10:09:48 plan: 34 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 10:09:48 start G4P_fd_L3_r9_p1_m (attempt 1, est 916 MB, avail 6977 MB, reserved 3877 MB, running 9)
+2026-11-29 10:12:10 done G4P_fd_L3_r8_p6_m (1.21 h)
+2026-11-29 10:12:14 plan: 33 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 10:12:14 start G4P_fd_L3_r9_p2_p (attempt 1, est 916 MB, avail 7031 MB, reserved 3909 MB, running 9)
+2026-11-29 10:53:10 done G4P_fd_L3_r8_p7_p (1.22 h)
+2026-11-29 10:53:13 plan: 32 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 10:53:14 start G4P_fd_L3_r9_p2_m (attempt 1, est 916 MB, avail 6986 MB, reserved 3917 MB, running 9)
+2026-11-29 11:07:06 done G4P_fd_L3_r8_p7_m (1.23 h)
+2026-11-29 11:07:10 plan: 31 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:07:10 start G4P_fd_L3_r9_p3_p (attempt 1, est 916 MB, avail 7034 MB, reserved 3907 MB, running 9)
+2026-11-29 11:07:30 done G4P_fd_L3_r8_p8_p (1.22 h)
+2026-11-29 11:07:37 plan: 30 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:07:37 start G4P_fd_L3_r9_p3_m (attempt 1, est 916 MB, avail 7152 MB, reserved 4092 MB, running 9)
+2026-11-29 11:11:40 done G4P_fd_L3_r8_p8_m (1.23 h)
+2026-11-29 11:11:44 plan: 29 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:11:44 start G4P_fd_L3_r9_p4_p (attempt 1, est 916 MB, avail 7118 MB, reserved 4040 MB, running 9)
+2026-11-29 11:13:05 done G4P_fd_L3_r9_p0_p (1.22 h)
+2026-11-29 11:13:07 plan: 28 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:13:07 start G4P_fd_L3_r9_p4_m (attempt 1, est 916 MB, avail 6978 MB, reserved 3916 MB, running 9)
+2026-11-29 11:13:48 done G4P_fd_L3_r9_p1_p (1.22 h)
+2026-11-29 11:13:54 plan: 27 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:13:55 start G4P_fd_L3_r9_p5_p (attempt 1, est 916 MB, avail 6971 MB, reserved 3944 MB, running 9)
+2026-11-29 11:14:35 done G4P_fd_L3_r9_p0_m (1.24 h)
+2026-11-29 11:14:40 plan: 26 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:14:40 start G4P_fd_L3_r9_p5_m (attempt 1, est 916 MB, avail 7003 MB, reserved 3906 MB, running 9)
+2026-11-29 11:24:08 done G4P_fd_L3_r9_p1_m (1.24 h)
+2026-11-29 11:24:15 plan: 25 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:24:15 start G4P_fd_L3_r9_p6_p (attempt 1, est 916 MB, avail 7119 MB, reserved 4089 MB, running 9)
+2026-11-29 11:25:57 done G4P_fd_L3_r9_p2_p (1.23 h)
+2026-11-29 11:26:04 plan: 24 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 11:26:04 start G4P_fd_L3_r9_p6_m (attempt 1, est 916 MB, avail 6909 MB, reserved 3826 MB, running 9)
+2026-11-29 12:07:00 done G4P_fd_L3_r9_p2_m (1.23 h)
+2026-11-29 12:07:05 plan: 23 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:07:05 start G4P_fd_L3_r9_p7_p (attempt 1, est 916 MB, avail 7007 MB, reserved 3984 MB, running 9)
+2026-11-29 12:20:58 done G4P_fd_L3_r9_p3_p (1.23 h)
+2026-11-29 12:21:04 plan: 22 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:21:05 start G4P_fd_L3_r9_p7_m (attempt 1, est 916 MB, avail 7007 MB, reserved 4002 MB, running 9)
+2026-11-29 12:21:25 done G4P_fd_L3_r9_p3_m (1.23 h)
+2026-11-29 12:21:30 plan: 21 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:21:30 start G4P_fd_L3_r9_p8_p (attempt 1, est 916 MB, avail 7010 MB, reserved 4002 MB, running 9)
+2026-11-29 12:24:53 done G4P_fd_L3_r9_p4_p (1.22 h)
+2026-11-29 12:24:57 plan: 20 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:24:57 start G4P_fd_L3_r9_p8_m (attempt 1, est 916 MB, avail 6942 MB, reserved 3903 MB, running 9)
+2026-11-29 12:25:58 done G4P_fd_L3_r9_p4_m (1.21 h)
+2026-11-29 12:26:05 plan: 19 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:26:05 start G4P_fd_L3_r10_p0_p (attempt 1, est 916 MB, avail 6948 MB, reserved 3912 MB, running 9)
+2026-11-29 12:27:26 done G4P_fd_L3_r9_p5_p (1.23 h)
+2026-11-29 12:27:32 plan: 18 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:27:33 start G4P_fd_L3_r10_p0_m (attempt 1, est 916 MB, avail 6998 MB, reserved 4009 MB, running 9)
+2026-11-29 12:27:53 done G4P_fd_L3_r9_p5_m (1.22 h)
+2026-11-29 12:27:56 plan: 17 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:27:56 start G4P_fd_L3_r10_p1_p (attempt 1, est 916 MB, avail 7143 MB, reserved 4155 MB, running 9)
+2026-11-29 12:37:24 done G4P_fd_L3_r9_p6_p (1.22 h)
+2026-11-29 12:37:31 plan: 16 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:37:31 start G4P_fd_L3_r10_p1_m (attempt 1, est 916 MB, avail 6978 MB, reserved 3951 MB, running 9)
+2026-11-29 12:38:52 done G4P_fd_L3_r9_p6_m (1.21 h)
+2026-11-29 12:38:59 plan: 15 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 12:38:59 start G4P_fd_L3_r10_p2_p (attempt 1, est 916 MB, avail 7101 MB, reserved 4006 MB, running 9)
+2026-11-29 13:19:55 done G4P_fd_L3_r9_p7_p (1.21 h)
+2026-11-29 13:20:00 plan: 14 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:20:00 start G4P_fd_L3_r10_p2_m (attempt 1, est 916 MB, avail 6934 MB, reserved 3947 MB, running 9)
+2026-11-29 13:34:12 done G4P_fd_L3_r9_p7_m (1.22 h)
+2026-11-29 13:34:19 plan: 13 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:34:19 start G4P_fd_L3_r10_p3_p (attempt 1, est 916 MB, avail 6884 MB, reserved 3929 MB, running 9)
+2026-11-29 13:34:39 done G4P_fd_L3_r9_p8_p (1.22 h)
+2026-11-29 13:34:43 plan: 12 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:34:43 start G4P_fd_L3_r10_p3_m (attempt 1, est 916 MB, avail 6931 MB, reserved 3898 MB, running 9)
+2026-11-29 13:39:06 done G4P_fd_L3_r9_p8_m (1.24 h)
+2026-11-29 13:39:11 plan: 11 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:39:11 start G4P_fd_L3_r10_p4_p (attempt 1, est 916 MB, avail 7368 MB, reserved 4411 MB, running 9)
+2026-11-29 13:39:31 done G4P_fd_L3_r10_p0_p (1.22 h)
+2026-11-29 13:39:37 plan: 10 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:39:37 start G4P_fd_L3_r10_p4_m (attempt 1, est 916 MB, avail 7024 MB, reserved 4079 MB, running 9)
+2026-11-29 13:40:38 done G4P_fd_L3_r10_p0_m (1.22 h)
+2026-11-29 13:40:41 plan: 9 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:40:41 start G4P_fd_L3_r10_p5_p (attempt 1, est 916 MB, avail 6912 MB, reserved 3884 MB, running 9)
+2026-11-29 13:42:01 done G4P_fd_L3_r10_p1_p (1.23 h)
+2026-11-29 13:42:08 plan: 8 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:42:09 start G4P_fd_L3_r10_p5_m (attempt 1, est 916 MB, avail 6959 MB, reserved 3917 MB, running 9)
+2026-11-29 13:51:57 done G4P_fd_L3_r10_p1_m (1.24 h)
+2026-11-29 13:52:04 plan: 7 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:52:05 start G4P_fd_L3_r10_p6_p (attempt 1, est 916 MB, avail 7104 MB, reserved 4176 MB, running 9)
+2026-11-29 13:52:25 done G4P_fd_L3_r10_p2_p (1.22 h)
+2026-11-29 13:52:30 plan: 6 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 13:52:30 start G4P_fd_L3_r10_p6_m (attempt 1, est 916 MB, avail 6992 MB, reserved 3904 MB, running 9)
+2026-11-29 14:33:06 done G4P_fd_L3_r10_p2_m (1.22 h)
+2026-11-29 14:33:11 plan: 5 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 14:33:12 start G4P_fd_L3_r10_p7_p (attempt 1, est 916 MB, avail 6917 MB, reserved 3930 MB, running 9)
+2026-11-29 14:49:05 done G4P_fd_L3_r10_p3_p (1.25 h)
+2026-11-29 14:49:05 done G4P_fd_L3_r10_p3_m (1.24 h)
+2026-11-29 14:49:08 plan: 4 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 14:49:08 start G4P_fd_L3_r10_p7_m (attempt 1, est 916 MB, avail 7466 MB, reserved 3438 MB, running 8)
+2026-11-29 14:49:28 start G4P_fd_L3_r10_p8_p (attempt 1, est 916 MB, avail 7057 MB, reserved 3969 MB, running 9)
+2026-11-29 14:51:10 done G4P_fd_L3_r10_p4_p (1.20 h)
+2026-11-29 14:51:17 plan: 2 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 14:51:18 start G4P_fd_L3_r10_p8_m (attempt 1, est 916 MB, avail 7064 MB, reserved 3995 MB, running 9)
+2026-11-29 14:53:39 done G4P_fd_L3_r10_p4_m (1.23 h)
+2026-11-29 14:53:46 plan: 1 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 14:54:46 done G4P_fd_L3_r10_p5_p (1.23 h)
+2026-11-29 14:54:46 done G4P_fd_L3_r10_p5_m (1.21 h)
+2026-11-29 14:54:48 plan: 1 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 15:00:50 done G4P_fd_L3_r10_p6_p (1.15 h)
+2026-11-29 15:00:52 plan: 1 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 15:00:52 start G4P_expm_L4 (attempt 1, est 4048 MB, avail 8150 MB, reserved 2449 MB, running 6)
+2026-11-29 15:01:32 done G4P_fd_L3_r10_p6_m (1.15 h)
+2026-11-29 15:01:34 plan: 0 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 15:21:17 done G4P_fd_L3_r10_p7_p (0.80 h)
+2026-11-29 15:21:18 plan: 0 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 15:27:39 done G4P_fd_L3_r10_p7_m (0.64 h)
+2026-11-29 15:27:39 done G4P_fd_L3_r10_p8_p (0.64 h)
+2026-11-29 15:27:40 plan: 0 jobs still needed; {'G4P': 's_ref = L3', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 15:28:00 done G4P_fd_L3_r10_p8_m (0.61 h)
+2026-11-29 15:28:00 plan: 18 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 15:28:00 start G4P_expmfd_L3_r8_p0_p (attempt 1, est 1933 MB, avail 9028 MB, reserved 2971 MB, running 2)
+2026-11-29 15:28:20 start G4P_expmfd_L3_r8_p0_m (attempt 1, est 1933 MB, avail 8270 MB, reserved 4382 MB, running 3)
+2026-11-29 15:59:23 done G4P_expmfd_L3_r8_p0_p (0.52 h)
+2026-11-29 15:59:24 plan: 16 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 15:59:24 start G4P_expmfd_L3_r8_p1_p (attempt 1, est 1933 MB, avail 7477 MB, reserved 3427 MB, running 3)
+2026-11-29 16:00:04 done G4P_expmfd_L3_r8_p0_m (0.53 h)
+2026-11-29 16:00:04 plan: 15 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 16:00:04 start G4P_expmfd_L3_r8_p1_m (attempt 1, est 1933 MB, avail 7711 MB, reserved 3571 MB, running 3)
+2026-11-29 16:31:08 done G4P_expmfd_L3_r8_p1_p (0.53 h)
+2026-11-29 16:31:08 plan: 14 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 16:31:08 start G4P_expmfd_L3_r8_p2_p (attempt 1, est 1933 MB, avail 7705 MB, reserved 3581 MB, running 3)
+2026-11-29 16:31:48 done G4P_expmfd_L3_r8_p1_m (0.53 h)
+2026-11-29 16:31:49 plan: 13 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 16:31:49 start G4P_expmfd_L3_r8_p2_m (attempt 1, est 1933 MB, avail 8521 MB, reserved 4405 MB, running 3)
+2026-11-29 16:58:11 done G4P_expm_L4 (1.96 h)
+2026-11-29 16:58:12 plan: 12 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 16:58:12 start G4P_expmfd_L3_r8_p3_p (attempt 1, est 1933 MB, avail 8814 MB, reserved 2579 MB, running 3)
+2026-11-29 16:58:32 start G4P_expmfd_L3_r8_p3_m (attempt 1, est 1933 MB, avail 8279 MB, reserved 4073 MB, running 4)
+2026-11-29 17:03:33 done G4P_expmfd_L3_r8_p2_p (0.54 h)
+2026-11-29 17:03:33 plan: 10 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 17:03:33 start G4P_expmfd_L3_r8_p4_p (attempt 1, est 1933 MB, avail 7975 MB, reserved 3683 MB, running 4)
+2026-11-29 17:04:33 done G4P_expmfd_L3_r8_p2_m (0.55 h)
+2026-11-29 17:04:34 plan: 9 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 17:04:34 start G4P_expmfd_L3_r8_p4_m (attempt 1, est 1933 MB, avail 8243 MB, reserved 4117 MB, running 4)
+2026-11-29 17:37:38 done G4P_expmfd_L3_r8_p3_p (0.66 h)
+2026-11-29 17:37:39 plan: 8 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 17:37:39 start G4P_expmfd_L3_r8_p5_p (attempt 1, est 1933 MB, avail 8048 MB, reserved 4068 MB, running 4)
+2026-11-29 17:37:59 done G4P_expmfd_L3_r8_p3_m (0.66 h)
+2026-11-29 17:37:59 plan: 7 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 17:37:59 start G4P_expmfd_L3_r8_p5_m (attempt 1, est 1933 MB, avail 8019 MB, reserved 3895 MB, running 4)
+2026-11-29 17:43:20 done G4P_expmfd_L3_r8_p4_p (0.66 h)
+2026-11-29 17:43:21 plan: 6 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 17:43:21 start G4P_expmfd_L3_r8_p6_p (attempt 1, est 1933 MB, avail 8344 MB, reserved 4183 MB, running 4)
+2026-11-29 17:44:21 done G4P_expmfd_L3_r8_p4_m (0.66 h)
+2026-11-29 17:44:22 plan: 5 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 17:44:22 start G4P_expmfd_L3_r8_p6_m (attempt 1, est 1933 MB, avail 8267 MB, reserved 4019 MB, running 4)
+2026-11-29 18:17:26 done G4P_expmfd_L3_r8_p5_p (0.66 h)
+2026-11-29 18:17:26 done G4P_expmfd_L3_r8_p5_m (0.66 h)
+2026-11-29 18:17:26 plan: 4 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 18:17:26 start G4P_expmfd_L3_r8_p7_p (attempt 1, est 1933 MB, avail 8862 MB, reserved 2698 MB, running 3)
+2026-11-29 18:17:46 start G4P_expmfd_L3_r8_p7_m (attempt 1, est 1933 MB, avail 8039 MB, reserved 3796 MB, running 4)
+2026-11-29 18:22:47 done G4P_expmfd_L3_r8_p6_p (0.66 h)
+2026-11-29 18:22:48 plan: 2 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 18:22:48 start G4P_expmfd_L3_r8_p8_p (attempt 1, est 1933 MB, avail 8045 MB, reserved 3793 MB, running 4)
+2026-11-29 18:24:08 done G4P_expmfd_L3_r8_p6_m (0.66 h)
+2026-11-29 18:24:08 plan: 1 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 18:24:08 start G4P_expmfd_L3_r8_p8_m (attempt 1, est 1933 MB, avail 8203 MB, reserved 3938 MB, running 4)
+2026-11-29 18:56:52 done G4P_expmfd_L3_r8_p7_p (0.66 h)
+2026-11-29 18:56:53 plan: 0 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 18:57:13 done G4P_expmfd_L3_r8_p7_m (0.66 h)
+2026-11-29 18:57:14 plan: 0 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 19:00:34 done G4P_expmfd_L3_r8_p8_p (0.63 h)
+2026-11-29 19:00:34 plan: 0 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 19:01:14 done G4P_expmfd_L3_r8_p8_m (0.62 h)
+2026-11-29 19:01:15 plan: 0 jobs still needed; {'G4P': 's_ref = L3, r* = 1e-06', 'G4S': 's_ref = L4, r* = 1e-06'}
+2026-11-29 19:01:15 no jobs left (failed: none); scoring
+2026-11-29 19:01:29 scripts/g4/g4_score.py exit 0: }
+2026-11-29 19:01:29 scripts/render_report.py exit 0: wrote /home/wordson22/projects/HELIOS/benchmark/GATE_REPORT.md

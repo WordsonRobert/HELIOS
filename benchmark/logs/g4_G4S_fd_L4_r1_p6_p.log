@@ -1,0 +1,56 @@
+  t=  13.000 fs  P=[0.0, 0.38475, 0.61525, 0.0]  wall 62 s
+  t=  26.000 fs  P=[0.0, 0.31226, 0.68774, 0.0]  wall 122 s
+  t=  39.000 fs  P=[0.0, 0.11656, 0.88344, 0.0]  wall 185 s
+  t=  51.000 fs  P=[0.0, 0.0696, 0.9304, 0.0]  wall 245 s
+  t=  63.000 fs  P=[0.0, 0.25218, 0.74782, 0.0]  wall 306 s
+  t=  74.000 fs  P=[0.0, 0.28444, 0.71556, 0.0]  wall 368 s
+  t=  86.000 fs  P=[0.0, 0.67617, 0.32383, 0.0]  wall 429 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 4,
+ "nbasis": [
+  58,
+  58,
+  38
+ ],
+ "ri": 1,
+ "rel": 0.003,
+ "param": 6,
+ "sign": 1,
+ "h": 0.0006471915287664752,
+ "bounds": [
+  -0.476562776345658,
+  33.312878540959154
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.476562776345658,
+  "Emax": 33.312878540959154,
+  "cheb_terms": {
+   "1.0": 58
+  },
+  "max_norm_dev": 3.197442310920451e-14
+ },
+ "wall_s_this_process": 485.95919036865234,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_fd_L4_r1_p6_p.npz",
+ "maxrss_MB": 146.53515625,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_fd_L4_r1_p6_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [],
+  "first_started_at": null
+ },
+ "resumed": false,
+ "git_commit": "b1b5d9e779617a20fdf7935af15c92f03df43578",
+ "git_worktree_clean": true
+}

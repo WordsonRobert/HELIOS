@@ -1,14 +1,13 @@
 {
- "time": "2026-11-24 20:19:52",
- "notes": {},
- "running": {
-  "G4S_tl_L5_dt0.5": 3.56
+ "time": "2026-11-29 19:01:15",
+ "notes": {
+  "G4P": "s_ref = L3, r* = 1e-06",
+  "G4S": "s_ref = L4, r* = 1e-06"
  },
- "external_running": [
-  "G4P_tl_L3_dt0.5"
- ],
+ "running": {},
+ "external_running": [],
  "pending": 0,
  "failed": {},
- "done_g4_manifests": 16,
- "mem_available_MB": 3796
+ "done_g4_manifests": 574,
+ "mem_available_MB": 10061
 }

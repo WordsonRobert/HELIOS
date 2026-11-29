@@ -28,10 +28,501 @@
   "T_F": 120.0,
   "dt_F": 1.0,
   "init_state": "S2",
-  "ladder_pairs": {},
-  "s_ref_rung": null,
-  "G4.0": "PENDING",
-  "verdict": "PENDING"
+  "ladder_pairs": {
+   "L2_vs_L3": {
+    "E_big_y": 4.3699624919235625e-06,
+    "E_J_max": 0.00024881222903517104,
+    "J_columns": [
+     {
+      "E_J": 0.00024881222903517104,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.00024881222902866653,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 6.73808424297858e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 3.5728824102259626e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.00011649734844162742,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 9.294431256509964e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 8.753170994325693e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 4.593947706525192e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0002000033821109891,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     }
+    ],
+    "pass": false,
+    "wall_s": [
+     9960.564597606659,
+     30258.767830371857
+    ]
+   },
+   "L3_vs_L4": {
+    "E_big_y": 2.6165637823094556e-08,
+    "E_J_max": 9.82448305627002e-07,
+    "J_columns": [
+     {
+      "E_J": 5.880342290997024e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 5.880342460524204e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 2.166384585579433e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 1.6254551138327423e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 2.8093165897422087e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 2.3980094669009543e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 2.1241247533976764e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 1.6791758082726692e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 9.82448305627002e-07,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     }
+    ],
+    "pass": true,
+    "wall_s": [
+     8349.723286390305,
+     84244.61718797684
+    ]
+   }
+  },
+  "s_ref_rung": 3,
+  "G4.2": {
+   "n_steps_run": 11,
+   "n_steps_registered": 11,
+   "e_r": {
+    "0.01": 0.02103925977868071,
+    "0.003": 0.0019225357279919193,
+    "0.001": 0.00021390132091569916,
+    "0.0003": 1.9254051597545283e-05,
+    "0.0001": 2.1393692808309166e-06,
+    "3e-05": 1.9252835559156895e-07,
+    "1e-05": 2.1357993731788582e-08,
+    "3e-06": 1.808412972034424e-09,
+    "1e-06": 1.4822130576044953e-09,
+    "3e-07": 4.524017213113572e-09,
+    "1e-07": 1.667465775040781e-08
+   },
+   "r_star": 1e-06,
+   "r_star_index": 8,
+   "e_r_star": 1.4822130576044953e-09,
+   "neighbour_self_consistency": {
+    "3e-06": 1.6738127394440282e-09,
+    "3e-07": 5.264053050500362e-09
+   },
+   "plateau": true,
+   "pass": true,
+   "h_star": [
+    4.6169999999999996e-07,
+    4.6169999999999996e-07,
+    9.639999999999999e-08,
+    4.7e-08,
+    1.5939999999999998e-07,
+    1.194e-07,
+    2.0119999999999998e-07,
+    4.8399999999999997e-08,
+    1.825e-07
+   ],
+   "J_FD_vs_TL_columns": [
+    {
+     "E_J": 2.005972967109163e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 2.123039031788043e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 2.2678117676527407e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 9.98899171880205e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 3.857214945707912e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.9569535848666044e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 8.579460297810962e-10,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.6171662624649167e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.691604151893806e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    }
+   ],
+   "G4.3_on_I_FD_r_star": {
+    "sym_rel": 0.0,
+    "sym_pass": true,
+    "lambda_min": 9.488380852129823e-10,
+    "lambda_max": 33061045.54345925,
+    "psd_pass": true,
+    "pass": true
+   }
+  },
+  "independent": {
+   "method": "fock.py sparse H + scipy expm_multiply (split-operator grid does not fit, R4)",
+   "X_ind_vs_check": 2.616587740922327e-08,
+   "E_ind_y": 8.449907440422066e-13,
+   "valid": true,
+   "fd_runs_done": 18,
+   "fd_runs_needed": 18,
+   "J_ind_columns": [
+    {
+     "E_J": 3.6604496283562676e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 8.287496588380921e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 2.2125646046662898e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 5.457085358116877e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.0638743757848717e-07,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.791818668293131e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.7946450532588865e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 2.118419482973877e-07,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 4.650289018719122e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    }
+   ],
+   "J_ind_pass": true
+  },
+  "G4.0a": {
+   "errbar_y": 2.6165637823094556e-08,
+   "E_big_y": 2.6165637823094556e-08,
+   "E_ind_y": 8.449907440422066e-13,
+   "pass": true
+  },
+  "G4.0b": {
+   "E_big_J_max": 9.82448305627002e-07,
+   "E_ind_J_max": 2.118419482973877e-07,
+   "pass": true
+  },
+  "G4.0": "PASS",
+  "G4.3": {
+   "sym_rel": 0.0,
+   "sym_pass": true,
+   "lambda_min": -1.4138739785809007e-09,
+   "lambda_max": 33061045.578755684,
+   "psd_pass": true,
+   "pass": true
+  },
+  "descriptive": {
+   "I_s_ref": {
+    "eig": [
+     -6.91737167621404e-10,
+     2359.817695013007,
+     5729.74488506719,
+     47744.49070850636,
+     84791.38012701504,
+     1627214.704681741,
+     2094804.2618421116,
+     13642011.229498658,
+     33061045.57875567
+    ],
+    "lambda_min": -6.91737167621404e-10,
+    "lambda_max": 33061045.57875567,
+    "cond": null,
+    "v_min": [
+     0.7071067811865157,
+     0.7071067811865788,
+     1.057903764589696e-13,
+     -3.1424862712015056e-13,
+     -2.310651670001107e-14,
+     3.985700658404312e-14,
+     -1.708633234898116e-13,
+     5.723199691942682e-14,
+     4.9960036108132044e-15
+    ],
+    "E_sum_direction": {
+     "params": [
+      "E_S1",
+      "E_S2"
+     ],
+     "uIu": 4.115903174891987e-11,
+     "norm_Iu": 1.904621130424339e-08,
+     "uIu_over_lambda_max": 1.2449404133596971e-18
+    }
+   },
+   "I_s_big": {
+    "eig": [
+     4.967445229317038e-09,
+     2359.81816894339,
+     5729.744966671044,
+     47744.48996417261,
+     84791.38233579636,
+     1627214.651782152,
+     2094804.3186220613,
+     13642011.212204076,
+     33061045.39715123
+    ],
+    "lambda_min": 4.967445229317038e-09,
+    "lambda_max": 33061045.39715123,
+    "cond": 6655543014753424.0,
+    "v_min": [
+     0.7071067811865199,
+     0.7071067811865747,
+     -6.811218256075335e-14,
+     1.9798052086628104e-13,
+     -5.933621649578669e-14,
+     -1.9206858326015208e-14,
+     1.1085576900882188e-13,
+     -8.087974734394265e-14,
+     -7.66053886991358e-15
+    ],
+    "E_sum_direction": {
+     "params": [
+      "E_S1",
+      "E_S2"
+     ],
+     "uIu": 2.881132222424397e-10,
+     "norm_Iu": 4.077606146258673e-08,
+     "uIu_over_lambda_max": 8.714582941387133e-18
+    }
+   }
+  },
+  "I_s_ref": [
+   [
+    462506.9417052083,
+    -462506.94170520554,
+    -154531.1868877872,
+    -938266.2683027736,
+    -24976.18265876192,
+    1499659.235460511,
+    1627443.5278132332,
+    -429008.2038858175,
+    -1968634.1966605855
+   ],
+   [
+    -462506.94170520554,
+    462506.94170520286,
+    154531.18688778568,
+    938266.268302767,
+    24976.182658762868,
+    -1499659.2354605047,
+    -1627443.527813221,
+    429008.2038858131,
+    1968634.196660564
+   ],
+   [
+    -154531.1868877872,
+    154531.18688778568,
+    3311380.1967109498,
+    2332520.7403311147,
+    -1027533.2618058021,
+    -4791296.075364993,
+    -2769244.2381291934,
+    1170356.632638815,
+    299805.82667498576
+   ],
+   [
+    -938266.2683027736,
+    938266.268302767,
+    2332520.7403311147,
+    3807600.6848126724,
+    -862113.0003346191,
+    -5173858.855482208,
+    -5531316.030719432,
+    1930814.214334387,
+    5251988.542022274
+   ],
+   [
+    -24976.18265876192,
+    24976.182658762868,
+    -1027533.2618058021,
+    -862113.0003346191,
+    585005.4249918355,
+    942355.8341024221,
+    846951.2740198685,
+    -644069.1356899922,
+    -1340408.154013487
+   ],
+   [
+    1499659.235460511,
+    -1499659.2354605047,
+    -4791296.075364993,
+    -5173858.855482208,
+    942355.8341024221,
+    11611093.576789482,
+    7741069.31189819,
+    -2235582.3820394245,
+    -3993188.383593457
+   ],
+   [
+    1627443.5278132332,
+    -1627443.527813221,
+    -2769244.2381291934,
+    -5531316.030719432,
+    846951.2740198685,
+    7741069.31189819,
+    8500813.022348752,
+    -2611407.2927267896,
+    -7726503.065718686
+   ],
+   [
+    -429008.2038858175,
+    429008.2038858131,
+    1170356.632638815,
+    1930814.214334387,
+    -644069.1356899922,
+    -2235582.3820394245,
+    -2611407.2927267896,
+    1208150.8547783822,
+    3747068.220520616
+   ],
+   [
+    -1968634.1966605855,
+    1968634.196660564,
+    299805.82667498576,
+    5251988.542022274,
+    -1340408.154013487,
+    -3993188.383593457,
+    -7726503.065718686,
+    3747068.220520616,
+    20616643.564351317
+   ]
+  ],
+  "verdict": "PASS"
  },
  "G4S": {
   "source": "Plasser et al., PCCP 21, 57 (2019), doi:10.1039/C8CP05662E, ESI zip Fig4/Params_MR-CISD (singlet block)",
@@ -70,13 +561,986 @@
   "T_F": 100.0,
   "dt_F": 1.0,
   "init_state": "1B1",
-  "ladder_pairs": {},
-  "s_ref_rung": null,
-  "G4.0": "PENDING",
-  "verdict": "PENDING"
+  "ladder_pairs": {
+   "L1_vs_L2": {
+    "E_big_y": 0.017013390040579335,
+    "E_J_max": 0.28647590549991553,
+    "J_columns": [
+     {
+      "E_J": 0.0,
+      "bar": 7.232581758913016e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.08686200938097899,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.08686200938099582,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.232581758913016e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.232581758913016e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0758014410737473,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.28647590549991553,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.232581758913016e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.232581758913016e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.12980460313492095,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.12116861781289329,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.232581758913016e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.232581758913016e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.09069384139184665,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     }
+    ],
+    "pass": false,
+    "wall_s": [
+     526.0807800292969,
+     1391.4725804328918
+    ]
+   },
+   "L2_vs_L3": {
+    "E_big_y": 0.00034385414757137633,
+    "E_J_max": 0.006030410800980468,
+    "J_columns": [
+     {
+      "E_J": 0.0,
+      "bar": 7.22203295549608e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.002619909666196743,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.002619909666191188,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.22203295549608e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.22203295549608e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.006030410800980468,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.005676190683972711,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.22203295549608e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.22203295549608e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.003326647055856985,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.003080644213160487,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.22203295549608e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.22203295549608e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0031224582189779415,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     }
+    ],
+    "pass": false,
+    "wall_s": [
+     2340.505040407181,
+     7288.87669467926
+    ]
+   },
+   "L3_vs_L4": {
+    "E_big_y": 2.264436912868817e-06,
+    "E_J_max": 5.8163231834015295e-05,
+    "J_columns": [
+     {
+      "E_J": 0.0,
+      "bar": 7.221932293888001e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 2.8969982295040213e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 2.8969982271289653e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932293888001e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932293888001e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 5.403429307467875e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 5.8163231834015295e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932293888001e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932293888001e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 2.7814135058217094e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 2.5008356896145926e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932293888001e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932293888001e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 3.571605551398826e-05,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": false
+     }
+    ],
+    "pass": false,
+    "wall_s": [
+     6001.739649057388,
+     13751.209025621414
+    ]
+   },
+   "L4_vs_L5": {
+    "E_big_y": 2.3159545392559266e-09,
+    "E_J_max": 9.293075634972152e-08,
+    "J_columns": [
+     {
+      "E_J": 0.0,
+      "bar": 7.221932247728085e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 3.8613305275890275e-08,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 3.861331102507971e-08,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932247728085e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932247728085e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 8.55020253574972e-08,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 9.293075634972152e-08,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932247728085e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932247728085e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 2.704267333981356e-08,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 2.86272063469701e-08,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932247728085e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 0.0,
+      "bar": 7.221932247728085e-12,
+      "kind": "absolute (near-null column)",
+      "pass": true
+     },
+     {
+      "E_J": 4.770103764980746e-08,
+      "bar": 1e-05,
+      "kind": "relative",
+      "pass": true
+     }
+    ],
+    "pass": true,
+    "wall_s": [
+     6354.022453784943,
+     14974.31637763977
+    ]
+   }
+  },
+  "s_ref_rung": 4,
+  "G4.2": {
+   "n_steps_run": 11,
+   "n_steps_registered": 11,
+   "e_r": {
+    "0.01": 0.18452715701140182,
+    "0.003": 0.034427382662744435,
+    "0.001": 0.004127996399243146,
+    "0.0003": 0.00037476808265955177,
+    "0.0001": 4.1672795792541784e-05,
+    "3e-05": 3.7508784451443734e-06,
+    "1e-05": 4.167707737088895e-07,
+    "3e-06": 3.749222027736886e-08,
+    "1e-06": 4.214160706146863e-09,
+    "3e-07": 5.586180235049694e-09,
+    "1e-07": 9.701343656096003e-09
+   },
+   "r_star": 1e-06,
+   "r_star_index": 8,
+   "e_r_star": 4.214160706146863e-09,
+   "neighbour_self_consistency": {
+    "3e-06": 3.327805965232639e-08,
+    "3e-07": 5.506362221330879e-09
+   },
+   "plateau": true,
+   "pass": true,
+   "h_star": [
+    1e-06,
+    4.2266843224351685e-06,
+    4.595058714084891e-06,
+    8.403897710649844e-06,
+    1.7640842378020777e-08,
+    2.8991283020330613e-08,
+    2.1573050958882505e-07,
+    1.3062172894113273e-07,
+    2.4908350571052397e-08,
+    2.9438638210214543e-07,
+    4.44536090268844e-07,
+    4.6366297366114405e-07,
+    4.5149132059331667e-07,
+    1.5127054516617052e-07
+   ],
+   "J_FD_vs_TL_columns": [
+    {
+     "E_J": 0.0,
+     "bar": 7.221932293887327e-12,
+     "kind": "absolute (near-null column)",
+     "pass": true
+    },
+    {
+     "E_J": 2.1470742462463027e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 2.550238937817786e-08,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 0.0,
+     "bar": 7.221932293887327e-12,
+     "kind": "absolute (near-null column)",
+     "pass": true
+    },
+    {
+     "E_J": 0.0,
+     "bar": 7.221932293887327e-12,
+     "kind": "absolute (near-null column)",
+     "pass": true
+    },
+    {
+     "E_J": 7.056987975763108e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 2.24293695148185e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 0.0,
+     "bar": 7.221932293887327e-12,
+     "kind": "absolute (near-null column)",
+     "pass": true
+    },
+    {
+     "E_J": 0.0,
+     "bar": 7.221932293887327e-12,
+     "kind": "absolute (near-null column)",
+     "pass": true
+    },
+    {
+     "E_J": 1.5192208185024687e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 2.408329923403569e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 0.0,
+     "bar": 7.221932293887327e-12,
+     "kind": "absolute (near-null column)",
+     "pass": true
+    },
+    {
+     "E_J": 0.0,
+     "bar": 7.221932293887327e-12,
+     "kind": "absolute (near-null column)",
+     "pass": true
+    },
+    {
+     "E_J": 1.251687178470632e-09,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    }
+   ],
+   "G4.3_on_I_FD_r_star": {
+    "sym_rel": 0.0,
+    "sym_pass": true,
+    "lambda_min": -4.802774941316393e-09,
+    "lambda_max": 55412012.82560237,
+    "psd_pass": true,
+    "pass": true
+   }
+  },
+  "independent": {
+   "method": "split-operator (helios_ref/grid_so.py lean), R3b box",
+   "edge_norm_max": {
+    "ind": 3.62166981169938e-25,
+    "check": 4.09513466902262e-26
+   },
+   "X_ind_vs_check": 1.2836964313756027e-07,
+   "E_ind_y": 1.7092970983068057e-07,
+   "valid": true,
+   "fd_runs_done": 28,
+   "fd_runs_needed": 28,
+   "fd_edge_norm_max": 3.6243141577170185e-25,
+   "J_ind_columns": [
+    {
+     "E_J": 1.4932499681208355e-08,
+     "bar": 7.221936943547404e-12,
+     "kind": "absolute (near-null column)",
+     "pass": false
+    },
+    {
+     "E_J": 7.311067374431953e-07,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 7.310360001396973e-07,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 4.161405395424329e-09,
+     "bar": 7.221936943547404e-12,
+     "kind": "absolute (near-null column)",
+     "pass": false
+    },
+    {
+     "E_J": 1.768468099393964e-06,
+     "bar": 7.221936943547404e-12,
+     "kind": "absolute (near-null column)",
+     "pass": false
+    },
+    {
+     "E_J": 1.362980483550956e-06,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.1082446567338202e-06,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 8.499527862822123e-08,
+     "bar": 7.221936943547404e-12,
+     "kind": "absolute (near-null column)",
+     "pass": false
+    },
+    {
+     "E_J": 1.7695211873580305e-06,
+     "bar": 7.221936943547404e-12,
+     "kind": "absolute (near-null column)",
+     "pass": false
+    },
+    {
+     "E_J": 1.1864637411898837e-06,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 1.0679469319445682e-06,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    },
+    {
+     "E_J": 8.177085177100563e-08,
+     "bar": 7.221936943547404e-12,
+     "kind": "absolute (near-null column)",
+     "pass": false
+    },
+    {
+     "E_J": 6.848351192040236e-08,
+     "bar": 7.221936943547404e-12,
+     "kind": "absolute (near-null column)",
+     "pass": false
+    },
+    {
+     "E_J": 1.8763574690723012e-06,
+     "bar": 1e-05,
+     "kind": "relative",
+     "pass": true
+    }
+   ],
+   "J_ind_pass": false
+  },
+  "G4.0a": {
+   "errbar_y": 1.7092970983068057e-07,
+   "E_big_y": 2.3159545392559266e-09,
+   "E_ind_y": 1.7092970983068057e-07,
+   "pass": true
+  },
+  "G4.0b": {
+   "E_big_J_max": 9.293075634972152e-08,
+   "E_ind_J_max": 1.8763574690723012e-06,
+   "pass": false
+  },
+  "G4.0": "BLOCKED",
+  "G4.3": {
+   "sym_rel": 0.0,
+   "sym_pass": true,
+   "lambda_min": -2.338337414796016e-10,
+   "lambda_max": 55412012.95293152,
+   "psd_pass": true,
+   "pass": true
+  },
+  "descriptive": {
+   "I_s_ref": {
+    "eig": [
+     -2.3125952972675527e-10,
+     -4.033929653775722e-12,
+     -4.0339191249380804e-26,
+     0.0,
+     0.0,
+     0.0,
+     1.9324536963948474e-10,
+     9.48063352552793e-10,
+     51558.19839385414,
+     58032.76304618126,
+     959275.499438691,
+     1494614.9522939108,
+     8724240.21138313,
+     55412012.95293151
+    ],
+    "lambda_min": -2.3125952972675527e-10,
+    "lambda_max": 55412012.95293151,
+    "cond": null,
+    "v_min": [
+     0.0,
+     -0.03099674227985401,
+     -0.030996742279851358,
+     -0.10045941473755808,
+     -0.9939407813694453,
+     1.0581813203458523e-16,
+     5.0306980803327406e-17,
+     0.008248215404418995,
+     -1.1102230246251565e-16,
+     -2.9542340795885025e-15,
+     -1.0824674490095276e-15,
+     0.0,
+     0.0,
+     -6.38378239159465e-16
+    ],
+    "E_sum_direction": {
+     "params": [
+      "eps_1A1",
+      "eps_1B1",
+      "eps_1A2",
+      "eps_1B2"
+     ],
+     "uIu": 2.3283064365386963e-10,
+     "norm_Iu": 4.7216424231122357e-08,
+     "uIu_over_lambda_max": 4.2018080781804916e-18
+    }
+   },
+   "I_s_big": {
+    "eig": [
+     -1.9870108829813905e-09,
+     -3.5538233991977185e-10,
+     -4.015001663355715e-12,
+     -3.231174267784592e-27,
+     0.0,
+     0.0,
+     0.0,
+     1.594682613501405e-10,
+     51558.19798447879,
+     58032.764836793554,
+     959275.4836173058,
+     1494614.9470740922,
+     8724240.322809154,
+     55412013.157373905
+    ],
+    "lambda_min": -1.9870108829813905e-09,
+    "lambda_max": 55412013.157373905,
+    "cond": null,
+    "v_min": [
+     -0.0,
+     0.7014587632407923,
+     0.7014587632409492,
+     0.10110185460672572,
+     -0.07542936143816316,
+     7.271960811294775e-15,
+     4.3021142204224816e-15,
+     -0.0001826835711094127,
+     1.3877787807814457e-17,
+     -2.3314683517128287e-15,
+     4.213296378452469e-14,
+     0.0,
+     0.0,
+     -2.1815882433884326e-14
+    ],
+    "E_sum_direction": {
+     "params": [
+      "eps_1A1",
+      "eps_1B1",
+      "eps_1A2",
+      "eps_1B2"
+     ],
+     "uIu": 3.4924596548080444e-10,
+     "norm_Iu": 6.136622536707408e-08,
+     "uIu_over_lambda_max": 6.302712094016906e-18
+    }
+   }
+  },
+  "I_s_ref": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    2212412.19196279,
+    -2212412.1919627744,
+    0.0,
+    0.0,
+    -4893351.607895054,
+    -3181134.317868199,
+    0.0,
+    0.0,
+    -3815745.141656853,
+    6374767.698928408,
+    0.0,
+    0.0,
+    -4390178.3243681695
+   ],
+   [
+    0.0,
+    -2212412.1919627744,
+    2212412.1919627595,
+    0.0,
+    0.0,
+    4893351.607895038,
+    3181134.317868148,
+    0.0,
+    0.0,
+    3815745.141656819,
+    -6374767.6989283515,
+    0.0,
+    0.0,
+    4390178.324368135
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -4893351.607895054,
+    4893351.607895038,
+    0.0,
+    0.0,
+    17037552.129363604,
+    3722395.2301899055,
+    0.0,
+    0.0,
+    8323752.309958198,
+    -14604048.130973402,
+    0.0,
+    0.0,
+    11280621.994946795
+   ],
+   [
+    0.0,
+    -3181134.317868199,
+    3181134.317868148,
+    0.0,
+    0.0,
+    3722395.2301899055,
+    9080903.08199673,
+    0.0,
+    0.0,
+    5935513.714110418,
+    -9440101.951211248,
+    0.0,
+    0.0,
+    4937576.561371808
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -3815745.141656853,
+    3815745.141656819,
+    0.0,
+    0.0,
+    8323752.309958198,
+    5935513.714110418,
+    0.0,
+    0.0,
+    6908704.5011829985,
+    -11332484.529105335,
+    0.0,
+    0.0,
+    7179625.655469092
+   ],
+   [
+    0.0,
+    6374767.698928408,
+    -6374767.6989283515,
+    0.0,
+    0.0,
+    -14604048.130973402,
+    -9440101.951211248,
+    0.0,
+    0.0,
+    -11332484.529105335,
+    18911192.814872913,
+    0.0,
+    0.0,
+    -12376466.322444238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -4390178.3243681695,
+    4390178.324368135,
+    0.0,
+    0.0,
+    11280621.994946795,
+    4937576.561371808,
+    0.0,
+    0.0,
+    7179625.655469092,
+    -12376466.322444238,
+    0.0,
+    0.0,
+    10336557.666145481
+   ]
+  ],
+  "verdict": "BLOCKED"
  },
  "G4.1": {
-  "G4P_red": null,
+  "G4P_red": {
+   "nbasis": [
+    6,
+    6,
+    4,
+    4
+   ],
+   "dim": 1152,
+   "E_rel": 1.6991823753085735e-13,
+   "y_diff": 7.482903185973555e-14,
+   "bar": 1e-08,
+   "pass": true,
+   "torch": "2.5.1+cu121"
+  },
   "M2": {
    "nbasis": [
     40
@@ -89,7 +1553,7 @@
    "torch": "2.5.1+cu121"
   }
  },
- "G4.1_verdict": "PENDING",
+ "G4.1_verdict": "PASS",
  "G4.4": false,
  "method4": {
   "object": "frozen-nuclei electronic dynamics averaged over 20 Wigner geometries, 3 states, I = mean_Q sum_t J^T J dt (no sigma); differs from the G4 vibronic FIM",
@@ -105,14 +1569,597 @@
    271.92944126237956,
    614.5807281287048
   ],
-  "numerical_rank_old": 4
+  "numerical_rank_old": 4,
+  "eig_ours_restricted": [
+   -6.103776843125512e-11,
+   0.0,
+   1.2049867734587518e-10,
+   1.6129991950484757e-10,
+   51558.19839385403,
+   58032.76304618067,
+   959275.4994386906,
+   1494614.9522939087,
+   8724240.21138313,
+   55412012.95293152
+  ],
+  "numerical_rank_ours_restricted": 6,
+  "trace_normalised_frobenius_diff": 1.0787973928198313
  },
  "pytest": {
   "returncode": 0,
-  "summary": "41 passed in 46.90s"
+  "summary": "47 passed in 12.01s"
  },
- "verdict": "PENDING",
+ "verdict": "BLOCKED",
  "manifest_provenance": {
+  "g4_G4P_tl_L2_dt1.0": "helios env recorded",
+  "g4_G4P_tl_L3_dt0.5": "helios env recorded",
+  "g4_G4P_tl_L3_dt1.0": "helios env recorded",
+  "g4_G4P_tl_L4_dt0.5": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r0_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r1_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r2_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r3_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r4_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r5_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r6_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r7_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r8_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r9_p8_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p0_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p0_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p1_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p1_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p2_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p2_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p3_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p3_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p4_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p4_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p5_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p5_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p6_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p6_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p7_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p7_m": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p8_p": "helios env recorded",
+  "g4_G4P_fd_L3_r10_p8_m": "helios env recorded",
+  "g4_G4P_expm_L3": "helios env recorded",
+  "g4_G4P_expm_L4": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p0_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p0_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p1_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p1_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p2_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p2_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p3_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p3_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p4_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p4_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p5_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p5_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p6_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p6_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p7_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p7_m": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p8_p": "helios env recorded",
+  "g4_G4P_expmfd_L3_r8_p8_m": "helios env recorded",
+  "g4_G4S_tl_L1_dt1.0": "helios env recorded",
+  "g4_G4S_tl_L2_dt0.5": "helios env recorded",
+  "g4_G4S_tl_L2_dt1.0": "helios env recorded",
+  "g4_G4S_tl_L3_dt0.5": "helios env recorded",
+  "g4_G4S_tl_L3_dt1.0": "helios env recorded",
+  "g4_G4S_tl_L4_dt0.5": "helios env recorded",
+  "g4_G4S_tl_L4_dt1.0": "helios env recorded",
+  "g4_G4S_tl_L5_dt0.5": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r0_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r1_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r2_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r3_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r4_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r5_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r6_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r7_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r8_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r9_p13_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p0_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p0_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p1_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p1_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p2_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p2_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p3_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p3_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p4_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p4_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p5_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p5_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p6_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p6_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p7_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p7_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p8_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p8_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p9_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p9_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p10_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p10_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p11_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p11_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p12_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p12_m": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p13_p": "helios env recorded",
+  "g4_G4S_fd_L4_r10_p13_m": "helios env recorded",
+  "g4_G4S_so_ind": "helios env recorded",
+  "g4_G4S_so_check": "helios env recorded",
+  "g4_G4S_sofd_r8_p0_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p0_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p1_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p1_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p2_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p2_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p3_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p3_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p4_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p4_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p5_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p5_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p6_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p6_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p7_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p7_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p8_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p8_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p9_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p9_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p10_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p10_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p11_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p11_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p12_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p12_m": "helios env recorded",
+  "g4_G4S_sofd_r8_p13_p": "helios env recorded",
+  "g4_G4S_sofd_r8_p13_m": "helios env recorded",
+  "g4_G4P_red_m2m3": "helios env recorded",
   "g4_M2_m2m3": "helios env recorded",
   "g4_method4": "helios env recorded"
  },
@@ -123,6 +2170,6 @@
   "scipy": "1.17.1",
   "prefix": "/home/wordson22/miniconda3/envs/helios"
  },
- "git_commit": "fcf2f72818ae5efd4e31ea4ef73eb30086c624f3",
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
  "git_worktree_clean": true
 }

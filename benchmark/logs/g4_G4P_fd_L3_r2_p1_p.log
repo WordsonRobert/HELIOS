@@ -1,0 +1,110 @@
+  t=   2.000 fs  P=[0.07487, 0.92513]  wall 97 s
+  t=   4.000 fs  P=[0.04572, 0.95428]  wall 194 s
+  t=   6.000 fs  P=[0.05434, 0.94566]  wall 290 s
+  t=   8.000 fs  P=[0.07155, 0.92845]  wall 387 s
+  t=  10.000 fs  P=[0.0984, 0.9016]  wall 482 s
+  t=  12.000 fs  P=[0.14919, 0.85081]  wall 577 s
+  t=  14.000 fs  P=[0.21739, 0.78261]  wall 675 s
+  t=  16.000 fs  P=[0.28488, 0.71512]  wall 773 s
+  t=  18.000 fs  P=[0.33417, 0.66583]  wall 870 s
+  t=  20.000 fs  P=[0.36925, 0.63075]  wall 968 s
+  t=  22.000 fs  P=[0.41133, 0.58867]  wall 1066 s
+  t=  24.000 fs  P=[0.46924, 0.53076]  wall 1163 s
+  t=  26.000 fs  P=[0.53, 0.47]  wall 1256 s
+  t=  28.000 fs  P=[0.5819, 0.4181]  wall 1357 s
+  t=  30.000 fs  P=[0.62572, 0.37428]  wall 1459 s
+  t=  32.000 fs  P=[0.6632, 0.3368]  wall 1560 s
+  t=  34.000 fs  P=[0.69437, 0.30563]  wall 1661 s
+  t=  36.000 fs  P=[0.72173, 0.27827]  wall 1764 s
+  t=  38.000 fs  P=[0.74782, 0.25218]  wall 1865 s
+  t=  40.000 fs  P=[0.77458, 0.22542]  wall 1966 s
+  t=  42.000 fs  P=[0.802, 0.198]  wall 2067 s
+  t=  44.000 fs  P=[0.82654, 0.17346]  wall 2169 s
+  t=  46.000 fs  P=[0.84614, 0.15386]  wall 2272 s
+  t=  48.000 fs  P=[0.85647, 0.14353]  wall 2369 s
+  t=  50.000 fs  P=[0.85726, 0.14274]  wall 2468 s
+  t=  52.000 fs  P=[0.86059, 0.13941]  wall 2568 s
+  t=  54.000 fs  P=[0.8584, 0.1416]  wall 2668 s
+  t=  56.000 fs  P=[0.85268, 0.14732]  wall 2769 s
+  t=  58.000 fs  P=[0.85115, 0.14885]  wall 2870 s
+  t=  60.000 fs  P=[0.86017, 0.13983]  wall 2972 s
+  t=  62.000 fs  P=[0.8532, 0.1468]  wall 3074 s
+  t=  64.000 fs  P=[0.86035, 0.13965]  wall 3170 s
+  t=  66.000 fs  P=[0.86113, 0.13887]  wall 3271 s
+  t=  68.000 fs  P=[0.85532, 0.14468]  wall 3369 s
+  t=  70.000 fs  P=[0.85536, 0.14464]  wall 3468 s
+  t=  72.000 fs  P=[0.86365, 0.13635]  wall 3569 s
+  t=  74.000 fs  P=[0.85332, 0.14668]  wall 3671 s
+  t=  76.000 fs  P=[0.80304, 0.19696]  wall 3772 s
+  t=  78.000 fs  P=[0.7101, 0.2899]  wall 3872 s
+  t=  80.000 fs  P=[0.60412, 0.39588]  wall 3970 s
+  t=  82.000 fs  P=[0.53369, 0.46631]  wall 4069 s
+  t=  84.000 fs  P=[0.51553, 0.48447]  wall 4170 s
+  t=  86.000 fs  P=[0.52379, 0.47621]  wall 4270 s
+  t=  88.000 fs  P=[0.53937, 0.46063]  wall 4366 s
+  t=  90.000 fs  P=[0.56926, 0.43074]  wall 4464 s
+  t=  92.000 fs  P=[0.6166, 0.3834]  wall 4561 s
+  t=  94.000 fs  P=[0.67232, 0.32768]  wall 4661 s
+  t=  96.000 fs  P=[0.72878, 0.27122]  wall 4760 s
+  t=  98.000 fs  P=[0.77835, 0.22165]  wall 4862 s
+  t= 100.000 fs  P=[0.81673, 0.18327]  wall 4962 s
+  t= 102.000 fs  P=[0.83818, 0.16182]  wall 5062 s
+  t= 104.000 fs  P=[0.85065, 0.14935]  wall 5159 s
+  t= 106.000 fs  P=[0.8476, 0.1524]  wall 5256 s
+  t= 108.000 fs  P=[0.83748, 0.16252]  wall 5358 s
+  t= 110.000 fs  P=[0.82283, 0.17717]  wall 5460 s
+  t= 112.000 fs  P=[0.8066, 0.1934]  wall 5562 s
+  t= 114.000 fs  P=[0.79996, 0.20004]  wall 5662 s
+  t= 116.000 fs  P=[0.80247, 0.19753]  wall 5762 s
+  t= 118.000 fs  P=[0.79779, 0.20221]  wall 5862 s
+  t= 120.000 fs  P=[0.81175, 0.18825]  wall 5963 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4P",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "ri": 2,
+ "rel": 0.001,
+ "param": 1,
+ "sign": 1,
+ "h": 0.0004617,
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.08162434143378e-14
+ },
+ "wall_s_this_process": 5962.602381229401,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r2_p1_p.npz",
+ "maxrss_MB": 496.00390625,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4P_fd_L3_r2_p1_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 3,
+  "resumes": [],
+  "first_started_at": "2026-11-28 13:03:39"
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

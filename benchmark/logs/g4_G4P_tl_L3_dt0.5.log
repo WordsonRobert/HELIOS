@@ -104,3 +104,87 @@ G4P TL L3 (33, 45, 33, 23) dim 2254230 step 0.5 bounds [-0.7495097598511147, 17.
   t= 103.000 fs  P=[0.84787, 0.15213]  wall 27077 s
   t= 104.000 fs  P=[0.85097, 0.14903]  wall 27258 s
   t= 105.000 fs  P=[0.84936, 0.15064]  wall 27431 s
+  t= 106.000 fs  P=[0.84778, 0.15222]  wall 27605 s
+  t= 107.000 fs  P=[0.84489, 0.15511]  wall 27790 s
+  t= 108.000 fs  P=[0.83769, 0.16231]  wall 27971 s
+  t= 109.000 fs  P=[0.82908, 0.17092]  wall 28144 s
+  t= 110.000 fs  P=[0.823, 0.177]  wall 28340 s
+  t= 111.000 fs  P=[0.81674, 0.18326]  wall 28515 s
+  t= 112.000 fs  P=[0.80691, 0.19309]  wall 28696 s
+  t= 113.000 fs  P=[0.79901, 0.20099]  wall 28876 s
+  t= 114.000 fs  P=[0.79996, 0.20004]  wall 29055 s
+  t= 115.000 fs  P=[0.80457, 0.19543]  wall 29253 s
+  t= 116.000 fs  P=[0.80283, 0.19717]  wall 29443 s
+  t= 117.000 fs  P=[0.79729, 0.20271]  wall 29616 s
+  t= 118.000 fs  P=[0.79795, 0.20205]  wall 29799 s
+  t= 119.000 fs  P=[0.80512, 0.19488]  wall 30044 s
+  t= 120.000 fs  P=[0.8119, 0.1881]  wall 30259 s
+{
+ "script": "scripts/g4/runs.py tl",
+ "registration": "R4",
+ "family": "G4P",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "dim": 2254230,
+ "step": 0.5,
+ "dt_out": 1.0,
+ "T_F": 120.0,
+ "params": [
+  "E_S1",
+  "E_S2",
+  "kappa_S1_nu6a",
+  "kappa_S1_nu1",
+  "kappa_S1_nu9a",
+  "kappa_S2_nu6a",
+  "kappa_S2_nu1",
+  "kappa_S2_nu9a",
+  "lambda_nu10a"
+ ],
+ "theta_star": [
+  -0.4617,
+  0.4617,
+  -0.0964,
+  0.047,
+  0.1594,
+  0.1194,
+  0.2012,
+  0.0484,
+  0.1825
+ ],
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "info": {
+  "cheb_terms_tl": 32,
+  "R": 6.822598284494212,
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "max_norm_dev": 1.2878587085651816e-14
+ },
+ "wall_s_this_process": 30258.767830371857,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_tl_L3_dt0.5.npz",
+ "maxrss_MB": 2318.578125,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4P_tl_L3_dt0.5.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 15,
+  "resumes": [],
+  "first_started_at": "2026-11-24 13:13:43"
+ },
+ "resumed": false,
+ "git_commit": "b1b5d9e779617a20fdf7935af15c92f03df43578",
+ "git_worktree_clean": false
+}

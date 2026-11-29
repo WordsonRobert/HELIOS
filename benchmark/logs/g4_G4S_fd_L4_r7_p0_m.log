@@ -1,0 +1,64 @@
+  t=   8.000 fs  P=[0.0, 0.74099, 0.25901, 0.0]  wall 61 s
+  t=  16.000 fs  P=[0.0, 0.25571, 0.74429, 0.0]  wall 126 s
+  t=  24.000 fs  P=[0.0, 0.31462, 0.68538, 0.0]  wall 191 s
+  t=  32.000 fs  P=[0.0, 0.268, 0.732, 0.0]  wall 257 s
+  t=  40.000 fs  P=[0.0, 0.10537, 0.89463, 0.0]  wall 323 s
+  t=  49.000 fs  P=[0.0, 0.06697, 0.93303, 0.0]  wall 389 s
+  t=  57.000 fs  P=[0.0, 0.1107, 0.8893, 0.0]  wall 456 s
+  t=  63.000 fs  P=[0.0, 0.24993, 0.75007, 0.0]  wall 527 s
+  t=  68.000 fs  P=[0.0, 0.24097, 0.75903, 0.0]  wall 588 s
+  t=  73.000 fs  P=[0.0, 0.25623, 0.74377, 0.0]  wall 652 s
+  t=  78.000 fs  P=[0.0, 0.37846, 0.62154, 0.0]  wall 716 s
+  t=  83.000 fs  P=[0.0, 0.55182, 0.44818, 0.0]  wall 776 s
+  t=  89.000 fs  P=[0.0, 0.75598, 0.24402, 0.0]  wall 849 s
+  t=  94.000 fs  P=[0.0, 0.725, 0.275, 0.0]  wall 911 s
+  t=  99.000 fs  P=[0.0, 0.61957, 0.38043, 0.0]  wall 972 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 4,
+ "nbasis": [
+  58,
+  58,
+  38
+ ],
+ "ri": 7,
+ "rel": 3e-06,
+ "param": 0,
+ "sign": -1,
+ "h": 1e-06,
+ "bounds": [
+  -0.476562776345658,
+  33.312878540959154
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.476562776345658,
+  "Emax": 33.312878540959154,
+  "cheb_terms": {
+   "1.0": 58
+  },
+  "max_norm_dev": 3.5083047578154947e-14
+ },
+ "wall_s_this_process": 984.9007024765015,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_fd_L4_r7_p0_m.npz",
+ "maxrss_MB": 146.37109375,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_fd_L4_r7_p0_m.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [],
+  "first_started_at": null
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

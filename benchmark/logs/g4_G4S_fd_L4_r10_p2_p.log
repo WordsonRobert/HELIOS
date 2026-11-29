@@ -1,0 +1,66 @@
+  t=   6.000 fs  P=[0.0, 0.85775, 0.14225, 0.0]  wall 66 s
+  t=  12.000 fs  P=[0.0, 0.45639, 0.54361, 0.0]  wall 134 s
+  t=  18.000 fs  P=[0.0, 0.23775, 0.76225, 0.0]  wall 202 s
+  t=  23.000 fs  P=[0.0, 0.30884, 0.69116, 0.0]  wall 263 s
+  t=  29.000 fs  P=[0.0, 0.30433, 0.69567, 0.0]  wall 334 s
+  t=  34.000 fs  P=[0.0, 0.22837, 0.77163, 0.0]  wall 394 s
+  t=  39.000 fs  P=[0.0, 0.11643, 0.88357, 0.0]  wall 455 s
+  t=  44.000 fs  P=[0.0, 0.07422, 0.92578, 0.0]  wall 516 s
+  t=  50.000 fs  P=[0.0, 0.06787, 0.93213, 0.0]  wall 586 s
+  t=  56.000 fs  P=[0.0, 0.09814, 0.90186, 0.0]  wall 653 s
+  t=  62.000 fs  P=[0.0, 0.23993, 0.76007, 0.0]  wall 724 s
+  t=  67.000 fs  P=[0.0, 0.2392, 0.7608, 0.0]  wall 790 s
+  t=  72.000 fs  P=[0.0, 0.22848, 0.77152, 0.0]  wall 855 s
+  t=  78.000 fs  P=[0.0, 0.37846, 0.62154, 0.0]  wall 917 s
+  t=  84.000 fs  P=[0.0, 0.59818, 0.40182, 0.0]  wall 986 s
+  t=  90.000 fs  P=[0.0, 0.7704, 0.2296, 0.0]  wall 1050 s
+  t=  96.000 fs  P=[0.0, 0.69078, 0.30922, 0.0]  wall 1117 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 4,
+ "nbasis": [
+  58,
+  58,
+  38
+ ],
+ "ri": 10,
+ "rel": 1e-07,
+ "param": 2,
+ "sign": 1,
+ "h": 4.59505871408489e-07,
+ "bounds": [
+  -0.476562776345658,
+  33.312878540959154
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.476562776345658,
+  "Emax": 33.312878540959154,
+  "cheb_terms": {
+   "1.0": 58
+  },
+  "max_norm_dev": 3.219646771412954e-14
+ },
+ "wall_s_this_process": 1159.4545872211456,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_fd_L4_r10_p2_p.npz",
+ "maxrss_MB": 146.52734375,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_fd_L4_r10_p2_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [],
+  "first_started_at": null
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

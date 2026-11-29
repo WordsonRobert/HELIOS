@@ -1,0 +1,90 @@
+  t=   2.000 fs  P=[0.07492, 0.92508]  wall 71 s
+  t=   4.000 fs  P=[0.04582, 0.95418]  wall 154 s
+  t=   6.000 fs  P=[0.05439, 0.94561]  wall 228 s
+  t=   8.000 fs  P=[0.07165, 0.92835]  wall 298 s
+  t=  10.000 fs  P=[0.09855, 0.90145]  wall 366 s
+  t=  12.000 fs  P=[0.1494, 0.8506]  wall 440 s
+  t=  14.000 fs  P=[0.21764, 0.78236]  wall 514 s
+  t=  16.000 fs  P=[0.28511, 0.71489]  wall 589 s
+  t=  18.000 fs  P=[0.33433, 0.66567]  wall 662 s
+  t=  20.000 fs  P=[0.36936, 0.63064]  wall 733 s
+  t=  22.000 fs  P=[0.41142, 0.58858]  wall 812 s
+  t=  24.000 fs  P=[0.46932, 0.53068]  wall 885 s
+  t=  26.000 fs  P=[0.53008, 0.46992]  wall 954 s
+  t=  28.000 fs  P=[0.58199, 0.41801]  wall 1026 s
+  t=  30.000 fs  P=[0.62583, 0.37417]  wall 1096 s
+  t=  32.000 fs  P=[0.66334, 0.33666]  wall 1168 s
+  t=  34.000 fs  P=[0.69455, 0.30545]  wall 1235 s
+  t=  37.000 fs  P=[0.73504, 0.26496]  wall 1317 s
+  t=  40.000 fs  P=[0.77483, 0.22517]  wall 1385 s
+  t=  43.000 fs  P=[0.81522, 0.18478]  wall 1453 s
+  t=  46.000 fs  P=[0.84636, 0.15364]  wall 1522 s
+  t=  49.000 fs  P=[0.85706, 0.14294]  wall 1591 s
+  t=  52.000 fs  P=[0.86076, 0.13924]  wall 1659 s
+  t=  56.000 fs  P=[0.85303, 0.14697]  wall 1736 s
+  t=  60.000 fs  P=[0.86045, 0.13955]  wall 1807 s
+  t=  64.000 fs  P=[0.86058, 0.13942]  wall 1880 s
+  t=  68.000 fs  P=[0.85564, 0.14436]  wall 1952 s
+  t=  72.000 fs  P=[0.86336, 0.13664]  wall 2023 s
+  t=  76.000 fs  P=[0.80284, 0.19716]  wall 2094 s
+  t=  80.000 fs  P=[0.60385, 0.39615]  wall 2166 s
+  t=  84.000 fs  P=[0.51569, 0.48431]  wall 2238 s
+  t=  88.000 fs  P=[0.53938, 0.46062]  wall 2309 s
+  t=  92.000 fs  P=[0.61671, 0.38329]  wall 2381 s
+  t=  96.000 fs  P=[0.72892, 0.27108]  wall 2452 s
+  t= 100.000 fs  P=[0.81699, 0.18301]  wall 2524 s
+  t= 104.000 fs  P=[0.85097, 0.14903]  wall 2595 s
+  t= 108.000 fs  P=[0.83769, 0.16231]  wall 2667 s
+  t= 112.000 fs  P=[0.80691, 0.19309]  wall 2738 s
+  t= 116.000 fs  P=[0.80283, 0.19717]  wall 2809 s
+  t= 120.000 fs  P=[0.8119, 0.1881]  wall 2880 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4P",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "ri": 10,
+ "rel": 1e-07,
+ "param": 7,
+ "sign": 1,
+ "h": 4.84e-09,
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.214851104388799e-14
+ },
+ "wall_s_this_process": 2880.1129145622253,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r10_p7_p.npz",
+ "maxrss_MB": 496.1796875,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4P_fd_L3_r10_p7_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-11-29 15:03:20"
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

@@ -1,0 +1,64 @@
+  t=   8.000 fs  P=[0.0, 0.74098, 0.25902, 0.0]  wall 65 s
+  t=  16.000 fs  P=[0.0, 0.2557, 0.7443, 0.0]  wall 130 s
+  t=  24.000 fs  P=[0.0, 0.3146, 0.6854, 0.0]  wall 195 s
+  t=  32.000 fs  P=[0.0, 0.26798, 0.73202, 0.0]  wall 260 s
+  t=  40.000 fs  P=[0.0, 0.10537, 0.89463, 0.0]  wall 326 s
+  t=  49.000 fs  P=[0.0, 0.06697, 0.93303, 0.0]  wall 388 s
+  t=  56.000 fs  P=[0.0, 0.09814, 0.90186, 0.0]  wall 452 s
+  t=  61.000 fs  P=[0.0, 0.21584, 0.78416, 0.0]  wall 512 s
+  t=  67.000 fs  P=[0.0, 0.23921, 0.76079, 0.0]  wall 582 s
+  t=  72.000 fs  P=[0.0, 0.22849, 0.77151, 0.0]  wall 646 s
+  t=  77.000 fs  P=[0.0, 0.35141, 0.64859, 0.0]  wall 709 s
+  t=  82.000 fs  P=[0.0, 0.50715, 0.49285, 0.0]  wall 770 s
+  t=  88.000 fs  P=[0.0, 0.73504, 0.26496, 0.0]  wall 841 s
+  t=  93.000 fs  P=[0.0, 0.74564, 0.25436, 0.0]  wall 904 s
+  t=  98.000 fs  P=[0.0, 0.64534, 0.35466, 0.0]  wall 966 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 4,
+ "nbasis": [
+  58,
+  58,
+  38
+ ],
+ "ri": 7,
+ "rel": 3e-06,
+ "param": 1,
+ "sign": 1,
+ "h": 1.2680052967305506e-05,
+ "bounds": [
+  -0.476562776345658,
+  33.312878540959154
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.476562776345658,
+  "Emax": 33.312878540959154,
+  "cheb_terms": {
+   "1.0": 58
+  },
+  "max_norm_dev": 3.419486915845482e-14
+ },
+ "wall_s_this_process": 988.9243969917297,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_fd_L4_r7_p1_p.npz",
+ "maxrss_MB": 146.69921875,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_fd_L4_r7_p1_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [],
+  "first_started_at": null
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

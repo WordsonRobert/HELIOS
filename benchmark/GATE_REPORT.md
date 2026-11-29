@@ -11,7 +11,7 @@ Labels: **(a)** proven or exactly verified · **(b)** numerically validated with
 | G1 Frozen populations | **FAIL** | `manifest/g1.json` |
 | G2 SO2 vs Plasser 2019 | **FAIL** | `manifest/g2.json` |
 | G3 Pyrazine S2 decay | **PASS** | `manifest/g3.json` |
-| G4 FIM validation | **PENDING** | `manifest/g4.json` |
+| G4 FIM validation | **BLOCKED** | `manifest/g4.json` |
 | G5 Small-Δθ ρ → 1 | **NOT STARTED** | `—` |
 | G6 I_γγ at γ* = 0 | **NOT STARTED** | `—` |
 | G7 Lean build | **PASS (vacuous: nothing built)** | `manifest/g7.json` |

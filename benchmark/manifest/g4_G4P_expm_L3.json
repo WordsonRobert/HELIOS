@@ -1,0 +1,40 @@
+{
+ "script": "scripts/g4/runs.py expm",
+ "registration": "R4",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "dim": 2254230,
+ "nnz": 19718622,
+ "wall_s_this_process": 6644.295982122421,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_expm_L3.npz",
+ "maxrss_MB": 923.86328125,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4P_expm_L3.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 3,
+  "resumes": [],
+  "first_started_at": "2026-11-27 21:00:19"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

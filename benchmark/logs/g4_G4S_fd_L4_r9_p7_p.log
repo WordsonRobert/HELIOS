@@ -1,0 +1,65 @@
+  t=   7.000 fs  P=[0.0, 0.81278, 0.18722, 0.0]  wall 60 s
+  t=  14.000 fs  P=[0.0, 0.32226, 0.67774, 0.0]  wall 130 s
+  t=  21.000 fs  P=[0.0, 0.27852, 0.72148, 0.0]  wall 200 s
+  t=  28.000 fs  P=[0.0, 0.30721, 0.69279, 0.0]  wall 269 s
+  t=  34.000 fs  P=[0.0, 0.22837, 0.77163, 0.0]  wall 335 s
+  t=  40.000 fs  P=[0.0, 0.10537, 0.89463, 0.0]  wall 401 s
+  t=  46.000 fs  P=[0.0, 0.06681, 0.93319, 0.0]  wall 468 s
+  t=  52.000 fs  P=[0.0, 0.07223, 0.92777, 0.0]  wall 537 s
+  t=  58.000 fs  P=[0.0, 0.12851, 0.87149, 0.0]  wall 606 s
+  t=  64.000 fs  P=[0.0, 0.24707, 0.75293, 0.0]  wall 674 s
+  t=  70.000 fs  P=[0.0, 0.21984, 0.78016, 0.0]  wall 744 s
+  t=  75.000 fs  P=[0.0, 0.30485, 0.69515, 0.0]  wall 808 s
+  t=  81.000 fs  P=[0.0, 0.4681, 0.5319, 0.0]  wall 877 s
+  t=  86.000 fs  P=[0.0, 0.67889, 0.32111, 0.0]  wall 939 s
+  t=  92.000 fs  P=[0.0, 0.76492, 0.23508, 0.0]  wall 1011 s
+  t=  97.000 fs  P=[0.0, 0.6691, 0.3309, 0.0]  wall 1073 s
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4S",
+ "rung": 4,
+ "nbasis": [
+  58,
+  58,
+  38
+ ],
+ "ri": 9,
+ "rel": 3e-07,
+ "param": 7,
+ "sign": 1,
+ "h": 3.918651868233982e-08,
+ "bounds": [
+  -0.476562776345658,
+  33.312878540959154
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.476562776345658,
+  "Emax": 33.312878540959154,
+  "cheb_terms": {
+   "1.0": 58
+  },
+  "max_norm_dev": 3.5083047578154947e-14
+ },
+ "wall_s_this_process": 1103.774390220642,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4S_fd_L4_r9_p7_p.npz",
+ "maxrss_MB": 146.40234375,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4S_fd_L4_r9_p7_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [],
+  "first_started_at": null
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

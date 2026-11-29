@@ -1,0 +1,63 @@
+  t=   4.000 fs  P=[0.04582, 0.95418]  wall 74 s
+  t=   8.000 fs  P=[0.07165, 0.92835]  wall 152 s
+  t=  12.000 fs  P=[0.1494, 0.8506]  wall 229 s
+  t=  16.000 fs  P=[0.28511, 0.71489]  wall 307 s
+  t=  20.000 fs  P=[0.36936, 0.63064]  wall 384 s
+  t=  24.000 fs  P=[0.46932, 0.53068]  wall 459 s
+  t=  28.000 fs  P=[0.58199, 0.41801]  wall 537 s
+  t=  32.000 fs  P=[0.66334, 0.33666]  wall 615 s
+  t=  36.000 fs  P=[0.72194, 0.27806]  wall 695 s
+  t=  40.000 fs  P=[0.77483, 0.22517]  wall 774 s
+  t=  44.000 fs  P=[0.82679, 0.17321]  wall 854 s
+  t=  48.000 fs  P=[0.85674, 0.14326]  wall 933 s
+  t=  51.000 fs  P=[0.85936, 0.14064]  wall 993 s
+  t=  55.000 fs  P=[0.85705, 0.14295]  wall 1073 s
+  t=  59.000 fs  P=[0.85876, 0.14124]  wall 1152 s
+  t=  63.000 fs  P=[0.85729, 0.14271]  wall 1231 s
+  t=  67.000 fs  P=[0.85929, 0.14071]  wall 1311 s
+  t=  71.000 fs  P=[0.85971, 0.14029]  wall 1390 s
+  t=  75.000 fs  P=[0.83373, 0.16627]  wall 1469 s
+  t=  79.000 fs  P=[0.65528, 0.34472]  wall 1547 s
+  t=  83.000 fs  P=[0.51931, 0.48069]  wall 1627 s
+  t=  87.000 fs  P=[0.53065, 0.46935]  wall 1706 s
+  t=  91.000 fs  P=[0.59125, 0.40875]  wall 1785 s
+  t=  94.000 fs  P=[0.67247, 0.32753]  wall 1846 s
+  t=  98.000 fs  P=[0.77857, 0.22143]  wall 1926 s
+  t= 102.000 fs  P=[0.83837, 0.16163]  wall 2005 s
+  t= 106.000 fs  P=[0.84778, 0.15222]  wall 2084 s
+  t= 110.000 fs  P=[0.823, 0.177]  wall 2162 s
+  t= 114.000 fs  P=[0.79996, 0.20004]  wall 2241 s
+  t= 118.000 fs  P=[0.79795, 0.20205]  wall 2320 s
+G4P expm L3 dim 2254230 nnz 19718622 wall 2359 s
+{
+ "script": "scripts/g4/runs.py expmfd",
+ "registration": "R4",
+ "rung": 3,
+ "ri": 8,
+ "rel": 1e-06,
+ "param": 7,
+ "sign": 1,
+ "h": 4.8399999999999997e-08,
+ "dim": 2254230,
+ "nnz": 19718622,
+ "wall_s_this_process": 2359.254070043564,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_expmfd_L3_r8_p7_p.npz",
+ "maxrss_MB": 925.30859375,
+ "source_sha256": "3f60224af589cdb6b2bb383289d43aa7299ca5e701949671cc0ec20bddbd4807",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g4/ckpt/G4P_expmfd_L3_r8_p7_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-11-29 18:47:32"
+ },
+ "resumed": false,
+ "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+ "git_worktree_clean": true
+}

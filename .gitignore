@@ -15,3 +15,8 @@ benchmark_data/
 checkpoints/
 # Lean build outputs
 frhm_LEAN/.lake/
+# Lean theory build outputs
+theory/.lake/
+theory/build/
+# stray shell redirects
+h -u origin main
