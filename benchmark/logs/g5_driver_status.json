@@ -1,0 +1,17 @@
+{
+ "time": "2026-11-30 01:46:40",
+ "total": 412,
+ "done": 8,
+ "running": {
+  "G5_cheb_s0_d020": 1.31,
+  "G5_cheb_s0_d040": 1.3,
+  "G5_cheb_s0_d060": 1.28,
+  "G5_cheb_s0_d080": 0.82,
+  "G5_cheb_s0_d100": 0.6,
+  "G5_cheb_s0_d120": 0.6,
+  "G5_cheb_s0_d140": 0.58
+ },
+ "pending": 397,
+ "failed": {},
+ "mem_available_MB": 3870
+}

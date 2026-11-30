@@ -1,0 +1,11 @@
+WARNING:2026-11-29 23:34:55,906:jax._src.xla_bridge:794: An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+compile 2.1 s; {'Ebar': 8.231921776802555, 'dE': 8.98143153665367, 'cheb_terms': 40, 'R': 13.645196568988425}; env 0.6.2 cpu
+ystar: done earlier
+fd:G4P_fd_L3_r0_p0_p: done earlier
+fd:G4P_fd_L3_r4_p4_m: 1040 s, P_S1(120) = 0.8118917417
+fd:G4P_fd_L3_r8_p8_p: 961 s, P_S1(120) = 0.8118970863
+dir:0: 890 s, P_S1(120) = 0.8118894501
+dir:40: 989 s, P_S1(120) = 0.8119168104
+dir:80: 1117 s, P_S1(120) = 0.8119364815
+dir:120: 1168 s, P_S1(120) = 0.8119049816
+dir:160: 1235 s, P_S1(120) = 0.8118824038

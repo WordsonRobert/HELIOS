@@ -1,0 +1,77 @@
+{
+ "script": "scripts/g5/make_gpu_ref.py",
+ "registration": "R5",
+ "file": "manifest/g5_gpu_ref.npz",
+ "sha256": "0c80f9754c7e621f392b85d7d1ef368a571b577b53a0b83a5a689ae6d2739053",
+ "sources": {
+  "cheb0": {
+   "manifest": "manifest/g5_G5_cheb0.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_cheb0.npz",
+   "npz_sha256": "829769a4d358657aa27e4005c1f5b2d1d7bfa0a77c70e8717b39b36a9a274a82",
+   "provenance": "helios env recorded"
+  },
+  "expm_ystar": {
+   "manifest": "manifest/g4_G4P_expm_L3.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_expm_L3.npz",
+   "npz_sha256": "53ccc564d09ead670fa4d63b8df22da0f9e7d58632de688a5c9a0ad63c77df08",
+   "provenance": "helios env recorded"
+  },
+  "fd_G4P_fd_L3_r0_p0_p": {
+   "manifest": "manifest/g4_G4P_fd_L3_r0_p0_p.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r0_p0_p.npz",
+   "npz_sha256": "7c670d0aa8ab166a2c16ec699ffb837791fc6ea12018a31fcf47c36363fac09e",
+   "provenance": "helios env recorded"
+  },
+  "fd_G4P_fd_L3_r4_p4_m": {
+   "manifest": "manifest/g4_G4P_fd_L3_r4_p4_m.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r4_p4_m.npz",
+   "npz_sha256": "95529d0fd79cecfa129c22aa6f40cfc0cee373443632f9114e0e0100a317151c",
+   "provenance": "helios env recorded"
+  },
+  "fd_G4P_fd_L3_r8_p8_p": {
+   "manifest": "manifest/g4_G4P_fd_L3_r8_p8_p.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r8_p8_p.npz",
+   "npz_sha256": "79ccaa7d330b51ec5d2b0c3e6cf9794e900cf179210d97db4868e8604670681d",
+   "provenance": "helios env recorded"
+  },
+  "expm_dir_0": {
+   "manifest": "manifest/g5_G5_expm_s0_d000.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_expm_s0_d000.npz",
+   "npz_sha256": "988ab83fcb3e0cceed75f8e901b9ab42feb67a053cbcc8cc333cd97f844ed449",
+   "provenance": "helios env recorded"
+  },
+  "expm_dir_40": {
+   "manifest": "manifest/g5_G5_expm_s0_d040.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_expm_s0_d040.npz",
+   "npz_sha256": "84c960a86bfb9bde9c56ebee13f5b9536428dec6f9a7c59af73420e34ca315aa",
+   "provenance": "helios env recorded"
+  },
+  "expm_dir_80": {
+   "manifest": "manifest/g5_G5_expm_s0_d080.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_expm_s0_d080.npz",
+   "npz_sha256": "83e8d34b1deae23da92eb885e71b50f557da627dfdbb92a44008c37e6c8ab987",
+   "provenance": "helios env recorded"
+  },
+  "expm_dir_120": {
+   "manifest": "manifest/g5_G5_expm_s0_d120.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_expm_s0_d120.npz",
+   "npz_sha256": "fe0d54eef286cc2ba02c9bd5367845d6039f3de20f9be9cc1470a8c84d136ede",
+   "provenance": "helios env recorded"
+  },
+  "expm_dir_160": {
+   "manifest": "manifest/g5_G5_expm_s0_d160.json",
+   "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_expm_s0_d160.npz",
+   "npz_sha256": "0761cf215a2b0046dc10093a821526281f07e8dbdaf222ac14b58c9517890241",
+   "provenance": "helios env recorded"
+  }
+ },
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "82c9c08220947a217e0585db658d96c7810a2618",
+ "git_worktree_clean": true
+}

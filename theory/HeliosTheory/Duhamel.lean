@@ -157,12 +157,11 @@ theorem duhamel_eq_mul (X B : 𝔸) (t : ℝ) :
       continuous_const).mul (continuous_exp_smul _)
   have hL := (ContinuousLinearMap.mul ℝ 𝔸 (exp (t • X))).intervalIntegral_comp_comm
     (hcont.intervalIntegrable (μ := MeasureTheory.volume) 0 t)
-  simp only [ContinuousModule.End.mul_apply'] at hL
+  simp only [ContinuousLinearMap.mul_apply'] at hL
   rw [← hL]
   unfold duhamel
   congr 1
   funext τ
-  simp only [ContinuousModule.End.mul_apply']
   rw [sub_eq_add_neg, add_smul, exp_add_of_commute' ((Commute.refl X).smul_left t |>.smul_right _)]
   noncomm_ring
 
@@ -204,7 +203,7 @@ theorem eq_exp_of_hasDerivAt (T : V →L[ℝ] V) (W : ℝ → V)
     convert h using 1
     have hc : T * exp ((0 - u) • T) = exp ((0 - u) • T) * T :=
       ((Commute.refl T).smul_right (0 - u)).exp_right.eq
-    rw [ContinuousLinearMap.neg_apply, hc, ContinuousModule.End.mul_apply]
+    rw [ContinuousLinearMap.neg_apply, hc, ContinuousLinearMap.mul_apply]
     abel
   have hconst : g t = g 0 :=
     is_const_of_deriv_eq_zero (fun u => (hg u).differentiableAt) (fun u => (hg u).deriv) t 0

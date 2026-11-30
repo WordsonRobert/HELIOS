@@ -1,0 +1,71 @@
+{
+ "script": "scripts/g5/runs.py expm",
+ "method": "fock.py sparse H + scipy expm_multiply",
+ "registration": "R5",
+ "job": "expm",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 0,
+ "eps": 0.0001,
+ "dir": 160,
+ "dtheta": [
+  2.875533566981946e-05,
+  -2.651456688354806e-06,
+  5.1625751984584925e-06,
+  -1.0214340859418337e-07,
+  -5.296613378899758e-06,
+  2.7051107596108957e-06,
+  2.0005912022128642e-07,
+  1.396592173358981e-06,
+  5.045370935596822e-06
+ ],
+ "theta": [
+  -0.4616712446643302,
+  0.4616973485433116,
+  -0.09639483742480154,
+  0.04699989785659141,
+  0.1593947033866211,
+  0.11940270511075962,
+  0.2012002000591202,
+  0.04840139659217336,
+  0.1825050453709356
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "dim": 2254230,
+ "nnz": 19718622,
+ "wall_s_this_process": 7486.633624792099,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_expm_s0_d160.npz",
+ "data_sha256": "0761cf215a2b0046dc10093a821526281f07e8dbdaf222ac14b58c9517890241",
+ "maxrss_MB": 922.40625,
+ "source_sha256": "3891185713d34be8a6e62725d59e74d160987876974f6c2686ff0229919c9df5",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g5/ckpt/G5_expm_s0_d160.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 4,
+  "resumes": [],
+  "first_started_at": "2026-11-29 23:35:37"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "82c9c08220947a217e0585db658d96c7810a2618",
+ "git_worktree_clean": true
+}

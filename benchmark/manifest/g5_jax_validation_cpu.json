@@ -1,0 +1,140 @@
+{
+ "bars": {
+  "y_star_abs": 1e-10,
+  "fd_abs": 1e-10,
+  "D_rel": 0.001
+ },
+ "ref_file": "/home/wordson22/projects/HELIOS/benchmark/manifest/g5_gpu_ref.npz",
+ "ref_sha256": "0c80f9754c7e621f392b85d7d1ef368a571b577b53a0b83a5a689ae6d2739053",
+ "V1": {
+  "max_abs": 7.771561172376096e-16,
+  "pass": true
+ },
+ "V2": {
+  "rows": [
+   {
+    "tag": "G4P_fd_L3_r0_p0_p",
+    "max_abs": 9.992007221626409e-16,
+    "pass": true
+   },
+   {
+    "tag": "G4P_fd_L3_r4_p4_m",
+    "max_abs": 1.1102230246251565e-15,
+    "pass": true
+   },
+   {
+    "tag": "G4P_fd_L3_r8_p8_p",
+    "max_abs": 2.1094237467877974e-15,
+    "pass": true
+   }
+  ],
+  "pass": true
+ },
+ "V3": {
+  "rows": [
+   {
+    "dir": 0,
+    "D_jax": 0.019097740677119775,
+    "D_expm": 0.01909774067368776,
+    "rel": 1.797079113927599e-10,
+    "pass": true
+   },
+   {
+    "dir": 40,
+    "D_jax": 0.014223346538957338,
+    "D_expm": 0.014223346543787378,
+    "rel": 3.3958528195526997e-10,
+    "pass": true
+   },
+   {
+    "dir": 80,
+    "D_jax": 0.051226503534005964,
+    "D_expm": 0.05122650353939844,
+    "rel": 1.0526734713696175e-10,
+    "pass": true
+   },
+   {
+    "dir": 120,
+    "D_jax": 0.03741946260280619,
+    "D_expm": 0.037419462600361594,
+    "rel": 6.532945609444977e-11,
+    "pass": true
+   },
+   {
+    "dir": 160,
+    "D_jax": 0.02578358163842104,
+    "D_expm": 0.025783581642215378,
+    "rel": 1.4716095015530934e-10,
+    "pass": true
+   }
+  ],
+  "pass": true
+ },
+ "pass": true,
+ "script": "scripts/g5/jax_validate.py compare",
+ "registration": "R5",
+ "device": "CPU (1 core)",
+ "env_of_runs": {
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "jax": "0.6.2",
+  "jaxlib": "0.6.2",
+  "prefix": "/home/wordson22/venvs/helios-jax",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "devices": [
+   "TFRT_CPU_0"
+  ],
+  "backend": "cpu",
+  "x64": false,
+  "XLA_FLAGS": "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1",
+  "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 580.178.04, 6141 MiB",
+  "cuda_version": "13.0",
+  "git_commit": "82c9c08220947a217e0585db658d96c7810a2618",
+  "git_worktree_clean": true
+ },
+ "wall_s": {
+  "ystar": 914.7885630130768,
+  "fd:G4P_fd_L3_r0_p0_p": 682.21533370018,
+  "fd:G4P_fd_L3_r4_p4_m": 1039.3870015144348,
+  "fd:G4P_fd_L3_r8_p8_p": 960.5575115680695,
+  "dir:0": 889.2281265258789,
+  "dir:40": 988.6294798851013,
+  "dir:80": 1116.5496068000793,
+  "dir:120": 1167.5428092479706,
+  "dir:160": 1234.775943994522
+ },
+ "points": [
+  "ystar",
+  "fd:G4P_fd_L3_r0_p0_p",
+  "fd:G4P_fd_L3_r4_p4_m",
+  "fd:G4P_fd_L3_r8_p8_p",
+  "dir:0",
+  "dir:40",
+  "dir:80",
+  "dir:120",
+  "dir:160"
+ ],
+ "data": {
+  "ystar": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/ystar.npz",
+  "fd:G4P_fd_L3_r0_p0_p": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/fd_G4P_fd_L3_r0_p0_p.npz",
+  "fd:G4P_fd_L3_r4_p4_m": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/fd_G4P_fd_L3_r4_p4_m.npz",
+  "fd:G4P_fd_L3_r8_p8_p": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/fd_G4P_fd_L3_r8_p8_p.npz",
+  "dir:0": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/dir_0.npz",
+  "dir:40": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/dir_40.npz",
+  "dir:80": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/dir_80.npz",
+  "dir:120": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/dir_120.npz",
+  "dir:160": "/media/wordson22/Expansion/projects2/benchmark_data/g5/jax_cpu/dir_160.npz"
+ },
+ "data_sha256": {
+  "ystar": "a547e4b2498035cd21947ca1a983f0ffb56084f24c9494e1c058d0a9f8ae300f",
+  "fd:G4P_fd_L3_r0_p0_p": "3d080501970dd2d6e81e16f23d9527419bc93f4ae902a5df29eb0c87d0d87a86",
+  "fd:G4P_fd_L3_r4_p4_m": "5e80ba64970af547f5e9ee103a9c968b9890bf67eaf1c16a025aeed9695a7f3c",
+  "fd:G4P_fd_L3_r8_p8_p": "9c9624c18075b4b8a0840feaa3e80187eea8ed424f56c2296fba7a4a772672f9",
+  "dir:0": "8652b9e65b8b883d99775ffe92169e3b08f3596b50ca15ac2e205cfb78c95b74",
+  "dir:40": "4d237c86697fbf85948d6135858232d9c2598ee3f1fcb0114985758c3abc328b",
+  "dir:80": "6253e21199034729ea1c5fead34bbc5cfd29be0480a0e90b4a5165e327bf40cb",
+  "dir:120": "05526feaf6085e8965afce5ffd11e2b1b2b8188319ac747be71928343c8a220d",
+  "dir:160": "60c7692720720007c0736303eb82e7b47fe559248942f0d8deb2b232ce517aa0"
+ }
+}

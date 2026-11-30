@@ -19,6 +19,7 @@ switch to a different norm (the constants 2 and 4 are for the spectral norm with
 -/
 import HeliosTheory.Quantum
 import HeliosTheory.FisherInfo
+import HeliosTheory.Heisenberg
 
 open Matrix Complex Filter Topology
 open scoped Matrix.Norms.L2Operator
@@ -86,8 +87,8 @@ theorem abs_d2pop_le
 
 /-- D6. Real-analyticity in time: t ↦ ∂ᵢ p_a(t, θ) is analytic on ℝ. -/
 theorem analytic_dpop (a : Fin N) (θ : Fin P → ℝ) (i : Fin P) :
-    AnalyticOnNhd ℝ (fun t => M.dpop a t θ i) Set.univ := by
-  sorry
+    AnalyticOnNhd ℝ (fun t => M.dpop a t θ i) Set.univ :=
+  M.analytic_dpopDir a θ (Pi.single i 1)
 
 /-- D6'. Identity theorem: if a direction is null (∂ᵥ p_a = 0) on a nonempty open time window,
 it is null at every time. So "unidentifiable from a short window" ⇒ "unidentifiable, period",
@@ -95,13 +96,43 @@ and lengthening the window can never create information about a direction that i
 on a shorter window. -/
 theorem null_on_window_imp_null_everywhere (a : Fin N) (θ : Fin P → ℝ) (i : Fin P)
     (U : Set ℝ) (hU : IsOpen U) (hne : U.Nonempty)
-    (h0 : ∀ t ∈ U, M.dpop a t θ i = 0) : ∀ t, M.dpop a t θ i = 0 := by
-  sorry
+    (h0 : ∀ t ∈ U, M.dpop a t θ i = 0) : ∀ t, M.dpop a t θ i = 0 :=
+  M.dpopDir_zero_of_zero_on_open a θ (Pi.single i 1) U hU hne h0
 
 /-- Taylor (moment) coefficients of a population:  p_a(t) = Σ_k (t^k / k!) c_k,
 c_k(θ) = Re ⟨ψ₀, (i·ad_H)^k (Π_a) ψ₀⟩, with ad_H X = H X − X H. -/
 def popMoment (a : Fin N) (θ : Fin P → ℝ) (k : ℕ) : ℝ :=
   (star M.ψ0 ⬝ᵥ ((((Complex.I) • (fun X => M.ham θ * X - X * M.ham θ))^[k] (M.proj a)) *ᵥ M.ψ0)).re
+
+theorem popMoment_eq (a : Fin N) (φ : Fin P → ℝ) (k : ℕ) :
+    M.popMoment a φ k = M.expect ((M.heisGen φ ^ k) (vecM (M.proj a))) := by
+  rw [popMoment, heisGen, ← vecM_iterate_comm, expect_apply, matV_vecM]
+
+/-- The moment derivative along a direction `v` is the Krylov moment `Λ(D_k Π)`. -/
+theorem hasDerivAt_popMoment (a : Fin N) (θ v : Fin P → ℝ) (k : ℕ) :
+    HasDerivAt (fun s : ℝ => M.popMoment a (θ + s • v) k)
+      (M.expect (derivPow (M.heisGen θ) (adV (Complex.I • M.gdir v)) k (vecM (M.proj a)))) 0 := by
+  have hfun : (fun s : ℝ => M.popMoment a (θ + s • v) k) =
+      (M.expect.comp (ContinuousLinearMap.apply ℝ (Vec2 n) (vecM (M.proj a)))) ∘
+        (fun s : ℝ => (M.heisGen θ + s • adV (Complex.I • M.gdir v)) ^ k) := by
+    funext s
+    rw [Function.comp_apply, ContinuousLinearMap.comp_apply, ContinuousLinearMap.apply_apply,
+      popMoment_eq, heisGen_line]
+  rw [hfun]
+  have h2 := (M.expect.comp (ContinuousLinearMap.apply ℝ (Vec2 n)
+    (vecM (M.proj a)))).hasFDerivAt.comp_hasDerivAt (0:ℝ)
+    (hasDerivAt_pow_param (M.heisGen θ) (adV (Complex.I • M.gdir v)) k)
+  rw [ContinuousLinearMap.comp_apply, ContinuousLinearMap.apply_apply] at h2
+  exact h2
+
+/-- D7 in an arbitrary direction `v`. -/
+theorem allTime_null_iff_moments_dir (a : Fin N) (θ v : Fin P → ℝ) :
+    (∀ t, M.dpopDir a t θ v = 0) ↔
+      ∀ k < 4 * n ^ 2, deriv (fun s : ℝ => M.popMoment a (θ + s • v) k) 0 = 0 := by
+  rw [M.allTime_dpopDir_iff]
+  apply forall₂_congr
+  intro k _
+  rw [(M.hasDerivAt_popMoment a θ v k).deriv]
 
 /-- D7. FINITE ALGEBRAIC CRITERION (headline theory target). The direction eᵢ is Fisher-null for
 population `a` at ALL times iff the parameter derivatives of the first K = 4n² moments vanish.
@@ -115,8 +146,8 @@ finite, exactly checkable algebraic computation — the identifiability atlas ca
 symbolically, not just numerically. -/
 theorem allTime_null_iff_moments (a : Fin N) (θ : Fin P → ℝ) (i : Fin P) :
     (∀ t, M.dpop a t θ i = 0) ↔
-      ∀ k < 4 * n ^ 2, deriv (fun s : ℝ => M.popMoment a (θ + s • Pi.single i 1) k) 0 = 0 := by
-  sorry
+      ∀ k < 4 * n ^ 2, deriv (fun s : ℝ => M.popMoment a (θ + s • Pi.single i 1) k) 0 = 0 :=
+  M.allTime_null_iff_moments_dir a θ (Pi.single i 1)
 
 end VibronicModel
 

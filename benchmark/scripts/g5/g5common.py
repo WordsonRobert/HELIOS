@@ -32,6 +32,7 @@ sys.path.insert(0, str(BENCH))
 def _load(gate, name="common"):
     spec = importlib.util.spec_from_file_location(f"{gate}_{name}", BENCH / "scripts" / gate / f"{name}.py")
     mod = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = mod                     # dataclasses look the module up while it executes
     spec.loader.exec_module(mod)
     return mod
 

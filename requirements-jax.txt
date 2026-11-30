@@ -1,4 +1,0 @@
-# Phases 2-4 (helios/jaxprop.py). Use a CUDA build of jaxlib on a FP64-capable GPU.
-jax>=0.4.30
-pyyaml
-sbi            # Phase 3 NPE (not used yet)

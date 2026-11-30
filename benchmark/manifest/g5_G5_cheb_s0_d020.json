@@ -1,0 +1,82 @@
+{
+ "script": "scripts/g5/runs.py cheb",
+ "method": "matrix-free Chebyshev (helios_ref/cheb.py)",
+ "registration": "R5",
+ "job": "cheb",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 0,
+ "eps": 0.0001,
+ "dir": 20,
+ "dtheta": [
+  1.2909292691908377e-05,
+  -2.839254629995159e-05,
+  -4.4380344433505135e-06,
+  -9.470783476527223e-09,
+  2.504865114435844e-06,
+  3.072105481957592e-06,
+  -2.386764490842644e-06,
+  1.328043852678457e-06,
+  -7.102102785959133e-06
+ ],
+ "theta": [
+  -0.46168709070730807,
+  0.46167160745370006,
+  -0.09640443803444335,
+  0.04699999052921652,
+  0.15940250486511442,
+  0.11940307210548197,
+  0.20119761323550914,
+  0.04840132804385268,
+  0.18249289789721404
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.059419880941277e-14
+ },
+ "wall_s_this_process": 4707.034473419189,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_cheb_s0_d020.npz",
+ "data_sha256": "b4ac414229432dfd771ecef47516ab3f0492b2ea075f7795b147be77e04cddca",
+ "maxrss_MB": 495.23046875,
+ "source_sha256": "3891185713d34be8a6e62725d59e74d160987876974f6c2686ff0229919c9df5",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g5/ckpt/G5_cheb_s0_d020.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 2,
+  "resumes": [],
+  "first_started_at": "2026-11-30 00:58:33"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "a0ed601a963d469793bdd4641bc187ac528c1106",
+ "git_worktree_clean": true
+}

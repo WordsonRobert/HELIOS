@@ -20,6 +20,7 @@ Registration history (each entry is a separate git commit):
 | R3a | 2026-11-23 | G3b split-operator box: tail margin 3 → 5 (user-approved; edge bar, tolerances, models, targets and scoring unchanged). R3 G3b verdict BLOCKED stays on record. The proposed standing box rule is held pending the user (it gives smaller boxes than R3's). |
 | R3b | 2026-11-24 | STANDING rules for all future gates and models (user-approved): rule 0.7, the split-operator box from the lower adiabatic surface at E0 + 0.5 eV plus a 5-width tail margin, verified to contain every box that held (G2 R2a, G3a R3, G3b R3a); rule 0.8, the helios environment, recorded in every manifest and enforced by scorers and the test suite. Nothing already scored is re-scored. |
 | R4 | 2026-11-24 | G4 set-up: the pyrazine model becomes G3a (user instruction; it replaces R3's G3b choice before any G4 run), plus the SO2 singlet subset. Fixed: θ (9 and 14 parameters), windows, ladders, TL and FD definitions, and the "best step" and "plateau" definitions. Independent integrators: the split-operator on the R3b box for SO2, and sparse expm_multiply for G3a, whose split-operator grid does not fit. G5 and G6 are not set up. |
+| R5 | 2026-11-29 | G5 set-up, written before any G5 run (user instruction): model G4P, I(θ*) = G4's I_s_ref (sha256 fixed), D_dyn by expm_multiply at L3, the 1,600 directions generated and hashed, bootstrap seed, Stage A (scored, local) / Stage B (descriptive, GPU), Table 1 rerun deferred, precision and Chebyshev spot-check BLOCK rules, execution, and the pre-registered validation of a JAX GPU Chebyshev port. Changes no G5 bar. |
 
 ---
 
@@ -958,6 +959,231 @@ else.
 Table 1 rerun: the original 200-Hamiltonian protocol (strata construction
 recovered from `frhm.pyc`, all six metrics) on the reference propagator.
 Reported next to the old values. No bar, no target.
+
+### G5 set-up R5 (2026-11-29) — set-up, written before any G5 run
+
+Written before any G5 run and before the G5 scoring code
+(`scripts/g5/g5_score.py`, committed with this amendment). It fills in what
+R1 left open and **changes no G5 bar**. Code: `scripts/g5/`. Record:
+`manifest/g5_setup.json`.
+
+**Model and observable (user instruction, 2026-11-29).** Exactly G4P:
+G3a pyrazine, θ* with its 9 parameters (R4), initial state |S2⟩|0000⟩,
+T_F = 120 fs, Δt = 1 fs, y = (P_S1, P_S2)(t_k) for k = 1…120 (240 entries;
+t = 0 excluded, as in G4), σ = 0.01.
+* G4P is PASS in `manifest/g4.json`. G4's overall verdict is BLOCKED by G4S
+  alone, and G5 uses no G4S quantity.
+* The scorer refuses to run unless `g4.json` still has G4P verdict PASS
+  with s_ref = L3.
+
+**Definitions.**
+* FRHM = √(δθᵀ I(θ*) δθ).
+* D_dyn = ‖y(θ* + δθ) − y(θ*)‖₂ / σ over the 240 entries.
+* ‖Δy‖ below means ‖y(θ* + δθ) − y(θ*)‖₂ over the same entries.
+
+**I(θ*).** G4's `I_s_ref` for G4P (tangent-linear at L3), read from
+`manifest/g4.json`.
+* sha256 of the 9×9 float64 C-order bytes:
+  `19a1671d65f7cafb34ea1b4c259f9e2480084a4e79c78e4a6310d913f6d90200`.
+* sha256 of `g4.json` at set-up: `4e9f7670374f911331eb161698c591af85eab6e50a3cd9a08f5e045583c5df79`.
+* The scorer refuses a different I.
+
+**Propagator for D_dyn: scipy `expm_multiply` at L3 (33,45,33,23).** This is
+`helios_ref/expm_ind.py`, the method G4 validated as X_ind for G4P:
+* E_ind_y = 8.45e-13 against TL at L3;
+* its FD Jacobian passed G4.0b, with E_ind_J_max = 2.12e-7.
+
+Measured cost, from G4 manifests (`wall_s_this_process`):
+
+| Method | G4 runs | Wall per run (s) | Median (s) |
+|---|---|---|---|
+| expm_multiply, `G4P_expmfd_L3_*` | 18 | 1,880–2,373 | 2,359 |
+| Chebyshev, `G4P_fd_L3_*` | 198 | 2,195–6,981 | 4,420 (upper quartile 5,716) |
+
+* The expm runs took 1,880–1,888 s with 3 concurrent jobs and about 2,360 s
+  with 4 (`logs/g4_driver.log`).
+* The Chebyshev runs ran under the heavier G4 load.
+* At equal load, expm is about 2× cheaper per run. Its throughput rose only
+  from 5.7 to 6.1 runs/h going from 3 to 4 concurrent jobs, so it is
+  memory-bandwidth bound.
+
+**y(θ*) for Stage A: G4's `G4P_expm_L3` run is reused**, because its settings
+are identical:
+* the same function, `populations_expm`;
+* model G4P at θ*, basis L3, |S2⟩, dt_out = 1 fs, K = 120;
+* `ONENORMEST_SEED` 20261124, 2 BLAS threads, helios env;
+* the arithmetic sources `expm_ind.py`, `fock.py`, `model.py`, `units.py`
+  and `scripts/g3/common.py` are unchanged since commit 5f5f171, which is
+  before that run.
+
+Its npz sha256 is `53ccc564d09ead670fa4d63b8df22da0f9e7d58632de688a5c9a0ad63c77df08`,
+and the scorer checks it. A 2 fs smoke test of the repeat job in the
+scratchpad (not a G5 result) reproduced it bit for bit.
+
+**Directions.**
+* All 8 × 200 δθ are generated now by `scripts/g5/make_directions.py`.
+* For scale index k = 0…7, in the registered order 1e-4 … 3e-1:
+  - rng = numpy `default_rng(20261120 + k)`;
+  - g = rng.standard_normal((200, 9)), in one call;
+  - u = g / ‖g‖ row-wise, which is uniform on the unit sphere;
+  - δθ = ε_k s ⊙ u, with s_i = |θ*_i|. No G4P parameter is 0, so the 0.01
+    rule is unused.
+* The file is written with a byte-deterministic zip writer (fixed timestamps,
+  no compression).
+* **g5_directions.npz sha256 `5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57`.**
+* `tests/gate/test_g5_setup.py` regenerates the file from the seeds and
+  requires identical bytes and this sha256.
+
+**Statistics.** Per scale, over its 200 directions:
+* Spearman ρ(FRHM, D_dyn) is `scipy.stats.spearmanr`, with average ranks for
+  ties.
+* **Bootstrap:** 2000 resamples. The seed, which R1 does not name, is fixed
+  now at **20261120**:
+  - a fresh `default_rng(20261120)` for each scale;
+  - idx = rng.integers(0, 200, size=(2000, 200)), in one call;
+  - ρ on each resample;
+  - 95% CI = numpy percentiles 2.5 and 97.5 (default linear).
+* The median of FRHM/D_dyn.
+
+**Stages.**
+* **Stage A (scored): ε = 1e-4 and 3e-4.**
+  - 400 directions, run locally with expm_multiply.
+  - Scored as soon as they finish, into `manifest/g5_stageA.json`.
+  - The G5 verdict is the Stage A verdict.
+* **Stage B (descriptive): the other 6 scales.**
+  - 1,200 directions, run on an A100 by the GPU path below.
+  - Scored by the same `g5_score.py` into `manifest/g5_stageB.json`.
+  - Gives the breakdown scale over all 8 scales.
+  - No Stage B number can change the Stage A verdict.
+* **The Table 1 rerun is deferred.** It is not run or registered under R5.
+
+**Precision check (Stage A; BLOCK rule).**
+* **Noise floor** = max(a, b):
+  - (a) ‖y_rep − y_G4‖₂, where y_rep is one repeat of the same expm job at θ*
+    (`G5_expm0_rep`);
+  - (b) ‖y_expm(L3) − y_expm(L4)‖₂ from G4's `G4P_expm_L3` and
+    `G4P_expm_L4` manifests, = **7.82e-8** (max abs 2.62e-8).
+* (b) is the basis error of y itself. Most of it cancels in Δy, so using it
+  is conservative.
+* The smallest ‖Δy‖ at ε = 1e-4 is reported against the floor.
+* If **any** of the 400 scored directions has ‖Δy‖ < 100 × floor (≥ 7.82e-6),
+  Stage A is **BLOCKED**, not FAIL.
+
+**Chebyshev spot-check (scored; BLOCK rule).**
+* The ε = 1e-4 directions with fixed indices 0, 20, …, 180 are also run with
+  the matrix-free Chebyshev reference at L3 (`helios_ref/cheb.py`). The
+  settings are exactly those of G4's FD runs: step 1 fs, the θ* bounds of
+  `g4_G4P_tl_L3_dt1.0.json`, and the cut |J_k| < 1e-15.
+* D_cheb = ‖y_cheb(θ* + δθ) − y_cheb(θ*)‖₂ / σ.
+  - y_cheb(θ*) comes from one extra plain Chebyshev run at θ* (`G5_cheb0`).
+  - G4 has no plain Chebyshev θ* run: the TL run's ψ block uses the TL term
+    cut.
+* Bar: |D_expm − D_cheb| / D_cheb ≤ 1e-3 for all 10, or Stage A is
+  **BLOCKED**.
+* This is the independent-integrator part of rule 0.3′(ii) for D_dyn. expm
+  and Chebyshev share no assembly or propagation code.
+* The basis part is inherited from G4, label (b): G4.0b gives J at L3 equal
+  to L4 within 9.82e-7 per column, so D_dyn's basis error at small ε is about
+  1e-6 relative, far inside the ±1 % window. No new bar.
+
+**Stage A verdict.**
+* **PENDING** while any job is missing.
+* **BLOCKED** if the precision check or the spot-check fails.
+* Otherwise **PASS** iff ε = 1e-4 and 3e-4 each have ρ ≥ 0.99, CI lower
+  bound ≥ 0.98, and median ratio in [0.99, 1.01] (the R1 bars).
+* Otherwise **FAIL**, and the cause is diagnosed before anything else (R1).
+
+**Execution.**
+* **Pattern:** the G4 driver pattern (`scripts/g5/driver.py`, `scripts/g5/runs.py`):
+  - per-job manifests `manifest/g5_<tag>.json` with the helios env record
+    (rule 0.8);
+  - data and 30-min checkpoints in `benchmark_data/g5/`, with fingerprint =
+    arguments, threads, env, and sha256 of the arithmetic sources and of the
+    direction file;
+  - a job killed by a signal resumes from its checkpoint; an error exit is
+    not retried.
+* **Jobs (412):**
+  - `G5_cheb0`;
+  - the 5 GPU-validation directions;
+  - `G5_expm0_rep`;
+  - the 10 Chebyshev spot-checks;
+  - the remaining 395 expm directions.
+
+  This is a priority order only.
+* **Memory gate (as G4):** MemAvailable − (memory still to be claimed by
+  running jobs) − estimate ≥ 1,536 MB. The estimates are 1.15 × the largest
+  measured G4 maxrss for the same job type: 1,065 MB for expm (925.5 MB
+  measured) and 571 MB for Chebyshev (496.4 MB measured).
+* **Concurrency, chosen now:**
+  - nproc = 16 (Ryzen 7 7735HS, 8 cores × 2 threads); at set-up 8.9 GB
+    available of 15.2 GB, with 3.0/4.1 GB swap in use.
+  - **Cap: 7 jobs × 2 BLAS threads.** expm is single-threaded sparse
+    work, so this is about 7 busy cores, leaving 1 for the desktop and the
+    1-thread GPU-path test.
+  - 7 × 1,065 MB + 1,536 MB ≈ 9.0 GB, which is the RAM available now.
+  - More jobs would add memory risk for little speed (see the 3 → 4 job
+    throughput above).
+* **Launch:** `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1 setsid nohup
+  systemd-inhibit --what=sleep:shutdown:idle --mode=block <helios python> -B
+  scripts/g5/driver.py`, with a timestamped stdout log.
+* **At the end**, the driver runs `g5_score.py stageA` and `render_report.py`.
+
+**GPU path for Stage B (pre-registered; used for no number until validated).**
+* **Code:** `helios_ref/cheb_jax.py`, a JAX FP64 (`jax_enable_x64`) port of
+  `cheb.py`'s matrix-free propagator. It keeps:
+  - the same Kronecker-structured H·ψ ([W0 | W1…] on the electronic index,
+    exact single-mode Q elements, harmonic diagonal);
+  - the same spectral bounds (the G4P TL L3 θ* bounds, as every Stage A
+    Chebyshev run);
+  - the same term cut, with coefficients computed by the same numpy and scipy
+    code as `cheb.py`;
+  - the same 1 fs step.
+
+  It is batched over directions with a leading batch axis and per-direction
+  electronic matrices. The batch size is set from free GPU memory, at about
+  14 states of 2,254,230 complex128 values (about 36 MB each) per direction.
+* **Not reused:** `~/GIT_REPOS/HELIOS/helios/jaxprop.py`. It builds dense H
+  and dense `expm`, which is impossible at dim 2,254,230.
+* **Environment.** Rule 0.8 cannot hold for this path, because the Colab
+  runtime is not the helios env. That exception applies to Stage B only,
+  which is descriptive.
+  - **Local CPU-JAX:** a venv layered on helios (`~/venvs/helios-jax`:
+    Python 3.11.15, numpy 1.26.4, scipy 1.17.1, **jax 0.6.2 / jaxlib 0.6.2**,
+    the newest JAX that resolves with numpy 1.26.4), limited to 1 core.
+  - **Colab:** `jax[cuda12]==0.6.2`.
+  - Every GPU-path manifest records Python, numpy, scipy, jax, jaxlib,
+    device, GPU name, driver, CUDA, the git commit and the directions sha256.
+  - `merge_stageB.py` checks these records and hashes in place of
+    `load_manifest`.
+* **Validation, bars fixed now.** It runs first on CPU JAX locally, then again
+  on the GPU before any Stage B direction:
+  - **V1.** y_jax(θ*) at L3 against helios_ref Chebyshev (`G5_cheb0`):
+    max abs over the 240 entries ≤ **1e-10**.
+  - **V2.** Three saved G4 FD runs, chosen now: `G4P_fd_L3_r0_p0_p`,
+    `G4P_fd_L3_r4_p4_m` and `G4P_fd_L3_r8_p8_p`. Their θ is recomputed from
+    their manifests, and y_jax is compared with their npz populations: max
+    abs ≤ **1e-10** each.
+  - **V3.** Five Stage A directions, ε = 1e-4 with indices 0, 40, 80, 120 and
+    160. D_jax = ‖y_jax(θ* + δθ) − y_jax(θ*)‖₂/σ against D_expm:
+    |D_jax − D_expm|/D_expm ≤ **1e-3** each.
+  - If any check fails, the GPU path is not used, and the report says why.
+  - The reference numbers for the GPU rerun go in `manifest/g5_gpu_ref.npz`,
+    with the sha256 of every source npz. That file holds populations only,
+    from `G5_cheb0`, the 3 G4 FD runs, the 5 expm directions and G4's expm
+    y(θ*). It is written once those runs exist.
+* **Stage B run:** `scripts/g5/run_stageB_gpu.py`, driven by
+  `notebooks/g5_stageB_A100.ipynb`. It:
+  - checks out a pinned commit;
+  - verifies the directions sha256;
+  - reruns V1–V3 on the GPU and stops if any fails;
+  - then runs the 1,200 Stage B directions in resumable chunks, writing
+    per-chunk npz files and manifests to Google Drive.
+* **Stage B D_dyn** uses y_jax(θ*) from the same GPU run.
+* **Merge:** `scripts/g5/merge_stageB.py` checks every hash and the
+  validation record, then runs `g5_score.py stageB`.
+* **Breakdown scale** (R1, descriptive): the smallest ε over all 8 scales,
+  with Stage A from expm and Stage B from the GPU, at which the median ratio
+  leaves [0.9, 1.1] or ρ < 0.9.
 
 ---
 

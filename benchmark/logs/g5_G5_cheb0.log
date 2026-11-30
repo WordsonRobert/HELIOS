@@ -1,0 +1,105 @@
+  t=   6.000 fs  P=[0.05439, 0.94561]  wall 62 s
+  t=  10.000 fs  P=[0.09855, 0.90145]  wall 140 s
+  t=  13.000 fs  P=[0.18224, 0.81776]  wall 220 s
+  t=  15.000 fs  P=[0.25286, 0.74714]  wall 285 s
+  t=  17.000 fs  P=[0.31241, 0.68759]  wall 354 s
+  t=  19.000 fs  P=[0.35237, 0.64763]  wall 416 s
+  t=  22.000 fs  P=[0.41142, 0.58858]  wall 499 s
+  t=  25.000 fs  P=[0.50045, 0.49955]  wall 585 s
+  t=  28.000 fs  P=[0.58199, 0.41801]  wall 668 s
+  t=  31.000 fs  P=[0.64527, 0.35473]  wall 741 s
+  t=  34.000 fs  P=[0.69455, 0.30545]  wall 811 s
+  t=  37.000 fs  P=[0.73504, 0.26496]  wall 878 s
+  t=  40.000 fs  P=[0.77483, 0.22517]  wall 953 s
+  t=  43.000 fs  P=[0.81522, 0.18478]  wall 1030 s
+  t=  45.000 fs  P=[0.83712, 0.16288]  wall 1093 s
+  t=  48.000 fs  P=[0.85674, 0.14326]  wall 1175 s
+  t=  51.000 fs  P=[0.85936, 0.14064]  wall 1255 s
+  t=  54.000 fs  P=[0.85864, 0.14136]  wall 1333 s
+  t=  57.000 fs  P=[0.84871, 0.15129]  wall 1419 s
+  t=  60.000 fs  P=[0.86045, 0.13955]  wall 1505 s
+  t=  62.000 fs  P=[0.85345, 0.14655]  wall 1568 s
+  t=  64.000 fs  P=[0.86058, 0.13942]  wall 1636 s
+  t=  67.000 fs  P=[0.85929, 0.14071]  wall 1722 s
+  t=  69.000 fs  P=[0.85359, 0.14641]  wall 1785 s
+  t=  71.000 fs  P=[0.85971, 0.14029]  wall 1852 s
+  t=  74.000 fs  P=[0.85309, 0.14691]  wall 1919 s
+  t=  77.000 fs  P=[0.76068, 0.23932]  wall 2011 s
+  t=  80.000 fs  P=[0.60385, 0.39615]  wall 2100 s
+  t=  82.000 fs  P=[0.5337, 0.4663]  wall 2162 s
+  t=  85.000 fs  P=[0.51838, 0.48162]  wall 2247 s
+  t=  87.000 fs  P=[0.53065, 0.46935]  wall 2307 s
+  t=  90.000 fs  P=[0.56932, 0.43068]  wall 2396 s
+  t=  93.000 fs  P=[0.64456, 0.35544]  wall 2470 s
+  t=  96.000 fs  P=[0.72892, 0.27108]  wall 2552 s
+  t=  98.000 fs  P=[0.77857, 0.22143]  wall 2615 s
+  t= 101.000 fs  P=[0.82788, 0.17212]  wall 2701 s
+  t= 104.000 fs  P=[0.85097, 0.14903]  wall 2792 s
+  t= 106.000 fs  P=[0.84778, 0.15222]  wall 2854 s
+  t= 108.000 fs  P=[0.83769, 0.16231]  wall 2916 s
+  t= 110.000 fs  P=[0.823, 0.177]  wall 2977 s
+  t= 113.000 fs  P=[0.79901, 0.20099]  wall 3055 s
+  t= 116.000 fs  P=[0.80283, 0.19717]  wall 3151 s
+  t= 118.000 fs  P=[0.79795, 0.20205]  wall 3220 s
+  t= 120.000 fs  P=[0.8119, 0.1881]  wall 3281 s
+{
+ "script": "scripts/g5/runs.py cheb0",
+ "method": "matrix-free Chebyshev (helios_ref/cheb.py)",
+ "registration": "R5",
+ "job": "cheb0",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "theta": [
+  -0.4617,
+  0.4617,
+  -0.0964,
+  0.047,
+  0.1594,
+  0.1194,
+  0.2012,
+  0.0484,
+  0.1825
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 8.992806499463768e-14
+ },
+ "wall_s_this_process": 3281.4834706783295,
+ "data": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_cheb0.npz",
+ "data_sha256": "829769a4d358657aa27e4005c1f5b2d1d7bfa0a77c70e8717b39b36a9a274a82",
+ "maxrss_MB": 495.25,
+ "source_sha256": "3891185713d34be8a6e62725d59e74d160987876974f6c2686ff0229919c9df5",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/media/wordson22/Expansion/projects2/benchmark_data/g5/ckpt/G5_cheb0.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-11-29 23:04:11"
+ },
+ "resumed": false,
+ "git_commit": "82c9c08220947a217e0585db658d96c7810a2618",
+ "git_worktree_clean": true
+}

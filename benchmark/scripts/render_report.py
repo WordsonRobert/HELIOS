@@ -31,7 +31,10 @@ _g3 = load("g3")
 rows += [("G3 Pyrazine S2 decay", _g3["verdict"] if _g3 else "NOT STARTED", "manifest/g3.json" if _g3 else "—")]
 _g4, _g7 = load("g4"), load("g7")
 rows += [("G4 FIM validation", _g4["verdict"] if _g4 else "NOT STARTED", "manifest/g4.json" if _g4 else "—")]
-rows += [(g, "NOT STARTED", "—") for g in ("G5 Small-Δθ ρ → 1", "G6 I_γγ at γ* = 0")]
+_g5a, _g5b = load("g5_stageA"), load("g5_stageB")
+rows += [("G5 Small-Δθ ρ → 1 (Stage A, scored)", _g5a["verdict"] if _g5a else "NOT STARTED",
+          "manifest/g5_stageA.json" if _g5a else "—")]
+rows += [("G6 I_γγ at γ* = 0", "NOT STARTED", "—")]
 rows += [("G7 Lean build", (_g7["verdict"] + (" (vacuous: nothing built)" if _g7["finding_vacuous"] else ""))
           if _g7 else "NOT STARTED", "manifest/g7.json" if _g7 else "—")]
 
@@ -368,6 +371,53 @@ if g3:
         if r.get("diag_s_ref"):
             w("* Diagnostics (never scored): " + ", ".join(f"{k} = {v}" for k, v in r["diag_s_ref"].items()) + ".")
         w("")
+
+# ---------------------------------------------------------------- G5
+if _g5a:
+    A = _g5a
+    w("## G5 — Small-Δθ test (R1 bars, set-up R5)\n")
+    w(f"**Stage A verdict: {A['verdict']}.** Source: `manifest/g5_stageA.json`, written by "
+      "`scripts/g5/g5_score.py stageA`. Model G4P (pyrazine G3a), I(θ*) = G4's I_s_ref at L3 "
+      f"(sha256 `{A['I_sha256_float64'][:12]}…`), D_dyn from {A['propagator']}, y(θ*) from {A['y_star']}. "
+      "Label (b).\n")
+    w("| ε | n | Spearman ρ | bootstrap 95% CI | median FRHM/D_dyn | ratio range | smallest ‖Δy‖₂ | bars met |")
+    w("|---|---|---|---|---|---|---|---|")
+    for eps, st in A["scales"].items():
+        if "spearman_rho" not in st:
+            w(f"| {eps} | {st.get('done', 0)}/200 | PENDING | | | | | |")
+            continue
+        w(f"| {eps} | {st['n']} | {st['spearman_rho']:.6f} | [{st['rho_ci95'][0]:.6f}, {st['rho_ci95'][1]:.6f}] | "
+          f"{st['median_ratio']:.6f} | {st['ratio_min']:.4f}–{st['ratio_max']:.4f} | {e(st['min_dy2'])} | "
+          f"{'yes' if st['pass'] else 'no: ' + ', '.join(k for k, v in st['checks'].items() if not v)} |")
+    w("\nBars (R1): ρ ≥ 0.99, CI lower bound ≥ 0.98, median ratio in [0.99, 1.01], at both scales.\n")
+    pr = A["precision"]
+    fl = pr["floor"]
+    if "noise_floor_2norm" in pr:
+        w(f"* **Precision check (R5):** noise floor = max(repeat {e(fl['repeat_2norm'])}, L3-vs-L4 expm "
+          f"{e(fl['L3_vs_L4_expm_2norm'])}) = {e(pr['noise_floor_2norm'])}; bar 100 × floor = {e(pr['bar_2norm'])}. "
+          + (f"Smallest ‖Δy‖₂ at ε = 1e-4: {e(pr['min_dy2_eps1e-4'])}; over all 400 scored: "
+             f"{e(pr['min_dy2_all_scored'])} → **{'pass' if pr['pass'] else 'BLOCKED'}**." if "pass" in pr else "PENDING."))
+    sp = A["cheb_spot"]
+    if "max_rel" in sp:
+        w(f"* **Chebyshev spot-check (R5):** 10 ε = 1e-4 directions ({', '.join(map(str, sp['dirs']))}); "
+          f"max |D_expm − D_cheb|/D_cheb = {e(sp['max_rel'])} (bar {e(sp['bar'])}) → "
+          f"**{'pass' if sp['pass'] else 'BLOCKED'}**. y_cheb(θ*) vs y_expm(θ*): max abs "
+          f"{e(sp['y_star_cheb_vs_expm_maxabs'])}.")
+    if A.get("blocked_by"):
+        w(f"* Blocked by: {', '.join(A['blocked_by'])}.")
+    w("* Table 1 rerun: deferred (R5).")
+    if _g5b:
+        B_ = _g5b
+        w(f"\n**Stage B (descriptive)**, `manifest/g5_stageB.json`: {B_['propagator']}; GPU validation "
+          f"{'passed' if B_['gpu_validation']['pass'] else 'FAILED'}. Breakdown scale (R1): **{B_['breakdown_scale']}**.\n")
+        w("| ε | source | Spearman ρ | bootstrap 95% CI | median FRHM/D_dyn |\n|---|---|---|---|---|")
+        for eps, st in B_["scales"].items():
+            if "spearman_rho" in st:
+                w(f"| {eps} | {st['source']} | {st['spearman_rho']:.6f} | [{st['rho_ci95'][0]:.6f}, "
+                  f"{st['rho_ci95'][1]:.6f}] | {st['median_ratio']:.6f} |")
+    else:
+        w("* Stage B (ε ≥ 1e-3, descriptive): not yet run (GPU path, R5).")
+    w("")
 
 # ---------------------------------------------------------------- G7
 if _g7:
