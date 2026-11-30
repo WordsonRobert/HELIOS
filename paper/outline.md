@@ -1,23 +1,18 @@
 # Paper outline (working title)
 
-**"What can a time-resolved experiment tell you about a vibronic Hamiltonian? A Fisher
-identifiability atlas and experiment-design benchmark for linear vibronic coupling models"**
+**"Which vibronic-Hamiltonian parameters can a time-resolved experiment determine? A pre-registered Fisher-identifiability benchmark with machine-checked theory"**
 
-Target: Digital Discovery (benchmark + data-first) or JCTC (method + benchmark).
+Target: JCTC (method + benchmark) or Digital Discovery.
 
-1. **Introduction** — inverse problem for LVC/KDC Hamiltonians; no published recovery benchmark or
-   Fisher design study for molecular vibronic dynamics (state as "not found in our search").
-2. **Methods**
-   2.1 Exact reference dynamics and its validation (Phase 1: G1–G3; Fig. 1 = G3 pyrazine curves).
-   2.2 Fisher information, its FD validation (G4) and the local-metric limit (G5).
-   2.3 Hamiltonian distances: FRHM as the local Fisher-Rao metric + baselines.
-   2.4 Benchmark task suite (molecules × observables × windows × noise).
-3. **Identifiability atlas** (Phase 2) — what each observable can and cannot recover.
-4. **Inversion ablation** (Phase 3) — methods, budgets, compute accounting, model mismatch.
-5. **Predict → prescribe → confirm** (Phase 4) — headline figure; pyrazine TRPES check.
-6. **Side findings** — exact converged SO2 LVC(MR-CISD) triplet yield (0.361) vs published MCTDH
-   (0.31); what the Lean formalisation does and does not establish; the γ question (G6).
-7. **Limitations** — small/reduced models only (Fock basis); synthetic ground truth except one
-   real-data check; local metric breakdown at large Δθ.
+**Claim structure:** the theory explains why parameters are or aren't identifiable, and the benchmark is the evidence that it holds in real vibronic dynamics. Each section pairs a theorem with a gate.
 
-SI: full REGISTRATION history, gate report, every manifest, environment provenance.
+1. **Introduction.** The inverse problem for LVC/KDC Hamiltonians, and how this work differs from Hamiltonian identification in general (Burgarth & Yuasa 2012; Zhang & Sarovar 2014) and from sloppy-model information geometry (Transtrum et al. 2011).
+2. **A reference you can trust (G1–G3).** The exact Fock-basis propagator, independently checked; two published pyrazine models reproduced. The SO₂ triplet-yield discrepancy (0.361 vs 0.31) is reported as a finding.
+3. **A Fisher matrix you can trust (G4).** Tangent-linear vs FD vs autograd vs a finer basis vs an independent integrator. Both G4S verdicts (R4 BLOCKED; amended) are reported side by side.
+4. **Fisher geometry vs real dynamics (G5 + B6/B7/B9).** ρ and FRHM/D_dyn against ε, the breakdown scale, and which directions break first. Compared with the certified radius from B9 (+ D5).
+5. **Why parameters vanish: symmetry (G4S + C6; G6 + C4/C5).** The decoupled block, an exact zero confirmed in SO₂. The parity rule for γ q_c²σ_x at γ* = 0, with **symmetry-breaking controls** (|S1⟩+|S2⟩, coherent displacement, Re ρ₁₂) showing the zero disappears, quantified. Also first-order vs global non-identifiability: sign vs magnitude (conjecture G2).
+6. **What optimisers do on invisible directions (E3–E5).** The theorems, plus a small numerical demonstration on the validated model: GD and LM stay put, Adam drifts.
+7. **Which measurement fixes it (F3, F5).** The resolution criterion and symmetry-breaking necessity, with predicted CRB gains for the G6 controls.
+8. **Limitations.** Small or reduced models only (the Fock basis scales as n^M). Populations as the main observable. Local metric.
+
+SI: the full REGISTRATION history and gate report, every manifest, environment provenance, and the Lean scoreboard plus axiom report.

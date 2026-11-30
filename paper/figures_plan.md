@@ -1,10 +1,11 @@
-# Figures (planned; none exist yet except Phase-1 figures in benchmark/figures/)
+# Figures (planned)
 
 | fig | content | source | status |
 |---|---|---|---|
-| 1 | Reference dynamics vs published pyrazine curves (G3a, G3b) | benchmark/figures/g3_pyrazine_P2.png | exists (gate figure; restyle) |
-| 2 | FD step sweep + autodiff agreement (G4); ρ vs Δθ scale (G5) | benchmark/figures/g4_fd_sweep.png + G5 | partial |
-| 3 | Atlas heatmap: identifiability rank per molecule × observable × window | Phase 2 | not run |
-| 4 | Ablation panels per axis | Phase 3 | not run |
-| 5 | Predicted vs realised design gain (headline) | Phase 4 | not run |
-| S1 | SO2 populations vs published MCTDH | benchmark/figures/g2_so2_populations.png | exists |
+| 1 | Reference dynamics vs published pyrazine curves (G3a, G3b) | benchmark/figures/g3_pyrazine_P2.png | exists (restyle) |
+| 2 | FIM validation: FD step sweep plateau, method agreement (G4P, G4S) | benchmark/figures/g4_fd_sweep.png + manifest/g4.json | exists (restyle) |
+| 3 | G4S Jacobian columns: 7 exact zeros (block structure); FD residue E_J vs h (1/h) | manifest/g4.json (+ the registered scaling check) | data exists |
+| 4 | ρ and FRHM/D_dyn vs ε; breakdown scale; B9 radius overlay | G5 | not run |
+| 5 | I_γγ at γ* = 0 for symmetric vs symmetry-broken experiments; predicted CRB gain | G6 + F3/F5 | not run |
+| 6 | Optimiser trajectories along a null coordinate (GD/LM flat, Adam drifting) | new small run on the validated model + E3–E5 | not run (register first) |
+| S1 | SO₂ populations vs published MCTDH | benchmark/figures/g2_so2_populations.png | exists |

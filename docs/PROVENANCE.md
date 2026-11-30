@@ -1,10 +1,10 @@
 # Provenance
 
 * `benchmark/` is a **verbatim snapshot** of `~/projects/HELIOS/benchmark` (branch
-  `gate/correctness`) taken while G4 was still running. Files are byte-identical to what produced
+  `gate/correctness`) refreshed with `tools/sync_gate.sh` (last: after G4 finished, 2026-11-29). Files are byte-identical to what produced
   the verdicts; that is why they still contain machine-specific absolute paths
   (`/home/wordson22/...`, `/media/wordson22/Expansion/...`). Do not "clean" them in place —
-  parametrise in new code instead (see `helios/models/library.py`, `$HELIOS_DATA`).
+  parametrise in new code instead (`$HELIOS_DATA`).
 * Refresh the snapshot with `tools/sync_gate.sh` after each gate closes.
 * **Pre-registration evidence lives in git history.** In the working repo every REGISTRATION
   amendment was committed before its scoring run. That history is NOT in this snapshot. To keep it,
@@ -17,3 +17,9 @@
   outputs. They live under `$HELIOS_DATA` (originally `/media/wordson22/Expansion/projects2/benchmark_data`).
 * Literature parameter tables used by the gate are transcriptions with page/table references:
   `benchmark/literature/*.json`.
+* `theory/` merges two Lean projects: the working copy's `benchmark/theory/` (library `HeliosTheory`)
+  and the original `frhm_LEAN/` (library `HeliosLean`, source unchanged since the G7 audit). Both
+  use toolchain `leanprover/lean4:v4.31.0-rc1` and the same Mathlib revision (identical
+  `lake-manifest.json` entries). The repo owns `theory/lakefile.lean`; `sync_gate.sh` refreshes the sources.
+* The Phase 2–4 scaffolding (helios/, experiments/, tests/, pyproject.toml) was moved off `main` to the branch
+  `scaffold-phase2-4` on 2026-11-29; nothing in it produced a scored result.

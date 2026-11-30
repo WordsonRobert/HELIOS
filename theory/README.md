@@ -1,11 +1,10 @@
-# HELIOS — `theory/`
+# HELIOS: `theory/`
 
-A Lean 4 + Mathlib formalisation plan for the theory behind HELIOS:
-- the **metric** (FRHM, the local Fisher–Rao length);
-- the **optimisation** (what GD, LM, natural gradient and Adam do on non-identifiable directions);
-- the **framework** (symmetry-induced nulls, dynamics bounds, experiment design for predict → prescribe → confirm).
+This is the single Lean 4 and Mathlib project behind the HELIOS benchmark. It proves why some vibronic-Hamiltonian parameters are invisible to an experiment, how far the Fisher (FRHM) metric can be trusted, what optimisers do on invisible directions, and when an added measurement fixes them.
 
-> **Status (2026-11-29): 45 theorems proved, 19 `sorry` left. See [`STATUS.md`](STATUS.md).** Blocks A (Fisher algebra), B (FRHM metric, including local equivalence, ranking agreement and the second-order bound) and E (optimisation, including the Adam counterexample) are complete. F is complete except F5. C is partly done; D and G are open. "Proved" means the file has no `sorry` and the proving session's log reports a clean `lake env lean`. Re-verify with `lake build` and `#print axioms` before citing. The statements carry no data; literature is cited only for mathematical background.
+- **Status:** [`STATUS.md`](STATUS.md) gives the meaning of each result. [`SCOREBOARD.md`](SCOREBOARD.md) gives the auto-generated counts: 117 complete, 13 `sorry`, all in `Dynamics` and `Conjectures`.
+- **Build:** `lake exe cache get && lake build` builds both libraries. Not yet independently certified; see STATUS.md.
+- **Libraries:** `HeliosTheory`, the main theory, and `HeliosLean`, the gate-G7 formalisation that used to be `frhm_LEAN/` (see `LEGACY_G7.md`).
 
 ## Layout
 
@@ -19,10 +18,10 @@ A Lean 4 + Mathlib formalisation plan for the theory behind HELIOS:
 | `HeliosTheory/Dynamics.lean` | D | Duhamel, derivative bounds, analyticity, **finite moment criterion** |
 | `HeliosTheory/Optimization.lean` | E | gradient ⟂ nulls, GD/LM conserve null coordinates, **Adam counterexample**, NG invariance |
 | `HeliosTheory/Design.lean` | F | Loewner/CRB monotonicity, **resolution criterion**, **symmetry-breaking necessity** |
+| `HeliosTheory/Duhamel.lean` | — | exponential calculus in Banach algebras, Duhamel, Krylov/moment lemmas |
 | `HeliosTheory/Conjectures.lean` | G | open problems as `Prop`s (G5 tests draft hypothesis H2.2) |
+| `HeliosLean/` | G7 | legacy commutant ⇒ energy-shift results (see LEGACY_G7.md) |
 | `THEOREMS.md` | | full catalogue: statements in LaTeX, sketches, difficulty, priority, paper claim ↔ gate map |
-| `STATUS.md` | | what is proved, what is open, next targets, links to gate results |
-| `PROOF_LOG.md` | | per-theorem proof log (statement changes recorded) |
 | `PROOF_GUIDE.md` | | rules and a step-by-step plan for whoever proves them |
 
 ## For the proving session
@@ -33,12 +32,12 @@ Open `PROOF_GUIDE.md` first. In short:
 3. Never weaken a statement silently. A counterexample is a result.
 4. Log everything in `PROOF_LOG.md`.
 
-Suggested opening prompt for that chat:
-> "This is the `theory/` folder of HELIOS. Read README.md, THEOREMS.md, PROOF_GUIDE.md. Get it to compile with sorries, then prove Wave 1 and Wave 2, logging every change in PROOF_LOG.md. Be ambitious: after P0, attack D7 and the G-block conjectures."
+Suggested opening prompt for the next proving session:
+> "This is HELIOS `theory/`. Read STATUS.md, SCOREBOARD.md, PROOF_GUIDE.md. First run `lake build` and `#print axioms` on every complete theorem and record the result in PROOF_LOG.md. Then instantiate the D block from the `Duhamel` lemmas (D2 → D7), add the corollary `so2_singlet_block_null`, and state then attack G3–G6."
 
-## Relation to `../frhm_LEAN` (repo root)
+## Relation to the G7 formalisation
 
-`frhm_LEAN` contains Schur/commutant results. They correspond to **C1 (global energy shift)** only. Its stronger claim about γ is superseded by the parity selection rule **C4/C5**, which is the correct mechanism: with S = R ⊗ σz, γ·q_c²σ_x is S-odd while λ·q_c σ_x is S-even. Same toolchain pin (`v4.31.0-rc1`).
+`HeliosLean` (formerly `frhm_LEAN/`) proves only the global energy shift, which is the same content as C1. The γ mechanism is C4/C5 here.
 
 ## Headline results the paper would like
 1. **B7 + B9 + D5.** FRHM rankings are certified inside an explicit radius.

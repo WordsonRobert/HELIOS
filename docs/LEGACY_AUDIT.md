@@ -13,7 +13,7 @@ audit and the Phase-1 gate found:
    pyrazine Hamiltonian whose S2 population stays ≈ 0.98 at 200 fs (real pyrazine decays in ~20 fs).
 4. **Pyrazine parameter sets disagree** (CASSCF λ = 0.095 eV vs NEVPT2 λ = 0.1827 eV "γ = 0 forced").
    The gate uses only published models.
-5. **Lean**: plain `lake build` built nothing (no default target). See CLAIMS.md.
+5. **Lean**: in `frhm_LEAN/`, plain `lake build` built nothing (no default target). It is now merged into `theory/` as library `HeliosLean`, with a default target. See CLAIMS.md and theory/LEGACY_G7.md.
 6. Stages 5–7 of the original plan (MPNN, gauge circuit, ablations) were never started.
 
 None of the legacy code is part of this repository; the gate replaced it.

@@ -1,8 +1,9 @@
 # Compute notes
 
 * Gate (Phase 1) runs CPU-only NumPy/SciPy on a 16-core laptop; G4 alone is ~3–4 days wall-clock.
-* Phases 2–4 need hundreds of Fisher matrices and thousands of inversions. Plan: validate
-  `helios/jaxprop.py` against G4's FD Jacobians (gate "J-JAX"), then run in **FP64** on GPU.
+* GPU work, G5 Stage B first, needs a **matrix-free** FP64 propagator: a JAX port of
+  `benchmark/helios_ref/cheb.py`, validated against the G4 manifests before use. The dense
+  `helios/jaxprop.py` on the `scaffold-phase2-4` branch cannot scale (see ROADMAP).
 * FP64 matters: consumer GPUs (RTX 4050, T4, L4) run double precision at a small fraction of FP32;
   data-centre cards (A100/H100) do not. Benchmark one Fisher matrix before buying time.
 * Order of preference: IISER cluster GPU (no session limit) → rented A100 by the hour → Colab
