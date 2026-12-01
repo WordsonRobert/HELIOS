@@ -1,0 +1,50 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 260924
+SLURM_ARRAY_TASK_ID = 29
+SLURM_ARRAY_TASK_COUNT = 800
+SLURM_ARRAY_TASK_MAX = 799
+SLURM_ARRAY_TASK_MIN = 0
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 260954
+SLURM_JOB_NAME = g5_cheb
+SLURM_JOB_NODELIST = rbcn090
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 1095417
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 2
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 1095417
+==========================================
+G5_cheb_s0_d029 on rbcn090 restart 0
+  t=   4.000 fs  P=[0.04582, 0.95418]  wall 67 s
+  t=   8.000 fs  P=[0.07164, 0.92836]  wall 133 s
+  t=  12.000 fs  P=[0.14937, 0.85063]  wall 198 s
+  t=  16.000 fs  P=[0.28508, 0.71492]  wall 264 s
+  t=  20.000 fs  P=[0.36935, 0.63065]  wall 330 s
+  t=  24.000 fs  P=[0.46931, 0.53069]  wall 396 s
+  t=  28.000 fs  P=[0.58198, 0.41802]  wall 461 s
+  t=  32.000 fs  P=[0.66333, 0.33667]  wall 527 s
+  t=  36.000 fs  P=[0.72191, 0.27809]  wall 593 s
+  t=  40.000 fs  P=[0.77479, 0.22521]  wall 659 s
+  t=  44.000 fs  P=[0.82676, 0.17324]  wall 725 s
+  t=  48.000 fs  P=[0.85671, 0.14329]  wall 790 s
+  t=  52.000 fs  P=[0.86073, 0.13927]  wall 856 s
+  t=  56.000 fs  P=[0.85299, 0.14701]  wall 922 s
+  t=  60.000 fs  P=[0.86042, 0.13958]  wall 988 s
+  t=  64.000 fs  P=[0.86055, 0.13945]  wall 1054 s
+  t=  68.000 fs  P=[0.85561, 0.14439]  wall 1120 s
+  t=  72.000 fs  P=[0.86332, 0.13668]  wall 1185 s
+  t=  76.000 fs  P=[0.80283, 0.19717]  wall 1251 s
+  t=  80.000 fs  P=[0.60385, 0.39615]  wall 1317 s
+  t=  84.000 fs  P=[0.5157, 0.4843]  wall 1383 s
+  t=  88.000 fs  P=[0.5394, 0.4606]  wall 1449 s
+  t=  92.000 fs  P=[0.61675, 0.38325]  wall 1514 s
+  t=  96.000 fs  P=[0.72897, 0.27103]  wall 1580 s
+  t= 100.000 fs  P=[0.81702, 0.18298]  wall 1646 s
+  t= 104.000 fs  P=[0.85098, 0.14902]  wall 1712 s
+  t= 108.000 fs  P=[0.8377, 0.1623]  wall 1778 s
+  t= 112.000 fs  P=[0.80691, 0.19309]  wall 1843 s
+  t= 116.000 fs  P=[0.80283, 0.19717]  wall 1909 s

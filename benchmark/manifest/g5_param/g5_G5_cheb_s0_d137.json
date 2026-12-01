@@ -1,0 +1,91 @@
+{
+ "script": "scripts/g5/runs.py cheb",
+ "method": "matrix-free Chebyshev (helios_ref/cheb.py)",
+ "registration": "R5",
+ "job": "cheb",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 0,
+ "eps": 0.0001,
+ "dir": 137,
+ "dtheta": [
+  -1.1915549003381256e-05,
+  1.2175442269270883e-05,
+  -5.841625759604278e-06,
+  -2.567748498427849e-06,
+  -3.389286148491688e-06,
+  -6.730073552520927e-07,
+  6.2948489853483495e-06,
+  1.101472390869536e-06,
+  1.859468075287731e-07
+ ],
+ "theta": [
+  -0.46171191554900337,
+  0.4617121754422693,
+  -0.0964058416257596,
+  0.046997432251501575,
+  0.1593966107138515,
+  0.11939932699264476,
+  0.20120629484898533,
+  0.04840110147239087,
+  0.18250018594680753
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.103828801926284e-14
+ },
+ "wall_s_this_process": 2042.383125782013,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_cheb_s0_d137.npz",
+ "data_sha256": "af1863076ee297fb8d030d9b15ac77668e580fb30486ab92599b6adddf9b739c",
+ "maxrss_MB": 490.35546875,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_cheb_s0_d137.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-12-01 05:00:35"
+ },
+ "resumed": false,
+ "host": "rbcn122",
+ "slurm": {
+  "SLURM_JOB_ID": "261123",
+  "SLURM_ARRAY_JOB_ID": "261123",
+  "SLURM_ARRAY_TASK_ID": "3",
+  "SLURM_JOB_NODELIST": "rbcn122",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "0c958a8504ee145c22086fa8915df9d8119ed8ac",
+ "git_worktree_clean": true
+}

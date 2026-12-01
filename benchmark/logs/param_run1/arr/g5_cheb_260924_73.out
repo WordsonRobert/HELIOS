@@ -1,0 +1,40 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 260924
+SLURM_ARRAY_TASK_ID = 73
+SLURM_ARRAY_TASK_COUNT = 800
+SLURM_ARRAY_TASK_MAX = 799
+SLURM_ARRAY_TASK_MIN = 0
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 260998
+SLURM_JOB_NAME = g5_cheb
+SLURM_JOB_NODELIST = rbcn122
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 3625068
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 2
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 3625068
+==========================================
+G5_cheb_s0_d073 on rbcn122 restart 0
+  t=   4.000 fs  P=[0.04582, 0.95418]  wall 69 s
+  t=   8.000 fs  P=[0.07165, 0.92835]  wall 136 s
+  t=  12.000 fs  P=[0.1494, 0.8506]  wall 204 s
+  t=  16.000 fs  P=[0.28511, 0.71489]  wall 272 s
+  t=  20.000 fs  P=[0.36936, 0.63064]  wall 340 s
+  t=  24.000 fs  P=[0.46932, 0.53068]  wall 408 s
+  t=  28.000 fs  P=[0.58198, 0.41802]  wall 476 s
+  t=  32.000 fs  P=[0.66332, 0.33668]  wall 543 s
+  t=  36.000 fs  P=[0.72191, 0.27809]  wall 611 s
+  t=  40.000 fs  P=[0.77481, 0.22519]  wall 679 s
+  t=  44.000 fs  P=[0.82678, 0.17322]  wall 747 s
+  t=  48.000 fs  P=[0.85673, 0.14327]  wall 814 s
+  t=  52.000 fs  P=[0.86075, 0.13925]  wall 882 s
+  t=  56.000 fs  P=[0.853, 0.147]  wall 950 s
+  t=  60.000 fs  P=[0.86042, 0.13958]  wall 1018 s
+  t=  64.000 fs  P=[0.86056, 0.13944]  wall 1086 s
+  t=  68.000 fs  P=[0.8556, 0.1444]  wall 1154 s
+  t=  72.000 fs  P=[0.8634, 0.1366]  wall 1221 s
+  t=  76.000 fs  P=[0.80287, 0.19713]  wall 1289 s

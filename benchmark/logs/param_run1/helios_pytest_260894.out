@@ -1,0 +1,399 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 260894
+SLURM_JOB_NAME = helios_pytest
+SLURM_JOB_NODELIST = rbcn040
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 278067
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 8
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 278067
+==========================================
+ENV_PARAM.json written: rbcn040 9b193a17de41ca74b328593d834a7700027ee526 True
+.FFF.F...........Fsss....s.....F..F...F.............                     [100%]
+=================================== FAILURES ===================================
+__________________ test_chebyshev_segments_resume_bit_for_bit __________________
+
+tmp_path = PosixPath('/tmp/pytest-of-param_user/pytest-0/test_chebyshev_segments_resume0')
+
+    def test_chebyshev_segments_resume_bit_for_bit(tmp_path):
+>       f = g4.g4s()
+            ^^^^^^^^
+
+tests/gate/test_checkpoint.py:59: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/g4/common.py:117: in g4s
+    full = g2c.load_model()
+           ^^^^^^^^^^^^^^^^
+scripts/g2/common.py:29: in load_model
+    return sharc_lvc.read(TEMPLATE).to_model(EH_EV, note="LVC(MR-CISD) SO2, ESI zip Fig4/Params_MR-CISD")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+helios_ref/sharc_lvc.py:102: in read
+    lines = [ln.rstrip("\n") for ln in template_path.read_text().splitlines()]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template'
+
+../env/lib/python3.11/pathlib.py:1044: FileNotFoundError
+____________________ test_split_operator_resume_bit_for_bit ____________________
+
+tmp_path = PosixPath('/tmp/pytest-of-param_user/pytest-0/test_split_operator_resume_bit0')
+
+    def test_split_operator_resume_bit_for_bit(tmp_path):
+>       f = g4.g4s()
+            ^^^^^^^^
+
+tests/gate/test_checkpoint.py:71: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/g4/common.py:117: in g4s
+    full = g2c.load_model()
+           ^^^^^^^^^^^^^^^^
+scripts/g2/common.py:29: in load_model
+    return sharc_lvc.read(TEMPLATE).to_model(EH_EV, note="LVC(MR-CISD) SO2, ESI zip Fig4/Params_MR-CISD")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+helios_ref/sharc_lvc.py:102: in read
+    lines = [ln.rstrip("\n") for ln in template_path.read_text().splitlines()]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template'
+
+../env/lib/python3.11/pathlib.py:1044: FileNotFoundError
+_________________________ test_expm_resume_bit_for_bit _________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-param_user/pytest-0/test_expm_resume_bit_for_bit0')
+
+    def test_expm_resume_bit_for_bit(tmp_path):
+>       f = g4.g4s()
+            ^^^^^^^^
+
+tests/gate/test_checkpoint.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/g4/common.py:117: in g4s
+    full = g2c.load_model()
+           ^^^^^^^^^^^^^^^^
+scripts/g2/common.py:29: in load_model
+    return sharc_lvc.read(TEMPLATE).to_model(EH_EV, note="LVC(MR-CISD) SO2, ESI zip Fig4/Params_MR-CISD")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+helios_ref/sharc_lvc.py:102: in read
+    lines = [ln.rstrip("\n") for ln in template_path.read_text().splitlines()]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template'
+
+../env/lib/python3.11/pathlib.py:1044: FileNotFoundError
+_____________ test_expm_multiply_is_deterministic_within_a_process _____________
+
+    def test_expm_multiply_is_deterministic_within_a_process():
+        """expm_multiply's onenormest uses numpy's global RNG; expm_ind reseeds it before every call."""
+>       f = g4.g4s()
+            ^^^^^^^^
+
+tests/gate/test_checkpoint.py:104: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/g4/common.py:117: in g4s
+    full = g2c.load_model()
+           ^^^^^^^^^^^^^^^^
+scripts/g2/common.py:29: in load_model
+    return sharc_lvc.read(TEMPLATE).to_model(EH_EV, note="LVC(MR-CISD) SO2, ESI zip Fig4/Params_MR-CISD")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+helios_ref/sharc_lvc.py:102: in read
+    lines = [ln.rstrip("\n") for ln in template_path.read_text().splitlines()]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template'
+
+../env/lib/python3.11/pathlib.py:1044: FileNotFoundError
+________________ test_old_electronic_only_path_is_frozen_on_M1 _________________
+
+    @pytest.mark.skipif(not (OLD_PYC_DIR / "core" / "propagator.pyc").exists(), reason="evidence bytecode absent")
+    def test_old_electronic_only_path_is_frozen_on_M1():
+        """Documents the G1 root cause: the old fixed-geometry propagator at its default
+        Q = 0 cannot move population, while the reference on the same H does."""
+>       old = run_old("propagator", theta=[0.0, 0.2, 0, 0, 0, 0, 0.1, 0.0], psi0_re=[0.0, 1.0], t_end=200.0, dt=0.5)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/gate/test_g1_reference.py:101: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+helios_ref/old_code.py:48: in run_old
+    out = subprocess.run([sys.executable, "-I", "-B", "-c", _SCRIPT, str(OLD_PYC_DIR), json.dumps(args)],
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = True, timeout = None, check = True
+popenargs = (['/home/param_user/wordson/env/bin/python', '-I', '-B', '-c', "\nimport sys, json\nsys.path.insert(0, sys.arg...    'defaults': [str(d) for d in defaults]}))\n", '/home/param_user/wordson/benchmark/evidence/old_pyc', ...],)
+kwargs = {'text': True, 'stdout': -1, 'stderr': -1}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout is given, and the process takes too long, a TimeoutExpired
+        exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/home/param_user/wordson/env/bin/python', '-I', '-B', '-c', "\nimport sys, json\nsys.path.insert(0, sys.argv[1])\nimport numpy as np\nargs = json.loads(sys.argv[2])\nth = np.array(args['theta'], float)\nif args['which'] == 'propagator':\n    import core.propagator as P\n    psi0 = np.array(args['psi0_re'], float) + 0j\n    kw = args.get('Q', None)\n    if kw is None:\n        t, p, _ = P.propagate_kdc(th, psi0, args['t_end'], args['dt'])\n    else:\n        t, p, _ = P.propagate_kdc(th, psi0, args['t_end'], args['dt'], *kw)\n    defaults = list(P.propagate_kdc.__defaults__)\nelif args['which'] == 'wavepacket3d':\n    import io, contextlib\n    from core.wavepacket3d import propagate_wavepacket_3D as W\n    with contextlib.redirect_stdout(io.StringIO()):\n        t, p = W(th, args['t_end'], args['dt'], args['N_grid'], args['Q_max'], args['elec'])\n    defaults = list(W.__defaults__)\nprint(json.dumps({'t': np.asarray(t).tolist(), 'pops': np.real(np.asarray(p)).tolist(),\n                  'defaults': [str(d) for d in defaults]}))\n", '/home/param_user/wordson/benchmark/evidence/old_pyc', '{"theta": [0.0, 0.2, 0, 0, 0, 0, 0.1, 0.0], "psi0_re": [0.0, 1.0], "t_end": 200.0, "dt": 0.5, "which": "propagator"}']' returned non-zero exit status 1.
+
+../env/lib/python3.11/subprocess.py:571: CalledProcessError
+_______________________ test_theta_star_round_trip[G4S] ________________________
+
+name = 'G4S'
+
+    @pytest.mark.parametrize("name", list(FAM))
+    def test_theta_star_round_trip(name):
+>       f = FAM[name]()
+            ^^^^^^^^^^^
+
+tests/gate/test_g4_reference.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/g4/common.py:117: in g4s
+    full = g2c.load_model()
+           ^^^^^^^^^^^^^^^^
+scripts/g2/common.py:29: in load_model
+    return sharc_lvc.read(TEMPLATE).to_model(EH_EV, note="LVC(MR-CISD) SO2, ESI zip Fig4/Params_MR-CISD")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+helios_ref/sharc_lvc.py:102: in read
+    lines = [ln.rstrip("\n") for ln in template_path.read_text().splitlines()]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template'
+
+../env/lib/python3.11/pathlib.py:1044: FileNotFoundError
+_____________________ test_matrix_free_dH_equals_fock[G4S] _____________________
+
+name = 'G4S'
+
+    @pytest.mark.parametrize("name", ["G4P", "G4S"])
+    def test_matrix_free_dH_equals_fock(name):
+>       f = FAM[name]()
+            ^^^^^^^^^^^
+
+tests/gate/test_g4_reference.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/g4/common.py:117: in g4s
+    full = g2c.load_model()
+           ^^^^^^^^^^^^^^^^
+scripts/g2/common.py:29: in load_model
+    return sharc_lvc.read(TEMPLATE).to_model(EH_EV, note="LVC(MR-CISD) SO2, ESI zip Fig4/Params_MR-CISD")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+helios_ref/sharc_lvc.py:102: in read
+    lines = [ln.rstrip("\n") for ln in template_path.read_text().splitlines()]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template'
+
+../env/lib/python3.11/pathlib.py:1044: FileNotFoundError
+_____________________ test_expm_multiply_equals_chebyshev ______________________
+
+    def test_expm_multiply_equals_chebyshev():
+>       f = g4.g4s()
+            ^^^^^^^^
+
+tests/gate/test_g4_reference.py:104: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/g4/common.py:117: in g4s
+    full = g2c.load_model()
+           ^^^^^^^^^^^^^^^^
+scripts/g2/common.py:29: in load_model
+    return sharc_lvc.read(TEMPLATE).to_model(EH_EV, note="LVC(MR-CISD) SO2, ESI zip Fig4/Params_MR-CISD")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+helios_ref/sharc_lvc.py:102: in read
+    lines = [ln.rstrip("\n") for ln in template_path.read_text().splitlines()]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/scratch/param_user/wordson/g5_data/literature/plasser2019/esi_zip/ResearchData/Fig4/Params_MR-CISD/LVC.template'
+
+../env/lib/python3.11/pathlib.py:1044: FileNotFoundError
+=========================== short test summary info ============================
+SKIPPED [1] tests/gate/test_g2_reference.py:29: ESI zip not present
+SKIPPED [1] tests/gate/test_g2_reference.py:47: ESI zip not present
+SKIPPED [1] tests/gate/test_g2_reference.py:59: ESI zip not present
+SKIPPED [1] tests/gate/test_g2_reference.py:130: ESI zip not present
+8 failed, 40 passed, 4 skipped in 69.93s (0:01:09)
+srun: error: rbcn040: task 0: Exited with exit code 1
+pytest exit 1

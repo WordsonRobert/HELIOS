@@ -1,0 +1,25 @@
+2026-12-01 16:09:24 g6_done=0/124 r6_done=0/16 g6_fail=0 r6_fail=0 queue:       1 g4_r6_scaling:RUNNING       3 g6_node:RUNNING 
+2026-12-01 16:39:50 g6_done=0/124 r6_done=0/16 g6_fail=0 r6_fail=0 queue:       1 g4_r6_scaling:RUNNING       3 g6_node:RUNNING 
+2026-12-01 17:10:06 g6_done=58/124 r6_done=0/16 g6_fail=0 r6_fail=0 queue:       1 g4_r6_scaling:RUNNING       3 g6_node:RUNNING 
+2026-12-01 17:40:17 g6_done=82/124 r6_done=0/16 g6_fail=0 r6_fail=0 queue:       1 g4_r6_scaling:RUNNING       3 g6_node:RUNNING 
+2026-12-01 18:10:36 g6_done=114/124 r6_done=0/16 g6_fail=0 r6_fail=0 queue:       1 g4_r6_scaling:RUNNING       3 g6_node:RUNNING 
+2026-12-01 18:41:01 g6_done=114/124 r6_done=0/16 g6_fail=0 r6_fail=0 queue:       1 g4_r6_scaling:RUNNING       3 g6_node:RUNNING 
+2026-12-01 19:19:55 g6_done=114/124 r6_done=0/16 g6_fail=0 r6_fail=0 logs_touched_30min=26 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 19:29:57 g6_done=114/124 r6_done=0/16 g6_fail=0 r6_fail=0 logs_touched_30min=26 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 19:39:58 g6_done=114/124 r6_done=0/16 g6_fail=0 r6_fail=0 logs_touched_30min=26 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 19:49:59 g6_done=114/124 r6_done=0/16 g6_fail=0 r6_fail=0 logs_touched_30min=26 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 20:35:05 g6_done=114/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=26 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 20:45:06 g6_done=114/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=22 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 20:55:07 g6_done=114/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=22 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 21:05:11 g6_done=114/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=22 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 21:15:14 g6_done=114/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=22 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 21:25:15 g6_done=115/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=23 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 21:35:16 g6_done=115/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=23 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 21:45:23 g6_done=117/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=24 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 21:55:25 g6_done=117/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=23 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 22:05:29 g6_done=119/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=24 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 22:15:31 g6_done=119/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=20 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 22:25:38 g6_done=120/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=21 queue: 261480_1:g6_node:RUNNING 261480_2:g6_node:RUNNING 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 22:35:42 g6_done=123/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=20 queue: 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 22:45:43 g6_done=123/124 r6_done=4/16 g6_fail=0 r6_fail=0 logs_touched_30min=20 queue: 261480_0:g6_node:RUNNING 261476:g4_r6_scaling:RUNNING 
+2026-12-01 22:55:46 g6_done=124/124 r6_done=16/16 g6_fail=0 r6_fail=0 logs_touched_30min=19 queue: 

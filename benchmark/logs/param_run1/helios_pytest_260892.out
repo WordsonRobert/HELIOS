@@ -1,0 +1,56 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 260892
+SLURM_JOB_NAME = helios_pytest
+SLURM_JOB_NODELIST = rbcn040
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 277944
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 8
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 277944
+==========================================
+Traceback (most recent call last):
+  File "<stdin>", line 10, in <module>
+  File "/home/param_user/wordson/benchmark/helios_ref/provenance.py", line 93, in record
+    return {"env": current_env(), "git_commit": git_commit(), "git_worktree_clean": worktree_clean()}
+                                                ^^^^^^^^^^^^
+  File "/home/param_user/wordson/benchmark/helios_ref/provenance.py", line 63, in git_commit
+    if not _in_git() and ARCHIVE_COMMIT.exists():
+           ^^^^^^^^^
+  File "/home/param_user/wordson/benchmark/helios_ref/provenance.py", line 58, in _in_git
+    r = subprocess.run(["git", "rev-parse", "--show-toplevel"], cwd=BENCH, capture_output=True, text=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/param_user/wordson/env/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/param_user/wordson/env/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/param_user/wordson/env/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'git'
+
+==================================== ERRORS ====================================
+_______________ ERROR collecting tests/gate/test_g3_reference.py _______________
+tests/gate/test_g3_reference.py:17: in <module>
+    LIT = json.loads((BENCH / "literature/pyrazine_g3_tables.json").read_text())
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1058: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../env/lib/python3.11/pathlib.py:1044: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/home/param_user/wordson/benchmark/literature/pyrazine_g3_tables.json'
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 6.62s
+srun: error: rbcn040: task 0: Exited with exit code 2
+pytest exit 2

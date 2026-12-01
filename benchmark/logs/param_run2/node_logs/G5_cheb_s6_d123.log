@@ -1,0 +1,114 @@
+  t=   4.000 fs  P=[0.04432, 0.95568]  wall 67 s
+  t=   8.000 fs  P=[0.06947, 0.93053]  wall 133 s
+  t=  12.000 fs  P=[0.14699, 0.85301]  wall 200 s
+  t=  16.000 fs  P=[0.28375, 0.71625]  wall 266 s
+  t=  20.000 fs  P=[0.36935, 0.63065]  wall 333 s
+  t=  24.000 fs  P=[0.47615, 0.52385]  wall 399 s
+  t=  28.000 fs  P=[0.59334, 0.40666]  wall 466 s
+  t=  32.000 fs  P=[0.67422, 0.32578]  wall 533 s
+  t=  36.000 fs  P=[0.72916, 0.27084]  wall 599 s
+  t=  40.000 fs  P=[0.77844, 0.22156]  wall 666 s
+  t=  44.000 fs  P=[0.8271, 0.1729]  wall 732 s
+  t=  48.000 fs  P=[0.85432, 0.14568]  wall 799 s
+  t=  52.000 fs  P=[0.85442, 0.14558]  wall 865 s
+  t=  56.000 fs  P=[0.85489, 0.14511]  wall 932 s
+  t=  60.000 fs  P=[0.86159, 0.13841]  wall 999 s
+  t=  64.000 fs  P=[0.86541, 0.13459]  wall 1065 s
+  t=  68.000 fs  P=[0.87429, 0.12571]  wall 1132 s
+  t=  72.000 fs  P=[0.85475, 0.14525]  wall 1198 s
+  t=  76.000 fs  P=[0.78383, 0.21617]  wall 1265 s
+  t=  80.000 fs  P=[0.60549, 0.39451]  wall 1331 s
+  t=  84.000 fs  P=[0.54378, 0.45622]  wall 1398 s
+  t=  88.000 fs  P=[0.57524, 0.42476]  wall 1464 s
+  t=  92.000 fs  P=[0.66463, 0.33537]  wall 1531 s
+  t=  96.000 fs  P=[0.77623, 0.22377]  wall 1598 s
+  t= 100.000 fs  P=[0.85581, 0.14419]  wall 1664 s
+  t= 104.000 fs  P=[0.88019, 0.11981]  wall 1731 s
+  t= 108.000 fs  P=[0.85927, 0.14073]  wall 1797 s
+  t= 112.000 fs  P=[0.82683, 0.17317]  wall 1864 s
+  t= 116.000 fs  P=[0.82344, 0.17656]  wall 1930 s
+  t= 120.000 fs  P=[0.83191, 0.16809]  wall 1993 s
+{
+ "script": "scripts/g5/runs.py cheb",
+ "method": "matrix-free Chebyshev (helios_ref/cheb.py)",
+ "registration": "R5",
+ "job": "cheb",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 6,
+ "eps": 0.1,
+ "dir": 123,
+ "dtheta": [
+  -0.0031516367482820307,
+  -0.006216876287006314,
+  -0.003938011370521592,
+  0.00020686248233204294,
+  -0.00841102057965462,
+  -0.0064587558754387354,
+  0.004687094609320895,
+  0.001091935238181481,
+  -0.006635162820835688
+ ],
+ "theta": [
+  -0.464851636748282,
+  0.4554831237129937,
+  -0.10033801137052159,
+  0.047206862482332045,
+  0.15098897942034537,
+  0.11294124412456127,
+  0.2058870946093209,
+  0.04949193523818148,
+  0.17586483717916432
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 8.903988657493755e-14
+ },
+ "wall_s_this_process": 1993.3560719490051,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_cheb_s6_d123.npz",
+ "data_sha256": "f765ba542c5ce7202d7b2c7fc105d0a01c61838ba13a159e86208c690a3d3826",
+ "maxrss_MB": 490.328125,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_cheb_s6_d123.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-12-01 12:22:41"
+ },
+ "resumed": false,
+ "host": "rbcn040",
+ "slurm": {
+  "SLURM_JOB_ID": "261181",
+  "SLURM_ARRAY_JOB_ID": "261181",
+  "SLURM_ARRAY_TASK_ID": "27",
+  "SLURM_JOB_NODELIST": "rbcn040",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "git_commit": "0c958a8504ee145c22086fa8915df9d8119ed8ac",
+ "git_worktree_clean": true
+}

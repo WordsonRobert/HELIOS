@@ -1,0 +1,63 @@
+{
+ "script": "scripts/g6/runs.py tl",
+ "registration": "R7",
+ "start": "S2",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "gamma_star": 0.01,
+ "columns": [
+  "gamma_nu10a"
+ ],
+ "step_fs": 1.0,
+ "bounds": [
+  -0.8168174904317959,
+  18.42237552143133
+ ],
+ "info": {
+  "cheb_terms_tl": 46,
+  "R": 14.614739833188793,
+  "max_norm_dev": 5.684341886080802e-14
+ },
+ "wall_s_this_process": 6392.144012451172,
+ "data": "/scratch/param_user/wordson/g5_data/g6/G6_tl_S2_L3_g_gs1e-02.npz",
+ "data_sha256": "5cd26263a6d6df15dc31776bbe090e1d97af07ad3010ee8c20b4691872cb4801",
+ "maxrss_MB": 727.953125,
+ "source_sha256": "d5a16c411fc1296a4153e995e6d1b33c7bb293645e64cc38a16ca27dc04ac9ea",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "host": "rbcn004",
+ "slurm": {
+  "SLURM_JOB_ID": "261481",
+  "SLURM_ARRAY_JOB_ID": "261480",
+  "SLURM_ARRAY_TASK_ID": "0",
+  "SLURM_JOB_NODELIST": "rbcn004",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g6/ckpt/G6_tl_S2_L3_g_gs1e-02.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 3,
+  "resumes": [],
+  "first_started_at": "2026-12-01 16:39:24"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "cfc0a7b1b9e4576193acbb92ed7afca11a634c4d",
+ "git_worktree_clean": true
+}

@@ -1,0 +1,18 @@
+260892  2026-12-01T00:23:28+05:30  pytest.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 2: gate pytest suite + ENV_PARAM.json
+260894  2026-12-01T00:25:21+05:30  pytest.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 2 retry after 260892 (no git on nodes; literature/ missing)
+260895  2026-12-01T00:28:51+05:30  pytest.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 2 retry after 260894 (h5py, ESI files)
+260898  2026-12-01T00:31:16+05:30  validate.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 4: parity (G5_cheb0, G5_cheb0_rep, G4P_fd_L3_r0_p0_p, G4P_fd_L3_r4_p4_m)
+260915  2026-12-01T00:56:29+05:30  expm.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 5: expm spot-check array 0-10%8 (0 = expm y(theta*), j = scale 0 dir 20(j-1))
+260924  2026-12-01T00:57:25+05:30  array.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 5: main array A, tasks 0-799 %88 (scales 1e-4..3e-3)
+261013  2026-12-01T00:57:28+05:30  array_b.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 5: main array B, tasks 800-1599 %88, singleton after A (scales 1e-2..3e-1)
+261032  2026-12-01T01:29:07+05:30  resubmit/array_r1_260924.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a step 5: resubmission 1 of 260924 tasks 72-84,86-87 (SIGKILL on rbcn122), singleton, exclude rbcn122
+2026-12-01T02:00:23+05:30  scancel 260915 260924 261013 261032: site epilog kills all of this user's processes on a node when any of its jobs ends (each completion killed ~23 neighbours)
+261123  2026-12-01T04:30:24+05:30  submit/node_b00.sbatch (node jobs 0-3%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 0
+261127  2026-12-01T04:30:28+05:30  submit/node_b01.sbatch (node jobs 4-7%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 1
+261132  2026-12-01T05:41:08+05:30  submit/node_b02.sbatch (node jobs 8-11%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 2
+261136  2026-12-01T06:46:41+05:30  submit/node_b03.sbatch (node jobs 12-15%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 3
+261140  2026-12-01T07:57:18+05:30  submit/node_b04.sbatch (node jobs 16-19%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 4
+261146  2026-12-01T09:02:53+05:30  submit/node_b05.sbatch (node jobs 20-23%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 5
+261181  2026-12-01T10:13:31+05:30  submit/node_b06.sbatch (node jobs 24-27%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 6
+261250  2026-12-01T11:19:12+05:30  submit/node_b07.sbatch (node jobs 28-31%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 7
+261295  2026-12-01T12:29:50+05:30  submit/node_b08.sbatch (node jobs 32-33%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 8

@@ -7,6 +7,7 @@
                              (helios_ref/cheb.py, exactly G4's FD-run settings: step 1 fs, theta* bounds of
                              the G4P TL L3 manifest, cut |J_k| < 1e-15)
   cheb0                      plain Chebyshev at theta*, L3 (y_cheb(theta*) for D_cheb and the GPU-path check)
+  cheb0rep                   R5a: the same run again (tag G5_cheb0_rep), for the noise floor on PARAM Rudra
 
 Checkpointed like G4 (benchmark_data/g5/ckpt/<tag>.npz, at least every 30 min, fingerprint = arguments,
 threads, env, sha256 of the arithmetic sources). Writes benchmark_data/g5/<tag>.npz and
@@ -14,6 +15,8 @@ manifest/g5_<tag>.json with the env record (rule 0.8).
 """
 import argparse
 import json
+import os
+import socket
 import resource
 import sys
 import time
@@ -42,7 +45,14 @@ def tag_of(a):
         return g.tag_expm(a.scale, a.dir)
     if a.job == "cheb":
         return g.tag_cheb(a.scale, a.dir)
-    return g.TAG_EXPM0_REP if a.job == "expm0" else g.TAG_CHEB0
+    return {"expm0": g.TAG_EXPM0_REP, "cheb0": g.TAG_CHEB0, "cheb0rep": g.TAG_CHEB0_REP}[a.job]
+
+
+def where():
+    """Host and SLURM record (metadata only; R5a)."""
+    sl = {k: os.environ[k] for k in ("SLURM_JOB_ID", "SLURM_ARRAY_JOB_ID", "SLURM_ARRAY_TASK_ID", "SLURM_JOB_NODELIST",
+                                     "SLURM_CPUS_PER_TASK", "SLURM_RESTART_COUNT", "SLURM_CLUSTER_NAME") if k in os.environ}
+    return {"host": socket.gethostname(), "slurm": sl}
 
 
 def make_ckpt(a, tag):
@@ -69,6 +79,7 @@ def save(tag, out, ck, **arrays):
     out.update({"data": str(npz), "data_sha256": g.sha256_file(npz), "maxrss_MB": rss(),
                 "source_sha256": source_hash(ARITH), "threads": thread_settings(), "checkpoint": ck.summary()})
     out["resumed"] = bool(out["checkpoint"]["resumes"])
+    out.update(where())
     out.update(record())
     (g.MAN / f"g5_{tag}.json").write_text(json.dumps(out, indent=1))
     ck.remove()
@@ -78,7 +89,7 @@ def save(tag, out, ck, **arrays):
 def main():
     require_helios()
     ap = argparse.ArgumentParser()
-    ap.add_argument("job", choices=["expm", "expm0", "cheb", "cheb0"])
+    ap.add_argument("job", choices=["expm", "expm0", "cheb", "cheb0", "cheb0rep"])
     ap.add_argument("--scale", type=int)
     ap.add_argument("--dir", type=int)
     a = ap.parse_args()

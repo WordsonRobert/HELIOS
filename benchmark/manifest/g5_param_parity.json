@@ -1,0 +1,91 @@
+{
+ "script": "scripts/g5/param_parity.py",
+ "registration": "R5a",
+ "bar_max_abs": 1e-12,
+ "rows": [
+  {
+   "run": "G5_cheb0 (y(theta*), Chebyshev L3)",
+   "max_abs": 0.0,
+   "two_norm_t1_120": 0.0,
+   "bit_identical": true,
+   "pass": true,
+   "theta_identical": true,
+   "cluster": {
+    "host": "rbcn040",
+    "slurm": {
+     "SLURM_JOB_ID": "260898",
+     "SLURM_JOB_NODELIST": "rbcn040",
+     "SLURM_CPUS_PER_TASK": "2",
+     "SLURM_CLUSTER_NAME": "paramboson"
+    },
+    "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+    "env_prefix": "/home/param_user/wordson/env",
+    "npz_sha256": "829769a4d358657aa27e4005c1f5b2d1d7bfa0a77c70e8717b39b36a9a274a82",
+    "wall_s": 1329.8651225566864
+   },
+   "laptop": {
+    "git_commit": "82c9c08220947a217e0585db658d96c7810a2618",
+    "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g5/G5_cheb0.npz",
+    "npz_sha256": "829769a4d358657aa27e4005c1f5b2d1d7bfa0a77c70e8717b39b36a9a274a82"
+   }
+  },
+  {
+   "run": "G4P_fd_L3_r0_p0_p",
+   "max_abs": 0.0,
+   "two_norm_t1_120": 0.0,
+   "bit_identical": true,
+   "pass": true,
+   "theta_identical": true,
+   "cluster": {
+    "host": null,
+    "slurm": null,
+    "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+    "env_prefix": "/home/param_user/wordson/env",
+    "npz_sha256": "7c670d0aa8ab166a2c16ec699ffb837791fc6ea12018a31fcf47c36363fac09e",
+    "wall_s": 1342.2391877174377
+   },
+   "laptop": {
+    "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+    "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r0_p0_p.npz",
+    "npz_sha256": "7c670d0aa8ab166a2c16ec699ffb837791fc6ea12018a31fcf47c36363fac09e"
+   }
+  },
+  {
+   "run": "G4P_fd_L3_r4_p4_m",
+   "max_abs": 0.0,
+   "two_norm_t1_120": 0.0,
+   "bit_identical": true,
+   "pass": true,
+   "theta_identical": true,
+   "cluster": {
+    "host": null,
+    "slurm": null,
+    "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+    "env_prefix": "/home/param_user/wordson/env",
+    "npz_sha256": "95529d0fd79cecfa129c22aa6f40cfc0cee373443632f9114e0e0100a317151c",
+    "wall_s": 1378.018504858017
+   },
+   "laptop": {
+    "git_commit": "f4f9f26cfde89db9bcae0d89cbf46f23ce3b3bff",
+    "npz": "/media/wordson22/Expansion/projects2/benchmark_data/g4/G4P_fd_L3_r4_p4_m.npz",
+    "npz_sha256": "95529d0fd79cecfa129c22aa6f40cfc0cee373443632f9114e0e0100a317151c"
+   }
+  }
+ ],
+ "cluster_repeat": {
+  "max_abs": 0.0,
+  "two_norm_t1_120": 0.0,
+  "bit_identical": true,
+  "npz_sha256": "829769a4d358657aa27e4005c1f5b2d1d7bfa0a77c70e8717b39b36a9a274a82"
+ },
+ "pass": true,
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+ "git_worktree_clean": true
+}

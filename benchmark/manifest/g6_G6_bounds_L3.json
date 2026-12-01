@@ -1,0 +1,46 @@
+{
+ "script": "scripts/g6/runs.py bounds",
+ "registration": "R7",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "per_gamma": {
+  "-0.03": [
+   -0.8168174904317959,
+   18.422375521431306
+  ],
+  "0.0": [
+   -0.7495097598511142,
+   17.213353313456263
+  ],
+  "0.03": [
+   -0.8168174904317955,
+   18.42237552143133
+  ]
+ },
+ "bounds": [
+  -0.8168174904317959,
+  18.42237552143133
+ ],
+ "rule": "union over gamma in GAMMA_BOUNDS; the extreme eigenvalues of H0 + gamma V are concave/convex in gamma, so the endpoints bound every |gamma| <= 3e-2",
+ "host": "rbcn004",
+ "slurm": {
+  "SLURM_JOB_ID": "261477",
+  "SLURM_JOB_NODELIST": "rbcn004",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "cfc0a7b1b9e4576193acbb92ed7afca11a634c4d",
+ "git_worktree_clean": true
+}

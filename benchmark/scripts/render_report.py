@@ -3,6 +3,8 @@
 Run: PYTHONDONTWRITEBYTECODE=1 python benchmark/scripts/render_report.py
 """
 import json
+
+import numpy as np
 from pathlib import Path
 
 BENCH = Path(__file__).resolve().parent.parent
@@ -12,6 +14,10 @@ MAN = BENCH / "manifest"
 def load(name):
     p = MAN / f"{name}.json"
     return json.loads(p.read_text()) if p.exists() else None
+
+
+def esc(s):
+    return str(s).replace("|", "\\|")
 
 
 def e(x):
@@ -30,11 +36,23 @@ rows += [("G2 SO2 vs Plasser 2019", g2["verdict"] if g2 else "NOT STARTED", "man
 _g3 = load("g3")
 rows += [("G3 Pyrazine S2 decay", _g3["verdict"] if _g3 else "NOT STARTED", "manifest/g3.json" if _g3 else "—")]
 _g4, _g7 = load("g4"), load("g7")
-rows += [("G4 FIM validation", _g4["verdict"] if _g4 else "NOT STARTED", "manifest/g4.json" if _g4 else "—")]
+rows += [("G4 FIM validation (R4, on record)", _g4["verdict"] if _g4 else "NOT STARTED", "manifest/g4.json" if _g4 else "—")]
+_g4a = load("g4_amended")
+if _g4a:
+    rows += [("G4 FIM validation, amended (R6, POST-RESULT)", _g4a["verdict"] + f" (G4S {_g4a['G4S_amended']['verdict']})",
+              "manifest/g4_amended.json")]
 _g5a, _g5b = load("g5_stageA"), load("g5_stageB")
-rows += [("G5 Small-Δθ ρ → 1 (Stage A, scored)", _g5a["verdict"] if _g5a else "NOT STARTED",
-          "manifest/g5_stageA.json" if _g5a else "—")]
-rows += [("G6 I_γγ at γ* = 0", "NOT STARTED", "—")]
+_g5f = load("g5")
+rows += [("G5 Small-Δθ ρ → 1 (Stage A, scored)", (_g5f or _g5a)["verdict"] if (_g5f or _g5a) else "NOT STARTED",
+          "manifest/g5.json" if _g5f else ("manifest/g5_stageA.json" if _g5a else "—"))]
+_g6 = load("g6")
+if _g6 and _g6["verdict"] not in ("PENDING",):
+    _hyp = _g6.get("hypothesis", {})
+    _nc = sum(v == "CONFIRMED" for v in _hyp.values())
+    rows += [("G6 I_γγ at γ* = 0", f"{_g6['verdict']} (hypothesis confirmed in {_nc}/{len(_hyp)} cases)" if _hyp
+              else _g6["verdict"], "manifest/g6.json")]
+else:
+    rows += [("G6 I_γγ at γ* = 0", "PENDING" if _g6 else "NOT STARTED", "manifest/g6.json" if _g6 else "—")]
 rows += [("G7 Lean build", (_g7["verdict"] + (" (vacuous: nothing built)" if _g7["finding_vacuous"] else ""))
           if _g7 else "NOT STARTED", "manifest/g7.json" if _g7 else "—")]
 
@@ -49,6 +67,55 @@ w("| Gate | Verdict | Evidence |\n|---|---|---|")
 for r in rows:
     w(f"| {r[0]} | **{r[1]}** | `{r[2]}` |")
 w("")
+_g5 = load("g5")
+_g5an = load("g5_analysis")
+if _g6 and _g6.get("hypothesis") and _g5 and _g4a:
+    _s2 = g2["scored"]
+    _cases = _g6["cases"]
+    _zero = [k for k, v in _cases.items() if v.get("classification") == "exact zero"]
+    _nz = [k for k, v in _cases.items() if v.get("classification") == "nonzero"]
+    _on = _g6.get("quadratic_onset_case_a", {})
+    _cv = _g5an["curvature"] if _g5an else {}
+    _sc = _g4a["scaling_iii"]
+    _sl = ", ".join(f"{v['param']} {v['slope_log10EJ_log10h']:.2f}" for v in _sc.values())
+    _sA = _g5["stageA"]["scales"]
+    _rmin = min(v["spearman_rho"] for v in _sA.values())
+    _emax = max(float(k) for k in _sA)
+    w("## Phase 1 conclusion\n")
+    w("Every number below is quoted from the manifest named with it; verdicts are as scored and none is re-scored. "
+      f"**G1 ({g1['verdict']}, `manifest/g1.json`)** established why the old training data are frozen: an "
+      "electronic-only propagator at Q = 0, where every interstate coupling vanishes (G1.1, label (b)); the reference "
+      "propagators agree with each other (G1.2a, G1.3–G1.6 PASS, (b)); the FAIL is G1.2c, a badly posed "
+      "successive-difference bar, kept as registered. "
+      f"**G2 ({g2['verdict']}, `manifest/g2.json`)** reproduces Plasser 2019's SO2 inversion time "
+      f"({_s2['G2.1']['t_inv_fs']:.2f} fs vs {_s2['G2.1']['target']} fs, (b)) but not the 700 fs triplet yield "
+      f"({_s2['G2.2']['Y700']:.4f} vs {_s2['G2.2']['target']}, tol {_s2['G2.2']['tol']}), with convergence "
+      "demonstrated; closed as recorded. "
+      f"**G3 ({_g3['verdict']}, `manifest/g3.json`)** reproduces both published pyrazine S2 decays (G3a Worth 1996, "
+      "G3b Schneider & Domcke 1988) within tolerance with converged references (b). "
+      f"**G4** validates the FIM: R4 verdict **{_g4['verdict']}** stays on record (`manifest/g4.json`); the post-result "
+      f"R6 amendment scores **{_g4a['verdict']}** (`manifest/g4_amended.json`), G4P TL = FD (b), and the 7 near-null "
+      "G4S columns are null by structure: a decoupled block (theorem C6, (a) by the elementary proof, Lean open), TL "
+      f"exactly 0, FD residue ∝ 1/h (slopes {_sl}, (b)). "
+      f"**G5 ({_g5['verdict']}, `manifest/g5.json`)**: FRHM ranks small parameter moves as the dynamics do "
+      f"(Spearman ρ ≥ {_rmin:.5f} at the scored ε ≤ {_emax:g}, (b)); breakdown at ε = "
+      f"{_g5['breakdown_scale']} (descriptive), where the second-order term reaches about "
+      f"{_cv.get('median_r_by_eps', {}).get(str(_g5['breakdown_scale']), float('nan')) / _cv.get('median_L_by_eps', {}).get(str(_g5['breakdown_scale']), float('nan')):.0%} of ‖Jδ‖"
+      f" (1% at ε ≈ {_cv.get('eps_1pct_median', float('nan')):.1e}; `manifest/g5_analysis.json`, descriptive). "
+      f"**G6 ({_g6['verdict']}, `manifest/g6.json`)**: an off-diagonal γQ_10a²σ_x has ∂H/∂γ ≠ 0 at γ = 0 yet "
+      f"I_γγ = 0 exactly for cases ({'), ('.join(_zero)}) and nonzero for ({'), ('.join(_nz)}), as predicted in all "
+      f"{len(_g6['hypothesis'])} cases. The mechanism is the Π = (Q_10a → −Q_10a)⊗σ_z selection rule ((a) for H and "
+      "the starts by exact pytest; the zeros (b) by TL = 0.0 and FD |Δy| = 0 at all h); the current "
+      "`core/hamiltonian.py`, which drops γ, makes any such zero a parameterisation artefact. Conjecture G2's "
+      f"I_γγ ∝ γ*² was not met over the four registered γ* (slope {_on.get('slope_log_Igg_vs_log_s', float('nan')):.2f}; "
+      "descriptive, see §G6). "
+      f"**G7 ({_g7['verdict']}{', vacuous' if _g7['finding_vacuous'] else ''}, `manifest/g7.json`)**: the registered "
+      "`lake build` built nothing; the Lean files do compile when named (diagnostic) and formalise only "
+      "Schur-type commutation lemmas, not the vibronic or γ mechanism (c for any physics reading). "
+      "Phase 1 therefore stands as: the reference propagators reproduce the published pyrazine dynamics (G3); "
+      "the FIM is validated on pyrazine G4P and the SO2 singlet subset G4S (G4, amended), its ranking holds for small "
+      "moves (G5), and its exact zeros are understood by symmetry (G6); the SO2 triplet yield is not reproduced (G2); "
+      "and the old code's frozen data are explained (G1).\n")
 pre = load("pre_R3b_env_unrecorded")
 if pre:
     w("## Environment provenance (R3b)\n")
@@ -372,14 +439,52 @@ if g3:
             w("* Diagnostics (never scored): " + ", ".join(f"{k} = {v}" for k, v in r["diag_s_ref"].items()) + ".")
         w("")
 
+# ---------------------------------------------------------------- G4
+if _g4:
+    w("## G4 — FIM validation\n")
+    w(f"**R4 verdict (on record): {_g4['verdict']}.** Source `manifest/g4.json`. G4P {_g4['G4P']['verdict']}, "
+      f"G4S {_g4['G4S']['verdict']} (G4.0 {_g4['G4S'].get('G4.0')}), G4.1 {_g4['G4.1_verdict']}. This verdict is never "
+      "re-scored.\n")
+    if _g4a:
+        A4 = _g4a
+        ar = A4["R4_null_bar_arithmetic"]
+        w(f"**R6 amended verdict (POST-RESULT amendment): {A4['verdict']}** (G4S {A4['G4S_amended']['verdict']}). "
+          f"Source `manifest/g4_amended.json`, label {A4['label']}.\n")
+        w(f"* Why R4's near-null bar is unattainable: bar = 1e-12 × max|J_big| = {e(ar['bar_abs'])}; an FD column "
+          f"needs max|Δp| ≤ 2h·{e(ar['bar_abs'])}, i.e. " + ", ".join(f"{k} {e(v)}" for k, v in ar["needed_max_dp"].items())
+          + f", against an FP64 spacing of {e(ar['fp64_spacing_in_[0.5,1)'])} for populations in [0.5, 1).")
+        st_ = A4["structure"]
+        w(f"* (i) Block structure: no coupling between {{¹A1, ¹B2}} and {{¹B1, ¹A2}}: {st_['no_coupling_between_blocks']}; "
+          f"start in {{¹B1, ¹A2}}: {st_['start_in_1B1_1A2_block']} (`{st_['test']}`; theorem {st_['theorem']}).")
+        tl0 = all(v == 0.0 for r_ in A4["TL_null_column_max_abs"].values() for v in r_.values())
+        w(f"* (ii) TL columns exactly 0.0 at every rung ({', '.join(A4['TL_null_column_max_abs'])}): {tl0}.")
+        w("* (iii) Split-operator FD residue against h (E_J = max|J_FD|; reference exactly 0):\n")
+        w("| column | h | E_J | E_J·h | max|Δp| |\n|---|---|---|---|---|")
+        for col, v in A4["scaling_iii"].items():
+            for r_ in v["rows"]:
+                if "E_J" in r_:
+                    w(f"| {col} | {r_['h']:.0e} | {e(r_['E_J'])} | {e(r_['E_J_times_h'])} | {e(r_['max_dp'])} |")
+        for col, v in A4["scaling_iii"].items():
+            if v.get("pass") is not None:
+                w(f"\n  {col}: slope of log E_J on log h = {v['slope_log10EJ_log10h']:.3f} (bar {v['slope_bar']}), "
+                  f"max|Δp| over h = {e(v['max_dp_all_h'])} (bar {e(v['dp_bar'])}) → **{'pass' if v['pass'] else 'fail'}**.")
+        w(f"\n* G4S amended: G4.0a {A4['G4S_amended']['G4.0a']}, G4.0b(R6) {A4['G4S_amended']['G4.0b_amended']}, "
+          f"G4.2 {A4['G4S_amended']['G4.2']}, G4.3 {A4['G4S_amended']['G4.3']}. pytest: {A4['pytest']['summary']}.")
+    w("")
+
 # ---------------------------------------------------------------- G5
+_g5 = load("g5")
 if _g5a:
     A = _g5a
-    w("## G5 — Small-Δθ test (R1 bars, set-up R5)\n")
-    w(f"**Stage A verdict: {A['verdict']}.** Source: `manifest/g5_stageA.json`, written by "
-      "`scripts/g5/g5_score.py stageA`. Model G4P (pyrazine G3a), I(θ*) = G4's I_s_ref at L3 "
-      f"(sha256 `{A['I_sha256_float64'][:12]}…`), D_dyn from {A['propagator']}, y(θ*) from {A['y_star']}. "
-      "Label (b).\n")
+    w("## G5 — Small-Δθ test (R1 bars, set-up R5, addendum R5a)\n")
+    if _g5:
+        w(f"**G5 verdict: {_g5['verdict']}** (Stage A, scored). Breakdown scale (R1, descriptive): "
+          f"**{_g5['breakdown_scale']}**. Source: `manifest/g5.json`, written by `scripts/g5/g5_score.py final` "
+          f"(git `{_g5['git_commit'][:7]}`).\n")
+    w(f"Stage A source: `manifest/g5_stageA.json`. Model {A['model']}, I(θ*) = G4's I_s_ref at L3 "
+      f"(sha256 `{A['I_sha256_float64'][:12]}…`), directions sha256 `{A['directions_sha256'][:12]}…`, "
+      f"bootstrap seed {A['boot_seed']}. D_dyn from {A['propagator']}; y(θ*) from `{A['y_star']}`. "
+      f"Execution: {A.get('execution', 'laptop (R5)')}. Label {A['label']}.\n")
     w("| ε | n | Spearman ρ | bootstrap 95% CI | median FRHM/D_dyn | ratio range | smallest ‖Δy‖₂ | bars met |")
     w("|---|---|---|---|---|---|---|---|")
     for eps, st in A["scales"].items():
@@ -391,32 +496,153 @@ if _g5a:
           f"{'yes' if st['pass'] else 'no: ' + ', '.join(k for k, v in st['checks'].items() if not v)} |")
     w("\nBars (R1): ρ ≥ 0.99, CI lower bound ≥ 0.98, median ratio in [0.99, 1.01], at both scales.\n")
     pr = A["precision"]
-    fl = pr["floor"]
-    if "noise_floor_2norm" in pr:
-        w(f"* **Precision check (R5):** noise floor = max(repeat {e(fl['repeat_2norm'])}, L3-vs-L4 expm "
-          f"{e(fl['L3_vs_L4_expm_2norm'])}) = {e(pr['noise_floor_2norm'])}; bar 100 × floor = {e(pr['bar_2norm'])}. "
-          + (f"Smallest ‖Δy‖₂ at ε = 1e-4: {e(pr['min_dy2_eps1e-4'])}; over all 400 scored: "
-             f"{e(pr['min_dy2_all_scored'])} → **{'pass' if pr['pass'] else 'BLOCKED'}**." if "pass" in pr else "PENDING."))
-    sp = A["cheb_spot"]
+    if "pass" in pr:
+        w(f"* **Precision check (R5/R5a):** noise floor = max(cluster repeat of y(θ*) {e(pr['floor_a_repeat_2norm'])}, "
+          f"L3-vs-L4 expm {e(pr['floor_b_L3_vs_L4_expm_2norm'])}) = {e(pr['noise_floor_2norm'])}; bar "
+          f"{pr['factor']:g} × floor = {e(pr['bar_2norm'])}. Smallest ‖Δy‖₂ at ε = 1e-4: {e(pr['min_dy2_eps1e-4'])} "
+          f"({pr['min_dy2_eps1e-4_over_floor']:.0f} × floor); over all 400 scored: {e(pr['min_dy2_all_scored'])} "
+          f"→ **{'pass' if pr['pass'] else 'BLOCKED'}**.")
+    sp = A["spot_check_expm"]
     if "max_rel" in sp:
-        w(f"* **Chebyshev spot-check (R5):** 10 ε = 1e-4 directions ({', '.join(map(str, sp['dirs']))}); "
+        w(f"* **expm spot-check (R5a):** 10 ε = 1e-4 directions ({', '.join(map(str, sp['dirs']))}); "
           f"max |D_expm − D_cheb|/D_cheb = {e(sp['max_rel'])} (bar {e(sp['bar'])}) → "
-          f"**{'pass' if sp['pass'] else 'BLOCKED'}**. y_cheb(θ*) vs y_expm(θ*): max abs "
-          f"{e(sp['y_star_cheb_vs_expm_maxabs'])}.")
+          f"**{'pass' if sp['pass'] else 'BLOCKED'}**. y_expm(θ*) vs y_cheb(θ*): max abs "
+          f"{e(sp['y_star_expm_vs_cheb_maxabs'])}.")
     if A.get("blocked_by"):
         w(f"* Blocked by: {', '.join(A['blocked_by'])}.")
+    if _g5 and _g5.get("parity"):
+        w("* **Cluster parity (R5a, before launch):** " + "; ".join(
+            f"{r['run']}: max abs {e(r['max_abs'])}" for r in _g5["parity"]["rows"])
+          + f" (bar {e(_g5['parity']['bar_max_abs'])}).")
     w("* Table 1 rerun: deferred (R5).")
+    for eps, st in A["scales"].items():
+        if st.get("largest_log_ratio_dev"):
+            w(f"* Largest |log FRHM/D_dyn| at ε = {eps}: " + ", ".join(
+                f"dir {t['dir']} ({t['ratio']:.4f})" for t in st["largest_log_ratio_dev"]) + ".")
     if _g5b:
         B_ = _g5b
-        w(f"\n**Stage B (descriptive)**, `manifest/g5_stageB.json`: {B_['propagator']}; GPU validation "
-          f"{'passed' if B_['gpu_validation']['pass'] else 'FAILED'}. Breakdown scale (R1): **{B_['breakdown_scale']}**.\n")
-        w("| ε | source | Spearman ρ | bootstrap 95% CI | median FRHM/D_dyn |\n|---|---|---|---|---|")
+        w(f"\n**Stage B (descriptive)**, `manifest/g5_stageB.json`: {B_['propagator']}. "
+          f"Breakdown scale (R1: median ratio outside [0.9, 1.1] or ρ < 0.9): **{B_['breakdown_scale']}**.\n")
+        w("| ε | Spearman ρ | bootstrap 95% CI | median FRHM/D_dyn | ratio range | breakdown | "
+          "largest deviations (dir: ratio) |\n|---|---|---|---|---|---|---|")
         for eps, st in B_["scales"].items():
             if "spearman_rho" in st:
-                w(f"| {eps} | {st['source']} | {st['spearman_rho']:.6f} | [{st['rho_ci95'][0]:.6f}, "
-                  f"{st['rho_ci95'][1]:.6f}] | {st['median_ratio']:.6f} |")
+                w(f"| {eps} | {st['spearman_rho']:.6f} | [{st['rho_ci95'][0]:.6f}, {st['rho_ci95'][1]:.6f}] | "
+                  f"{st['median_ratio']:.6f} | {st['ratio_min']:.4f}–{st['ratio_max']:.4f} | "
+                  f"{'yes' if st['breakdown'] else 'no'} | "
+                  + ", ".join(f"{t['dir']}: {t['ratio']:.3f}" for t in st.get("largest_log_ratio_dev", [])) + " |")
     else:
-        w("* Stage B (ε ≥ 1e-3, descriptive): not yet run (GPU path, R5).")
+        w("* Stage B (ε ≥ 1e-3, descriptive): not yet run.")
+    _g5x = load("g5_analysis")
+    if _g5x:
+        X, cv = _g5x, _g5x["curvature"]
+        w("\n### G5 analysis — DESCRIPTIVE (no new runs, no bar, nothing re-scored)\n")
+        w(f"Source: `manifest/g5_analysis.json` (`scripts/g5/g5_analysis.py`), label (b). J is G4's L3 tangent-linear "
+          f"Jacobian (`{X['J_source']}`); JᵀJ/σ² reproduces I_s_ref to max rel {e(X['J_vs_I_s_ref_max_rel'])}. "
+          "FRHM = ‖Jδ‖₂/σ exactly, so FRHM/D_dyn = ‖Jδ‖/‖Δy‖.\n")
+        w("![G5 breakdown](figures/g5_breakdown.png)\n")
+        w("| ε | ρ | median ratio | ratio 5–95 % | median ‖Δy − Jδ‖/‖Jδ‖ | 90th pct |\n|---|---|---|---|---|---|")
+        for k_, s_ in X["scales"].items():
+            p_ = s_["ratio_percentiles_5_25_50_75_95"]
+            w(f"| {k_} | {s_['spearman_rho']:.6f} | {s_['median_ratio_recomputed']:.6f} | {p_[0]:.4f}–{p_[4]:.4f} | "
+              f"{s_['median_r_over_L']:.4f} | {s_['p90_r_over_L']:.4f} |")
+        w(f"\n* **Curvature.** r = ‖y(θ*+δ) − y(θ*) − Jδ‖₂. Over ε ≤ {max(cv['fit_scales'])}, the median r has log–log "
+          f"slope {cv['free_slope_log_r_vs_log_eps']:.3f} (2 = purely quadratic). Fit median r = c ε², c = "
+          f"{cv['c_quadratic (median r = c eps^2)']:.3f}; median ‖Jδ‖ = a ε, a = {cv['a_linear (median L = a eps)']:.4f}. "
+          f"r/‖Jδ‖ = (c/a) ε reaches 1 % at ε = {cv['eps_1pct_median']:.2e} and 10 % at ε = {cv['eps_10pct_median']:.2e}. "
+          f"Per direction, (r/‖Jδ‖)/ε has median {cv['per_direction_q=(r/L)/eps']['median']:.3f} and 90th percentile "
+          f"{cv['per_direction_q=(r/L)/eps']['p90']:.3f}: the 10 % radius is {cv['eps_10pct_per_direction_median_p90worst'][0]:.2e} "
+          f"(median direction) and {cv['eps_10pct_per_direction_median_p90worst'][1]:.2e} (90th-percentile direction).")
+        w(f"* **Against the observed breakdown.** The median ratio first leaves ±1 % at ε = "
+          f"{cv['observed_first_scale_median_ratio_outside_1pct']}, and the registered breakdown scale is "
+          f"{cv['observed_breakdown_scale']}, where the median r/‖Jδ‖ is {cv['observed_r_over_L_median_at_breakdown']:.3f}. "
+          f"The first scale with the median ratio outside ±1 % is "
+          f"{cv['observed_first_scale_median_ratio_outside_1pct'] / cv['eps_1pct_median']:.1f}× the 1 % curvature radius "
+          f"and {cv['observed_first_scale_median_ratio_outside_1pct'] / cv['eps_10pct_median']:.2f}× the 10 % radius; "
+          f"the registered breakdown scale is {cv['observed_breakdown_scale'] / cv['eps_10pct_median']:.1f}× the 10 % "
+          "radius. The median ratio tracks only the part of the second-order residual along Jδ, which partly cancels "
+          "across directions, so it moves later than r/‖Jδ‖; the 5–95 % spread and ρ respond first.")
+        for k_, wd in X["worst_directions"].items():
+            w(f"* **Worst 5 directions at ε = {k_}** (weight √I_ii·|δθ_i|, share of the sum; top 3):")
+            for d_ in wd["directions"]:
+                w(f"  * dir {d_['dir']} (ratio {d_['ratio']:.4f}, r/‖Jδ‖ {d_['r_over_L']:.3f}): " +
+                  ", ".join(f"{n_} {v_:.2f}" for n_, v_ in d_["dominant"]))
+            ws, al = wd["mean_share_worst5"], wd["mean_share_all_200"]
+            top = sorted(ws, key=lambda n_: -ws[n_])[:3]
+            w(f"  * Mean share, worst 5 vs all 200: " + ", ".join(f"{n_} {ws[n_]:.2f} vs {al[n_]:.2f}" for n_ in top) + ".")
+    w("")
+
+# ---------------------------------------------------------------- G6
+if _g6:
+    G6 = _g6
+    w("## G6 — I_γγ at γ* = 0 (R1 §G6, set-up R7)\n")
+    w(f"**Verdict: {G6['verdict']}.** Source `manifest/g6.json` (`scripts/g6/g6_score.py`). Model: {G6['model']}. "
+      f"Labels: {G6['label_rule']}.\n")
+    gc = G6.get("generator_check")
+    if gc:
+        w(f"* **Generator check.** (i) current `core/hamiltonian.py`: ∂H/∂γ {gc['current_code']['dH_dgamma']} "
+          f"→ {gc['current_code']['label']}. (ii) old 30 May bytecode: ∂H/∂γ = {gc['old_30May_bytecode']['dH_dgamma']} "
+          f"(max |FD − Q_j²| {e(gc['old_30May_bytecode']['max_abs_dH_dgamma_minus_Qj2'])} over "
+          f"{gc['old_30May_bytecode']['n_checks']} checks; 0 at Q = 0). (iii) published models: "
+          f"{gc['published']['conclusion']} (iv) G6 model: ∂H/∂γ = {gc['g6_model']['dH_dgamma']}.")
+    pa = G6["parity"]
+    if "max_abs" in pa:
+        w(f"* **Parity STOP rule:** {pa['run']} vs {pa['reference']}: max abs {e(pa['max_abs'])} (bar {e(pa['bar'])}) → "
+          f"**{'pass' if pa['pass'] else 'BLOCKED'}**.")
+    w("\n| case | observable | prediction (c) | TL max\\|∂y/∂γ\\| | TL max\\|∂y/∂λ\\| | FD max\\|Δy\\| over h | FD slope (3 largest h) | "
+      "classification | FD vs TL e* (h*) | vs prediction |\n|---|---|---|---|---|---|---|---|---|---|")
+    for c_, v in G6["cases"].items():
+        if v.get("status") != "SCORED":
+            w(f"| ({c_}) | {esc(v['text'])} | {v['prediction']} | PENDING | | | | | | |")
+            continue
+        fdv = v.get("FD_vs_TL")
+        w(f"| ({c_}) | {esc(v['text'])} | {v['prediction']} | {e(v['TL']['max_abs_dy_dgamma'])} | "
+          f"{e(v['TL']['max_abs_dy_dlambda'])} | {e(min(v['FD']['max_abs_dy']))}–{e(max(v['FD']['max_abs_dy']))} | "
+          f"{v['FD']['slope_3_largest_h']:.2f} | **{v['classification']}**"
+          f"{'' if v['consistent'] else ' (TL/FD INCONSISTENT)'} | "
+          f"{(e(fdv['e_star']) + ' (' + format(fdv['h_star'], '.0e') + ')') if fdv else '—'} | **{v['verdict_vs_prediction']}** |")
+    q6 = G6.get("symmetry_breaking_quantification", {})
+    if q6:
+        w("\n**Symmetry-breaking quantification (descriptive).** σ = 0.01 per entry; CRB in eV².\n")
+        w("| case | I_γγ | CRB γ-only | CRB multiparameter | CRB(a + case) | CRB(a + case)/CRB(a) |\n|---|---|---|---|---|---|")
+        for c_, v in q6.items():
+            w(f"| ({c_}) | {e(v['I_gg'])} | {e(v['CRB_gamma_only'])} | {e(v['CRB_multiparameter'])} | "
+              f"{e(v['CRB_a_plus_case'])} | {v['design_gain_ratio_CRB(a+case)/CRB(a)']:g} |")
+        notes = {v["note"] for v in q6.values() if v["note"]}
+        for n_ in notes:
+            w(f"\n{n_}.")
+    on = G6.get("quadratic_onset_case_a", {})
+    if on.get("rows"):
+        w("\n**Quadratic onset, case (a) (descriptive; conjecture G2).**\n")
+        w("| γ* (eV) | I_γγ | I_γγ/γ*² | CRB γ-only |\n|---|---|---|---|")
+        for r_, q_ in zip(on["rows"], on.get("I_gg_over_s2", [None] * len(on["rows"]))):
+            w(f"| {r_['gamma_star']:g} | {e(r_['I_gg'])} | {e(q_) if q_ else '—'} | {e(r_['CRB_gamma_only'])} |")
+        if "slope_log_Igg_vs_log_s" in on:
+            w(f"\nSlope of log I_γγ on log γ*: {on['slope_log_Igg_vs_log_s']:.3f} (∝ s² iff in {on['bar']}) → "
+              f"**{'I_γγ ∝ γ*²' if on['proportional_to_s2'] else 'not ∝ γ*², as registered'}**. The sign of γ is "
+              "invisible (y is even in γ for this start).")
+            if not on["proportional_to_s2"]:
+                ss = np.array([r_["gamma_star"] for r_ in on["rows"]]); ii = np.array([r_["I_gg"] for r_ in on["rows"]])
+                k3 = np.argsort(ss)[:3]
+                s3 = float(np.polyfit(np.log10(ss[k3]), np.log10(ii[k3]), 1)[0])
+                imax = int(np.argmax(ii))
+                w(f"\n*Diagnosis (post-result, descriptive, label (b); the registered outcome above stands):* the "
+                  f"four-point slope is pulled down by the largest γ*. Over the three smallest γ* "
+                  f"({', '.join(f'{x:g}' for x in np.sort(ss)[:3])} eV) the slope is {s3:.2f}, and I_γγ/γ*² falls only "
+                  f"from {e(on['I_gg_over_s2'][int(np.argsort(ss)[0])])} to {e(on['I_gg_over_s2'][int(np.argsort(ss)[2])])}. "
+                  f"I_γγ peaks at γ* = {ss[imax]:g} eV and drops at γ* = {ss.max():g} eV "
+                  f"(I_γγ/γ*² = {e(on['I_gg_over_s2'][int(np.argmax(ss))])}). So the onset is quadratic for small γ*, "
+                  "and the largest γ* is already outside the second-order regime. This is a reading of the four "
+                  "registered points, not a new test; it was not re-run or refitted for the verdict.")
+    bc = G6.get("basis_check_L3_vs_L4", {})
+    if bc:
+        w("\n**Basis check (descriptive), L3 vs L4 (0.5 fs):** " + "; ".join(
+            f"({c_}) γ {e(v['gamma']['rel']) if v['gamma']['rel'] is not None else '0 = 0'}, λ {e(v['lambda']['rel']) if v['lambda']['rel'] is not None else '0 = 0'}"
+            for c_, v in bc.items()) + " (max rel difference of the column).")
+    if G6.get("contradicted"):
+        w(f"\n* **Contradicted predictions:** {', '.join(G6['contradicted'])}. Diagnosis: see below.")
+    elif G6.get("hypothesis"):
+        w(f"\n* **Predictions:** all {len(G6['hypothesis'])} case predictions CONFIRMED; none contradicted.")
     w("")
 
 # ---------------------------------------------------------------- G7
@@ -438,7 +664,13 @@ if _g7:
     for t in _g7["theorems"]:
         w(f"  * `{t['file']}:{t['line']}`: `{t['statement']}`")
     w(f"* What they formalise: {_g7['what_is_formalised']}")
-    w(f"* Comparison with G6: {_g7['G6_comparison']}.\n")
+    w(f"* Comparison with G6 (as recorded in `manifest/g7.json` before G6 ran): {_g7['G6_comparison']}.")
+    if _g6 and _g6.get("hypothesis"):
+        w("* Comparison with G6, now scored (`manifest/g6.json`, descriptive): G6's exact zeros come from the Π = "
+          "(Q_10a → −Q_10a)⊗σ_z selection rule acting on vibronic states, i.e. from ∂H/∂γ being Π-odd, not from "
+          "∂H/∂γ commuting with the observables. The compiled theorems (δH commuting with the observables ⇒ δH = c·1) "
+          "cover a different null (energy shift) and do not formalise G6's mechanism; formalising it is open.")
+    w("")
 
 # ---------------------------------------------------------------- audit follow-ups
 wa, t1, o3 = load("diag_window_analysis"), load("diag_table1_propagator"), load("diag_old3d_discrepancy")

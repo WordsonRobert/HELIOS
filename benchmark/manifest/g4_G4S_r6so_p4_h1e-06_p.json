@@ -1,0 +1,42 @@
+{
+ "script": "scripts/g4/r6_scaling.py",
+ "registration": "R6 (post-result), criterion (iii)",
+ "param": 4,
+ "param_label": "kappa_1A1_mode7",
+ "sign": 1,
+ "h": 1e-06,
+ "npts": [
+  200,
+  120,
+  120
+ ],
+ "dt": 0.005,
+ "edge_norm_max": 3.6228030289648056e-25,
+ "wall_s_this_process": 26343.079956054688,
+ "data": "/scratch/param_user/wordson/g5_data/g4/G4S_r6so_p4_h1e-06_p.npz",
+ "maxrss_MB": 2172.1171875,
+ "source_sha256": "23ea736e75512c0ddbab6a809674d3f6ce9c62a6e9441d64e947cc8b90f10081",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g4/ckpt/G4S_r6so_p4_h1e-06_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 14,
+  "resumes": [],
+  "first_started_at": "2026-12-01 16:00:53"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "cfc0a7b1b9e4576193acbb92ed7afca11a634c4d",
+ "git_worktree_clean": true
+}

@@ -1,4 +1,4 @@
-# Lean scoreboard (auto-generated 2026-11-30 by tools/theory_scoreboard.py)
+# Lean scoreboard (auto-generated 2026-12-01 by tools/theory_scoreboard.py)
 
 Source scan only. **Not a build certificate.** Before citing anything as label (a), run:
 `cd theory && lake exe cache get && lake build` and `#print axioms <name>` (no `sorryAx`).

@@ -13,12 +13,14 @@ G3b  R. Schneider, W. Domcke, Chem. Phys. Lett. 150, 235 (1988),
      Modes (10a, 1, 6a). Values in parentheses in Table 1 (ref. [14]) are NOT used.
 The w/2(-d2 + Q2) kinetic+harmonic term is w(a^+a + 1/2), so no conversion is needed.
 """
+import os
 from pathlib import Path
 
 import numpy as np
 
 BENCH = Path(__file__).resolve().parents[2]
-DATA = Path("/media/wordson22/Expansion/projects2/benchmark_data/g3")
+DATA_ROOT = Path(os.environ.get("HELIOS_DATA", "/media/wordson22/Expansion/projects2/benchmark_data"))   # override: env HELIOS_DATA
+DATA = DATA_ROOT / "g3"
 S1, S2 = 0, 1
 
 MODELS = {

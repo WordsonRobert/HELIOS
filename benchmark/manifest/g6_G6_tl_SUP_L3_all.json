@@ -1,0 +1,72 @@
+{
+ "script": "scripts/g6/runs.py tl",
+ "registration": "R7",
+ "start": "SUP",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "gamma_star": 0.0,
+ "columns": [
+  "E_S1",
+  "E_S2",
+  "kappa_S1_nu6a",
+  "kappa_S1_nu1",
+  "kappa_S1_nu9a",
+  "kappa_S2_nu6a",
+  "kappa_S2_nu1",
+  "kappa_S2_nu9a",
+  "lambda_nu10a",
+  "gamma_nu10a"
+ ],
+ "step_fs": 1.0,
+ "bounds": [
+  -0.8168174904317959,
+  18.42237552143133
+ ],
+ "info": {
+  "cheb_terms_tl": 46,
+  "R": 14.614739833188793,
+  "max_norm_dev": 6.139533326177116e-14
+ },
+ "wall_s_this_process": 19905.19886469841,
+ "data": "/scratch/param_user/wordson/g5_data/g6/G6_tl_SUP_L3_all.npz",
+ "data_sha256": "6a841c2b0d90cbed415267039e9c996a4061cff1167cb7569803244c849f3780",
+ "maxrss_MB": 2549.4921875,
+ "source_sha256": "d5a16c411fc1296a4153e995e6d1b33c7bb293645e64cc38a16ca27dc04ac9ea",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "host": "rbcn023",
+ "slurm": {
+  "SLURM_JOB_ID": "261480",
+  "SLURM_ARRAY_JOB_ID": "261480",
+  "SLURM_ARRAY_TASK_ID": "2",
+  "SLURM_JOB_NODELIST": "rbcn023",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g6/ckpt/G6_tl_SUP_L3_all.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 10,
+  "resumes": [],
+  "first_started_at": "2026-12-01 16:42:36"
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "cfc0a7b1b9e4576193acbb92ed7afca11a634c4d",
+ "git_worktree_clean": true
+}

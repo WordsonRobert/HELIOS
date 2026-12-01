@@ -1,0 +1,97 @@
+{
+ "script": "scripts/g5/runs.py cheb",
+ "method": "matrix-free Chebyshev (helios_ref/cheb.py)",
+ "registration": "R5",
+ "job": "cheb",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 0,
+ "eps": 0.0001,
+ "dir": 3,
+ "dtheta": [
+  3.4228117446106768e-06,
+  2.2676279398753748e-05,
+  7.002967285775841e-07,
+  3.9620965452412275e-07,
+  5.525299500391313e-06,
+  1.081008461224574e-06,
+  6.629295962310168e-07,
+  3.5487896105404765e-06,
+  -4.9593595109942746e-06
+ ],
+ "theta": [
+  -0.4616965771882554,
+  0.4617226762793988,
+  -0.09639929970327142,
+  0.04700039620965452,
+  0.1594055252995004,
+  0.11940108100846122,
+  0.2012006629295962,
+  0.04840354878961054,
+  0.182495040640489
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.103828801926284e-14
+ },
+ "wall_s_this_process": 225.42095303535461,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_cheb_s0_d003.npz",
+ "data_sha256": "d76496227c32f558fa0a629b85949f07381ba4e2829e9f4d12a33df52f05a04d",
+ "maxrss_MB": 523.95703125,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_cheb_s0_d003.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [
+   {
+    "from_step": 106,
+    "checkpoint_saved_at": "2026-12-01 01:27:40",
+    "resumed_at": "2026-12-01 04:30:35"
+   }
+  ],
+  "first_started_at": "2026-12-01 01:27:40"
+ },
+ "resumed": true,
+ "host": "rbcn016",
+ "slurm": {
+  "SLURM_JOB_ID": "261124",
+  "SLURM_ARRAY_JOB_ID": "261123",
+  "SLURM_ARRAY_TASK_ID": "0",
+  "SLURM_JOB_NODELIST": "rbcn016",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "0c958a8504ee145c22086fa8915df9d8119ed8ac",
+ "git_worktree_clean": true
+}

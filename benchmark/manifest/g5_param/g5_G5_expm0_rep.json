@@ -1,0 +1,66 @@
+{
+ "script": "scripts/g5/runs.py expm0",
+ "method": "fock.py sparse H + scipy expm_multiply",
+ "registration": "R5",
+ "job": "expm0",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "theta": [
+  -0.4617,
+  0.4617,
+  -0.0964,
+  0.047,
+  0.1594,
+  0.1194,
+  0.2012,
+  0.0484,
+  0.1825
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "dim": 2254230,
+ "nnz": 19718622,
+ "wall_s_this_process": 2550.050827026367,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_expm0_rep.npz",
+ "data_sha256": "53ccc564d09ead670fa4d63b8df22da0f9e7d58632de688a5c9a0ad63c77df08",
+ "maxrss_MB": 915.78515625,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_expm0_rep.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-12-01 01:26:43"
+ },
+ "resumed": false,
+ "host": "rbcn040",
+ "slurm": {
+  "SLURM_JOB_ID": "260916",
+  "SLURM_ARRAY_JOB_ID": "260915",
+  "SLURM_ARRAY_TASK_ID": "0",
+  "SLURM_JOB_NODELIST": "rbcn040",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "ced68760885e50af8d29b5bceae69829af78a01e",
+ "git_worktree_clean": true
+}

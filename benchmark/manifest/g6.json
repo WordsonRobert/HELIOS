@@ -1,0 +1,1237 @@
+{
+ "script": "scripts/g6/g6_score.py",
+ "registration": "R1 \u00a7G6, set-up R7",
+ "label_rule": "classification (b) (numerical, registered tolerances); mechanism (a) where the Pi argument applies; predictions were (c) before scoring",
+ "params": [
+  "E_S1",
+  "E_S2",
+  "kappa_S1_nu6a",
+  "kappa_S1_nu1",
+  "kappa_S1_nu9a",
+  "kappa_S2_nu6a",
+  "kappa_S2_nu1",
+  "kappa_S2_nu9a",
+  "lambda_nu10a",
+  "gamma_nu10a"
+ ],
+ "theta_star": [
+  -0.4617,
+  0.4617,
+  -0.0964,
+  0.047,
+  0.1594,
+  0.1194,
+  0.2012,
+  0.0484,
+  0.1825,
+  0.0
+ ],
+ "model": "G4P (G3a) + gamma Q_10a^2 sigma_x, gamma* = 0",
+ "sigma": 0.01,
+ "generator_check": {
+  "script": "scripts/g6/generator_check.py",
+  "registration": "R1 \u00a7G6, set-up R7",
+  "current_code": {
+   "file": "core/hamiltonian.py",
+   "sha256": "bb836df1f83b9fe58157e4b0845e52ebb026a3d472c428acd69aa8de027ced4e",
+   "last_commit": "ce25d27d0a491c43ca13f4919ce31b7df27ccb27",
+   "build_H_arguments": [
+    "Q",
+    "E_s",
+    "kappa",
+    "lam"
+   ],
+   "gamma_referenced_in_build_H": false,
+   "load_params_loads_gamma": true,
+   "statement": "H_ij(Q) = delta_ij [E_i + sum_m kappa_mi Q_m] + sum_m lam_mij Q_m (docstring and body). gamma is read from the h5 file by load_params but is not an argument of build_H and never enters H.",
+   "dH_dgamma": "identically 0",
+   "label": "PARAMETERISATION ARTEFACT (R1): any I_gg = 0 from this code is trivial",
+   "evidence_label": "(a) by inspection of the source (ast)"
+  },
+  "old_30May_bytecode": {
+   "file": "benchmark/evidence/old_pyc/core/_ham30.pyc (30 May core/hamiltonian.py, line 54)",
+   "sha256": "410ce6b6b4056d526ae3e3d47e9ef06852d217ee609a9202a49c6ad923c2c0db",
+   "function": "build_H_KDC_general(E_states, omegas, kappas, lambdas, gammas, Q_vec)",
+   "statement": "off-diagonal coupling_nm(Q) = sum_j lambda_nm,j Q_j + sum_j gamma_nm,j Q_j^2 (disassembly lines 52-56); gamma enters linearly, not as gamma^2.",
+   "n_checks": 20,
+   "max_abs_dH_dgamma_minus_Qj2": 2.7644553313166398e-14,
+   "max_abs_diag_dH": 0.0,
+   "dH_dgamma_at_Q0": 0.0,
+   "dH_dgamma": "Q_j^2 (x) sigma_x (nonzero at gamma = 0)",
+   "note": "As a function of the nuclear coordinate this is not 0. The old frozen-nuclei propagators evaluate H at fixed sampled Q; at Q = 0 the off-diagonal term vanishes (G1 root cause).",
+   "label": "not a parameterisation artefact (dH/dgamma != 0)",
+   "evidence_label": "(a) reproduced by running the bytecode",
+   "rows": [
+    {
+     "Q": [
+      0.3175613880427056,
+      0.9783193146180591,
+      0.09664982315313289,
+      -0.8641796241657647
+     ],
+     "j": 0,
+     "dH_offdiag": 0.10084523517561728,
+     "Q_j_sq": 0.10084523517560985,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.3175613880427056,
+      0.9783193146180591,
+      0.09664982315313289,
+      -0.8641796241657647
+     ],
+     "j": 1,
+     "dH_offdiag": 0.9571086813547347,
+     "Q_j_sq": 0.9571086813547489,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.3175613880427056,
+      0.9783193146180591,
+      0.09664982315313289,
+      -0.8641796241657647
+     ],
+     "j": 2,
+     "dH_offdiag": 0.009341188315525883,
+     "Q_j_sq": 0.009341188315531863,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.3175613880427056,
+      0.9783193146180591,
+      0.09664982315313289,
+      -0.8641796241657647
+     ],
+     "j": 3,
+     "dH_offdiag": 0.7468064228232651,
+     "Q_j_sq": 0.7468064228232822,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "check": "Q = 0",
+     "dH_offdiag_at_Q0": 0.0
+    },
+    {
+     "Q": [
+      -0.22550640822794082,
+      -0.5920500623974488,
+      0.6876579993356501,
+      -0.8322577257242083
+     ],
+     "j": 0,
+     "dH_offdiag": 0.05085314015185194,
+     "Q_j_sq": 0.0508531401518667,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      -0.22550640822794082,
+      -0.5920500623974488,
+      0.6876579993356501,
+      -0.8322577257242083
+     ],
+     "j": 1,
+     "dH_offdiag": 0.3505232763847954,
+     "Q_j_sq": 0.35052327638482306,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      -0.22550640822794082,
+      -0.5920500623974488,
+      0.6876579993356501,
+      -0.8322577257242083
+     ],
+     "j": 2,
+     "dH_offdiag": 0.47287352405028793,
+     "Q_j_sq": 0.4728735240503089,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      -0.22550640822794082,
+      -0.5920500623974488,
+      0.6876579993356501,
+      -0.8322577257242083
+     ],
+     "j": 3,
+     "dH_offdiag": 0.6926529220276367,
+     "Q_j_sq": 0.6926529220276315,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "check": "Q = 0",
+     "dH_offdiag_at_Q0": 0.0
+    },
+    {
+     "Q": [
+      0.6619369287292379,
+      0.917144494625448,
+      1.1292724045906748,
+      -1.169725452588244
+     ],
+     "j": 0,
+     "dH_offdiag": 0.4381604976154696,
+     "Q_j_sq": 0.4381604976154962,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.6619369287292379,
+      0.917144494625448,
+      1.1292724045906748,
+      -1.169725452588244
+     ],
+     "j": 1,
+     "dH_offdiag": 0.8411540240217952,
+     "Q_j_sq": 0.8411540240217684,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.6619369287292379,
+      0.917144494625448,
+      1.1292724045906748,
+      -1.169725452588244
+     ],
+     "j": 2,
+     "dH_offdiag": 1.27525616377,
+     "Q_j_sq": 1.2752561637700046,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.6619369287292379,
+      0.917144494625448,
+      1.1292724045906748,
+      -1.169725452588244
+     ],
+     "j": 3,
+     "dH_offdiag": 1.368257634432768,
+     "Q_j_sq": 1.368257634432772,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "check": "Q = 0",
+     "dH_offdiag_at_Q0": 0.0
+    },
+    {
+     "Q": [
+      0.49112907606886835,
+      0.9959060085004617,
+      -1.5174512378066325,
+      -1.144967510857866
+     ],
+     "j": 0,
+     "dH_offdiag": 0.24120776936026322,
+     "Q_j_sq": 0.24120776936026028,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.49112907606886835,
+      0.9959060085004617,
+      -1.5174512378066325,
+      -1.144967510857866
+     ],
+     "j": 1,
+     "dH_offdiag": 0.9918287777673229,
+     "Q_j_sq": 0.9918287777673218,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.49112907606886835,
+      0.9959060085004617,
+      -1.5174512378066325,
+      -1.144967510857866
+     ],
+     "j": 2,
+     "dH_offdiag": 2.302658259120877,
+     "Q_j_sq": 2.3026582591208813,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.49112907606886835,
+      0.9959060085004617,
+      -1.5174512378066325,
+      -1.144967510857866
+     ],
+     "j": 3,
+     "dH_offdiag": 1.3109506009200689,
+     "Q_j_sq": 1.3109506009200578,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "check": "Q = 0",
+     "dH_offdiag_at_Q0": 0.0
+    },
+    {
+     "Q": [
+      -1.0169994640149218,
+      0.827908371097857,
+      -0.08543321089657195,
+      -0.9005544130410228
+     ],
+     "j": 0,
+     "dH_offdiag": 1.0342879098066415,
+     "Q_j_sq": 1.0342879098066382,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      -1.0169994640149218,
+      0.827908371097857,
+      -0.08543321089657195,
+      -0.9005544130410228
+     ],
+     "j": 1,
+     "dH_offdiag": 0.6854322709339,
+     "Q_j_sq": 0.6854322709339069,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      -1.0169994640149218,
+      0.827908371097857,
+      -0.08543321089657195,
+      -0.9005544130410228
+     ],
+     "j": 2,
+     "dH_offdiag": 0.007298833524099768,
+     "Q_j_sq": 0.00729883352409814,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      -1.0169994640149218,
+      0.827908371097857,
+      -0.08543321089657195,
+      -0.9005544130410228
+     ],
+     "j": 3,
+     "dH_offdiag": 0.8109982508476554,
+     "Q_j_sq": 0.8109982508476611,
+     "dH_diag_max": 0.0
+    },
+    {
+     "Q": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "check": "Q = 0",
+     "dH_offdiag_at_Q0": 0.0
+    }
+   ]
+  },
+  "published": {
+   "pyrazine": [
+    {
+     "source": "Worth, Meyer & Cederbaum, J. Chem. Phys. 105, 4412 (1996), doi:10.1063/1.472327, Eq. (10) and Table I (the G3a/G4P model)",
+     "gamma": "no quadratic term of any kind: H = H0 + diag(-D, D) + lambda Q_10a sigma_x + sum_T kappa Q_T. An off-diagonal gamma Q_10a^2 sigma_x is absent (its value is 0 by omission)."
+    },
+    {
+     "source": "Schneider & Domcke, Chem. Phys. Lett. 150, 235 (1988), doi:10.1016/0009-2614(88)80034-4, Eq. (1a,b)",
+     "gamma": "no quadratic term; off-diagonal lambda Q_10a only."
+    },
+    {
+     "source": "Hahn & Stock, Phys. Chem. Chem. Phys. 3, 2331 (2001), doi:10.1039/b100168j, Eqs. (15)-(19) and Table 1",
+     "gamma": "quadratic terms only on the diagonal: h_nn = E_n + h0 + sum_j kappa_j^(n) q_j + gamma_j^(n) q_j^2 (Eq. 17), with gamma_10a^(1) = gamma_10a^(2) = -0.0180 eV (S1, S2); the S1-S2 coupling is h_12 = lambda q_10a only (Eq. 18). No off-diagonal q_10a^2 term."
+    }
+   ],
+   "butatriene_cation": [
+    {
+     "source": "Cattarius, Worth, Meyer & Cederbaum, J. Chem. Phys. 115, 2088 (2001), doi:10.1063/1.1384872",
+     "gamma": "linear, quadratic and bilinear vibronic coupling (abstract). Whether any off-diagonal quadratic term on the torsion appears in their tables was not verified here from the full text: label (c)."
+    }
+   ],
+   "selection_rule": "S1 (B3u) x S2 (B2u) = B1g in D2h pyrazine; Q_10a is b1g, so Q_10a^2 is ag and <S1| d2H/dQ_10a^2 |S2> must transform as B1g: it vanishes by symmetry. The same holds for X 2B2g / A 2B2u of the butatriene cation with the au torsion (Q^2 is ag, B2g x B2u = Au). Label (a) given the point-group assignments.",
+   "conclusion": "In the published models gamma (off-diagonal Q_c^2 sigma_x) is a symmetry-forbidden term with value 0; it is not a parameter of those models. Added as a parameter (as here), dH/dgamma = Q_c^2 sigma_x != 0 at gamma = 0, so I_gg = 0 there is not a parameterisation artefact; the published diagonal gamma (Hahn & Stock) commutes with Pi and is a different parameter."
+  },
+  "g6_model": {
+   "file": "helios_ref/g6ext.py",
+   "dH_dgamma": "sigma_x (x) Q_10a^2 (exact single-mode Q^2), for every gamma",
+   "check_vs_fock_dH_W2_maxabs": 1.831026719408895e-15,
+   "nonzero": true,
+   "parameter_list": [
+    "E_S1",
+    "E_S2",
+    "kappa_S1_nu6a",
+    "kappa_S1_nu1",
+    "kappa_S1_nu9a",
+    "kappa_S2_nu6a",
+    "kappa_S2_nu1",
+    "kappa_S2_nu9a",
+    "lambda_nu10a",
+    "gamma_nu10a"
+   ],
+   "gamma_star": 0.0
+  },
+  "env": {
+   "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+   "python": "3.11.15",
+   "numpy": "1.26.4",
+   "scipy": "1.17.1",
+   "prefix": "/home/wordson22/miniconda3/envs/helios"
+  },
+  "git_commit": "d193206b9f6e0a69e3aad0c89b72dcf08c9b45fd",
+  "git_worktree_clean": true
+ },
+ "parity": {
+  "run": "G6_plain_S2_g0",
+  "reference": "manifest/g5_param/g5_G5_cheb0.json (G4P y(theta*), Chebyshev L3)",
+  "max_abs": 1.2079226507921703e-13,
+  "bar": 1e-12,
+  "pass": true
+ },
+ "cases": {
+  "a": {
+   "case": "a",
+   "text": "|S2>|0>, populations",
+   "start": "S2",
+   "observable": "pops",
+   "prediction": "zero",
+   "TL": {
+    "max_abs_dy_dgamma": 0.0,
+    "max_abs_dy_dlambda": 6.030896760349001,
+    "ratio": 0.0,
+    "note": null,
+    "bar_ratio": 1e-12,
+    "zero": true
+   },
+   "FD": {
+    "h": [
+     0.01,
+     0.003,
+     0.001,
+     0.0003,
+     0.0001,
+     3e-05,
+     1e-05,
+     3e-06,
+     1e-06,
+     3e-07,
+     1e-07
+    ],
+    "max_abs_J_FD": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_abs_dy": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "roundoff_bar_dy": 1e-12,
+    "alpha_roundoff_all_h": true,
+    "slope_3_largest_h": 1.6874921026219306e-15,
+    "beta_O_h2_then_roundoff": false,
+    "zero": true
+   },
+   "classification": "exact zero",
+   "consistent": true,
+   "verdict_vs_prediction": "CONFIRMED",
+   "I_gg": 0.0,
+   "status": "SCORED"
+  },
+  "b": {
+   "case": "b",
+   "text": "|S1>|0>, populations",
+   "start": "S1",
+   "observable": "pops",
+   "prediction": "zero",
+   "TL": {
+    "max_abs_dy_dgamma": 0.0,
+    "max_abs_dy_dlambda": 2.493750487153712,
+    "ratio": 0.0,
+    "note": null,
+    "bar_ratio": 1e-12,
+    "zero": true
+   },
+   "FD": {
+    "h": [
+     0.01,
+     0.003,
+     0.001,
+     0.0003,
+     0.0001,
+     3e-05,
+     1e-05,
+     3e-06,
+     1e-06,
+     3e-07,
+     1e-07
+    ],
+    "max_abs_J_FD": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_abs_dy": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "roundoff_bar_dy": 1e-12,
+    "alpha_roundoff_all_h": true,
+    "slope_3_largest_h": 1.6874921026219306e-15,
+    "beta_O_h2_then_roundoff": false,
+    "zero": true
+   },
+   "classification": "exact zero",
+   "consistent": true,
+   "verdict_vs_prediction": "CONFIRMED",
+   "I_gg": 0.0,
+   "status": "SCORED"
+  },
+  "c": {
+   "case": "c",
+   "text": "(|S1>+|S2>)/sqrt2 |0>, populations",
+   "start": "SUP",
+   "observable": "pops",
+   "prediction": "nonzero",
+   "TL": {
+    "max_abs_dy_dgamma": 1.1958412966729193,
+    "max_abs_dy_dlambda": 3.201298287025143,
+    "ratio": 0.3735488509520222,
+    "note": null,
+    "bar_ratio": 1e-12,
+    "zero": false
+   },
+   "FD": {
+    "h": [
+     0.01,
+     0.003,
+     0.001,
+     0.0003,
+     0.0001,
+     3e-05,
+     1e-05,
+     3e-06,
+     1e-06,
+     3e-07,
+     1e-07
+    ],
+    "max_abs_J_FD": [
+     0.9054138280946693,
+     1.1790324765866462,
+     1.1947053116510564,
+     1.1957464537615028,
+     1.195830830694189,
+     1.195840355505684,
+     1.1958411921197953,
+     1.195841287252956,
+     1.1958412958409936,
+     1.1958412972819707,
+     1.1958413170809479
+    ],
+    "max_abs_dy": [
+     0.018108276561893386,
+     0.007074194859519878,
+     0.002389410623302113,
+     0.0007174478722569017,
+     0.0002391661661388378,
+     7.175042133034104e-05,
+     2.3916823842395907e-05,
+     7.175047723517736e-06,
+     2.3916825916819873e-06,
+     7.175047783691824e-07,
+     2.391682634161896e-07
+    ],
+    "roundoff_bar_dy": 1e-12,
+    "alpha_roundoff_all_h": false,
+    "slope_3_largest_h": -0.12199019480593838,
+    "beta_O_h2_then_roundoff": false,
+    "zero": false
+   },
+   "classification": "nonzero",
+   "consistent": true,
+   "FD_vs_TL": {
+    "e_h": [
+     0.868641094815762,
+     0.10540445241219627,
+     0.012237444687519191,
+     0.0011077865874385493,
+     0.000123151419487247,
+     1.1084312823131747e-05,
+     1.2316068935254947e-06,
+     1.1081694174519401e-07,
+     1.2499030635320394e-08,
+     2.865257437358459e-09,
+     2.493397312557119e-08
+    ],
+    "h_star": 3e-07,
+    "e_star": 2.865257437358459e-09,
+    "bar": 1e-05,
+    "pass": true
+   },
+   "verdict_vs_prediction": "CONFIRMED",
+   "I_gg": 289237.83581691165,
+   "status": "SCORED"
+  },
+  "d1": {
+   "case": "d1",
+   "text": "|S2> x |1>_10a, populations",
+   "start": "S2n1",
+   "observable": "pops",
+   "prediction": "zero",
+   "TL": {
+    "max_abs_dy_dgamma": 0.0,
+    "max_abs_dy_dlambda": 8.449347171187128,
+    "ratio": 0.0,
+    "note": null,
+    "bar_ratio": 1e-12,
+    "zero": true
+   },
+   "FD": {
+    "h": [
+     0.01,
+     0.003,
+     0.001,
+     0.0003,
+     0.0001,
+     3e-05,
+     1e-05,
+     3e-06,
+     1e-06,
+     3e-07,
+     1e-07
+    ],
+    "max_abs_J_FD": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_abs_dy": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "roundoff_bar_dy": 1e-12,
+    "alpha_roundoff_all_h": true,
+    "slope_3_largest_h": 1.6874921026219306e-15,
+    "beta_O_h2_then_roundoff": false,
+    "zero": true
+   },
+   "classification": "exact zero",
+   "consistent": true,
+   "verdict_vs_prediction": "CONFIRMED",
+   "I_gg": 0.0,
+   "status": "SCORED"
+  },
+  "d2": {
+   "case": "d2",
+   "text": "|S2> x coherent(<Q_10a> = 1.0), populations",
+   "start": "S2coh",
+   "observable": "pops",
+   "prediction": "nonzero",
+   "TL": {
+    "max_abs_dy_dgamma": 4.902025309686104,
+    "max_abs_dy_dlambda": 5.581322822836227,
+    "ratio": 0.8782909473770721,
+    "note": null,
+    "bar_ratio": 1e-12,
+    "zero": false
+   },
+   "FD": {
+    "h": [
+     0.01,
+     0.003,
+     0.001,
+     0.0003,
+     0.0001,
+     3e-05,
+     1e-05,
+     3e-06,
+     1e-06,
+     3e-07,
+     1e-07
+    ],
+    "max_abs_J_FD": [
+     4.4373098262997415,
+     4.8612521401579,
+     4.897596081390384,
+     4.9016277392820164,
+     4.901981145582629,
+     4.902021335020934,
+     4.902024868067012,
+     4.902025269930739,
+     4.902025305841828,
+     4.902025309191002,
+     4.902025312197855
+    ],
+    "max_abs_dy": [
+     0.08874619652599483,
+     0.0291675128409474,
+     0.00979519216278077,
+     0.0029409766435692097,
+     0.0009803962291165258,
+     0.00029412128010125604,
+     9.804049736134024e-05,
+     2.9412151619584437e-05,
+     9.804050611683657e-06,
+     2.9412151855146007e-06,
+     9.80405062439571e-07
+    ],
+    "roundoff_bar_dy": 1e-12,
+    "alpha_roundoff_all_h": false,
+    "slope_3_largest_h": -0.043388022965325006,
+    "beta_O_h2_then_roundoff": false,
+    "zero": false
+   },
+   "classification": "nonzero",
+   "consistent": true,
+   "FD_vs_TL": {
+    "e_h": [
+     0.527854409971863,
+     0.07725665732678699,
+     0.012212808430766279,
+     0.001153689461867796,
+     0.00012874876080037144,
+     1.1593159852139867e-05,
+     1.288185943750764e-06,
+     1.1594896810296998e-07,
+     1.2990016422870528e-08,
+     1.1635212434663077e-09,
+     2.102105919558368e-09
+    ],
+    "h_star": 3e-07,
+    "e_star": 1.1635212434663077e-09,
+    "bar": 1e-05,
+    "pass": true
+   },
+   "verdict_vs_prediction": "CONFIRMED",
+   "I_gg": 6496842.528235019,
+   "status": "SCORED"
+  },
+  "e1": {
+   "case": "e1",
+   "text": "Re rho_12(t) from |S2>|0>",
+   "start": "S2",
+   "observable": "rerho",
+   "prediction": "nonzero",
+   "TL": {
+    "max_abs_dy_dgamma": 13.522491423350068,
+    "max_abs_dy_dlambda": 0.0,
+    "ratio": null,
+    "note": "reference column dy/dlambda is identically 0 for this observable; the registered bar 1e-12*max|dy/dlambda| = 0, so the TL part holds only for an exact 0 (scoring fix after first run: display ratio only, rule unchanged)",
+    "bar_ratio": 1e-12,
+    "zero": false
+   },
+   "FD": {
+    "h": [
+     0.01,
+     0.003,
+     0.001,
+     0.0003,
+     0.0001,
+     3e-05,
+     1e-05,
+     3e-06,
+     1e-06,
+     3e-07,
+     1e-07
+    ],
+    "max_abs_J_FD": [
+     13.87105927562455,
+     13.557765933102022,
+     13.525872827668213,
+     13.522797555907708,
+     13.522525455708466,
+     13.52249448644275,
+     13.522491763695418,
+     13.522491453981155,
+     13.522491426753541,
+     13.522491423656355,
+     13.52249142338412
+    ],
+    "max_abs_dy": [
+     0.277421185512491,
+     0.08134659559861214,
+     0.027051745655336426,
+     0.008113678533544624,
+     0.0027045050911416934,
+     0.0008113496691865649,
+     0.0002704498352739084,
+     8.113494872388694e-05,
+     2.704498285350708e-05,
+     8.113494854193813e-06,
+     2.7044982846768236e-06
+    ],
+    "roundoff_bar_dy": 1e-12,
+    "alpha_roundoff_all_h": false,
+    "slope_3_largest_h": 0.01107232710210313,
+    "beta_O_h2_then_roundoff": false,
+    "zero": false
+   },
+   "classification": "nonzero",
+   "consistent": true,
+   "FD_vs_TL": {
+    "e_h": [
+     0.3471525311457445,
+     0.03070926906533099,
+     0.0033596411444220217,
+     0.00030180097832769486,
+     3.352787899960189e-05,
+     3.0174521365070457e-06,
+     3.3527190466833857e-07,
+     3.0174463901417354e-08,
+     3.352718452101005e-09,
+     3.0174482752026937e-10,
+     3.352679437250503e-11
+    ],
+    "h_star": 1e-07,
+    "e_star": 3.352679437250503e-11,
+    "bar": 1e-05,
+    "pass": true
+   },
+   "verdict_vs_prediction": "CONFIRMED",
+   "I_gg": 45906841.68156725,
+   "status": "SCORED"
+  },
+  "e2": {
+   "case": "e2",
+   "text": "|<psi0|psi(t)>|^2 from |S2>|0>",
+   "start": "S2",
+   "observable": "auto",
+   "prediction": "zero",
+   "TL": {
+    "max_abs_dy_dgamma": 0.0,
+    "max_abs_dy_dlambda": 2.206845444125729,
+    "ratio": 0.0,
+    "note": null,
+    "bar_ratio": 1e-12,
+    "zero": true
+   },
+   "FD": {
+    "h": [
+     0.01,
+     0.003,
+     0.001,
+     0.0003,
+     0.0001,
+     3e-05,
+     1e-05,
+     3e-06,
+     1e-06,
+     3e-07,
+     1e-07
+    ],
+    "max_abs_J_FD": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_abs_dy": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "roundoff_bar_dy": 1e-12,
+    "alpha_roundoff_all_h": true,
+    "slope_3_largest_h": 1.6874921026219306e-15,
+    "beta_O_h2_then_roundoff": false,
+    "zero": true
+   },
+   "classification": "exact zero",
+   "consistent": true,
+   "verdict_vs_prediction": "CONFIRMED",
+   "I_gg": 0.0,
+   "status": "SCORED"
+  }
+ },
+ "symmetry_breaking_quantification": {
+  "c": {
+   "I_gg": 289237.83581691165,
+   "CRB_gamma_only": 3.4573623370387918e-06,
+   "CRB_multiparameter": 5.600594245473527e-06,
+   "CRB_a_plus_case": 3.7930819992358565e-06,
+   "CRB_a": Infinity,
+   "design_gain_ratio_CRB(a+case)/CRB(a)": 0.0,
+   "note": "CRB(a) = inf (I_gg(a) = 0 exactly), so the ratio is 0: gamma is invisible without the case"
+  },
+  "d2": {
+   "I_gg": 6496842.528235019,
+   "CRB_gamma_only": 1.5392092322601936e-07,
+   "CRB_multiparameter": 3.4655237263784325e-07,
+   "CRB_a_plus_case": 2.1800354080579726e-07,
+   "CRB_a": Infinity,
+   "design_gain_ratio_CRB(a+case)/CRB(a)": 0.0,
+   "note": "CRB(a) = inf (I_gg(a) = 0 exactly), so the ratio is 0: gamma is invisible without the case"
+  },
+  "e1": {
+   "I_gg": 45906841.68156725,
+   "CRB_gamma_only": 2.1783245445994712e-08,
+   "CRB_multiparameter": 2.1783245445994712e-08,
+   "CRB_a_plus_case": 2.1783245445994712e-08,
+   "CRB_a": Infinity,
+   "design_gain_ratio_CRB(a+case)/CRB(a)": 0.0,
+   "note": "CRB(a) = inf (I_gg(a) = 0 exactly), so the ratio is 0: gamma is invisible without the case"
+  }
+ },
+ "quadratic_onset_case_a": {
+  "rows": [
+   {
+    "gamma_star": 0.001,
+    "I_gg": 807232.6257475258,
+    "CRB_gamma_only": 1.2388002765299096e-06
+   },
+   {
+    "gamma_star": 0.003,
+    "I_gg": 6812776.350926163,
+    "CRB_gamma_only": 1.4678303653165645e-07
+   },
+   {
+    "gamma_star": 0.01,
+    "I_gg": 57326465.37383735,
+    "CRB_gamma_only": 1.74439500757425e-08
+   },
+   {
+    "gamma_star": 0.03,
+    "I_gg": 22508623.618625056,
+    "CRB_gamma_only": 4.4427416662320345e-08
+   }
+  ],
+  "slope_log_Igg_vs_log_s": 1.0665287084810147,
+  "bar": [
+   1.8,
+   2.2
+  ],
+  "proportional_to_s2": false,
+  "I_gg_over_s2": [
+   807232625747.5259,
+   756975150102.907,
+   573264653738.3735,
+   25009581798.472286
+  ]
+ },
+ "basis_check_L3_vs_L4": {
+  "a": {
+   "gamma": {
+    "max_abs_L4": 0.0,
+    "max_abs_diff_L3_L4": 0.0,
+    "rel": null
+   },
+   "lambda": {
+    "max_abs_L4": 6.030896872016345,
+    "max_abs_diff_L3_L4": 5.925044269439184e-06,
+    "rel": 9.824482817691142e-07
+   }
+  },
+  "e1": {
+   "gamma": {
+    "max_abs_L4": 13.522491424537929,
+    "max_abs_diff_L3_L4": 6.777566659899037e-06,
+    "rel": 5.012069482699361e-07
+   },
+   "lambda": {
+    "max_abs_L4": 0.0,
+    "max_abs_diff_L3_L4": 0.0,
+    "rel": null
+   }
+  },
+  "e2": {
+   "gamma": {
+    "max_abs_L4": 0.0,
+    "max_abs_diff_L3_L4": 0.0,
+    "rel": null
+   },
+   "lambda": {
+    "max_abs_L4": 2.2068454429745685,
+    "max_abs_diff_L3_L4": 1.1511605002567649e-09,
+    "rel": 5.216316819655189e-10
+   }
+  },
+  "b": {
+   "gamma": {
+    "max_abs_L4": 0.0,
+    "max_abs_diff_L3_L4": 0.0,
+    "rel": null
+   },
+   "lambda": {
+    "max_abs_L4": 2.493750502936505,
+    "max_abs_diff_L3_L4": 8.625505862891458e-07,
+    "rel": 3.458848771252189e-07
+   }
+  },
+  "c": {
+   "gamma": {
+    "max_abs_L4": 1.1958401631038882,
+    "max_abs_diff_L3_L4": 4.410422506373468e-06,
+    "rel": 3.688137129401895e-06
+   },
+   "lambda": {
+    "max_abs_L4": 3.2012969210850084,
+    "max_abs_diff_L3_L4": 3.029616007843572e-06,
+    "rel": 9.463714496113503e-07
+   }
+  },
+  "d1": {
+   "gamma": {
+    "max_abs_L4": 0.0,
+    "max_abs_diff_L3_L4": 0.0,
+    "rel": null
+   },
+   "lambda": {
+    "max_abs_L4": 8.449354553607586,
+    "max_abs_diff_L3_L4": 9.061745136018651e-05,
+    "rel": 1.0724777944310071e-05
+   }
+  },
+  "d2": {
+   "gamma": {
+    "max_abs_L4": 4.902048817614294,
+    "max_abs_diff_L3_L4": 0.006207456583181559,
+    "rel": 0.001266298401777764
+   },
+   "lambda": {
+    "max_abs_L4": 5.580946796803926,
+    "max_abs_diff_L3_L4": 0.002600724548589284,
+    "rel": 0.0004660005986938733
+   }
+  }
+ },
+ "method_failures": [],
+ "hypothesis": {
+  "a": "CONFIRMED",
+  "b": "CONFIRMED",
+  "c": "CONFIRMED",
+  "d1": "CONFIRMED",
+  "d2": "CONFIRMED",
+  "e1": "CONFIRMED",
+  "e2": "CONFIRMED"
+ },
+ "contradicted": [],
+ "verdict": "PASS",
+ "manifest_provenance": {
+  "G6_plain_S2_g0": "helios env recorded",
+  "G6_tl_S2_L3_all": "helios env recorded",
+  "G6_tl_S1_L3_all": "helios env recorded",
+  "G6_tl_SUP_L3_all": "helios env recorded",
+  "G6_tl_S2n1_L3_all": "helios env recorded",
+  "G6_tl_S2coh_L3_all": "helios env recorded",
+  "G6_fd_S2_h0_p": "helios env recorded",
+  "G6_fd_S2_h0_m": "helios env recorded",
+  "G6_fd_S2_h1_p": "helios env recorded",
+  "G6_fd_S2_h1_m": "helios env recorded",
+  "G6_fd_S2_h2_p": "helios env recorded",
+  "G6_fd_S2_h2_m": "helios env recorded",
+  "G6_fd_S2_h3_p": "helios env recorded",
+  "G6_fd_S2_h3_m": "helios env recorded",
+  "G6_fd_S2_h4_p": "helios env recorded",
+  "G6_fd_S2_h4_m": "helios env recorded",
+  "G6_fd_S2_h5_p": "helios env recorded",
+  "G6_fd_S2_h5_m": "helios env recorded",
+  "G6_fd_S2_h6_p": "helios env recorded",
+  "G6_fd_S2_h6_m": "helios env recorded",
+  "G6_fd_S2_h7_p": "helios env recorded",
+  "G6_fd_S2_h7_m": "helios env recorded",
+  "G6_fd_S2_h8_p": "helios env recorded",
+  "G6_fd_S2_h8_m": "helios env recorded",
+  "G6_fd_S2_h9_p": "helios env recorded",
+  "G6_fd_S2_h9_m": "helios env recorded",
+  "G6_fd_S2_h10_p": "helios env recorded",
+  "G6_fd_S2_h10_m": "helios env recorded",
+  "G6_fd_S1_h0_p": "helios env recorded",
+  "G6_fd_S1_h0_m": "helios env recorded",
+  "G6_fd_S1_h1_p": "helios env recorded",
+  "G6_fd_S1_h1_m": "helios env recorded",
+  "G6_fd_S1_h2_p": "helios env recorded",
+  "G6_fd_S1_h2_m": "helios env recorded",
+  "G6_fd_S1_h3_p": "helios env recorded",
+  "G6_fd_S1_h3_m": "helios env recorded",
+  "G6_fd_S1_h4_p": "helios env recorded",
+  "G6_fd_S1_h4_m": "helios env recorded",
+  "G6_fd_S1_h5_p": "helios env recorded",
+  "G6_fd_S1_h5_m": "helios env recorded",
+  "G6_fd_S1_h6_p": "helios env recorded",
+  "G6_fd_S1_h6_m": "helios env recorded",
+  "G6_fd_S1_h7_p": "helios env recorded",
+  "G6_fd_S1_h7_m": "helios env recorded",
+  "G6_fd_S1_h8_p": "helios env recorded",
+  "G6_fd_S1_h8_m": "helios env recorded",
+  "G6_fd_S1_h9_p": "helios env recorded",
+  "G6_fd_S1_h9_m": "helios env recorded",
+  "G6_fd_S1_h10_p": "helios env recorded",
+  "G6_fd_S1_h10_m": "helios env recorded",
+  "G6_fd_SUP_h0_p": "helios env recorded",
+  "G6_fd_SUP_h0_m": "helios env recorded",
+  "G6_fd_SUP_h1_p": "helios env recorded",
+  "G6_fd_SUP_h1_m": "helios env recorded",
+  "G6_fd_SUP_h2_p": "helios env recorded",
+  "G6_fd_SUP_h2_m": "helios env recorded",
+  "G6_fd_SUP_h3_p": "helios env recorded",
+  "G6_fd_SUP_h3_m": "helios env recorded",
+  "G6_fd_SUP_h4_p": "helios env recorded",
+  "G6_fd_SUP_h4_m": "helios env recorded",
+  "G6_fd_SUP_h5_p": "helios env recorded",
+  "G6_fd_SUP_h5_m": "helios env recorded",
+  "G6_fd_SUP_h6_p": "helios env recorded",
+  "G6_fd_SUP_h6_m": "helios env recorded",
+  "G6_fd_SUP_h7_p": "helios env recorded",
+  "G6_fd_SUP_h7_m": "helios env recorded",
+  "G6_fd_SUP_h8_p": "helios env recorded",
+  "G6_fd_SUP_h8_m": "helios env recorded",
+  "G6_fd_SUP_h9_p": "helios env recorded",
+  "G6_fd_SUP_h9_m": "helios env recorded",
+  "G6_fd_SUP_h10_p": "helios env recorded",
+  "G6_fd_SUP_h10_m": "helios env recorded",
+  "G6_fd_S2n1_h0_p": "helios env recorded",
+  "G6_fd_S2n1_h0_m": "helios env recorded",
+  "G6_fd_S2n1_h1_p": "helios env recorded",
+  "G6_fd_S2n1_h1_m": "helios env recorded",
+  "G6_fd_S2n1_h2_p": "helios env recorded",
+  "G6_fd_S2n1_h2_m": "helios env recorded",
+  "G6_fd_S2n1_h3_p": "helios env recorded",
+  "G6_fd_S2n1_h3_m": "helios env recorded",
+  "G6_fd_S2n1_h4_p": "helios env recorded",
+  "G6_fd_S2n1_h4_m": "helios env recorded",
+  "G6_fd_S2n1_h5_p": "helios env recorded",
+  "G6_fd_S2n1_h5_m": "helios env recorded",
+  "G6_fd_S2n1_h6_p": "helios env recorded",
+  "G6_fd_S2n1_h6_m": "helios env recorded",
+  "G6_fd_S2n1_h7_p": "helios env recorded",
+  "G6_fd_S2n1_h7_m": "helios env recorded",
+  "G6_fd_S2n1_h8_p": "helios env recorded",
+  "G6_fd_S2n1_h8_m": "helios env recorded",
+  "G6_fd_S2n1_h9_p": "helios env recorded",
+  "G6_fd_S2n1_h9_m": "helios env recorded",
+  "G6_fd_S2n1_h10_p": "helios env recorded",
+  "G6_fd_S2n1_h10_m": "helios env recorded",
+  "G6_fd_S2coh_h0_p": "helios env recorded",
+  "G6_fd_S2coh_h0_m": "helios env recorded",
+  "G6_fd_S2coh_h1_p": "helios env recorded",
+  "G6_fd_S2coh_h1_m": "helios env recorded",
+  "G6_fd_S2coh_h2_p": "helios env recorded",
+  "G6_fd_S2coh_h2_m": "helios env recorded",
+  "G6_fd_S2coh_h3_p": "helios env recorded",
+  "G6_fd_S2coh_h3_m": "helios env recorded",
+  "G6_fd_S2coh_h4_p": "helios env recorded",
+  "G6_fd_S2coh_h4_m": "helios env recorded",
+  "G6_fd_S2coh_h5_p": "helios env recorded",
+  "G6_fd_S2coh_h5_m": "helios env recorded",
+  "G6_fd_S2coh_h6_p": "helios env recorded",
+  "G6_fd_S2coh_h6_m": "helios env recorded",
+  "G6_fd_S2coh_h7_p": "helios env recorded",
+  "G6_fd_S2coh_h7_m": "helios env recorded",
+  "G6_fd_S2coh_h8_p": "helios env recorded",
+  "G6_fd_S2coh_h8_m": "helios env recorded",
+  "G6_fd_S2coh_h9_p": "helios env recorded",
+  "G6_fd_S2coh_h9_m": "helios env recorded",
+  "G6_fd_S2coh_h10_p": "helios env recorded",
+  "G6_fd_S2coh_h10_m": "helios env recorded",
+  "G6_tl_S2_L3_g_gs1e-03": "helios env recorded",
+  "G6_tl_S2_L3_g_gs3e-03": "helios env recorded",
+  "G6_tl_S2_L3_g_gs1e-02": "helios env recorded",
+  "G6_tl_S2_L3_g_gs3e-02": "helios env recorded",
+  "G6_tl_S2_L4_gl": "helios env recorded",
+  "G6_tl_S1_L4_gl": "helios env recorded",
+  "G6_tl_SUP_L4_gl": "helios env recorded",
+  "G6_tl_S2n1_L4_gl": "helios env recorded",
+  "G6_tl_S2coh_L4_gl": "helios env recorded"
+ },
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "cb27ea86dc5905d69c3e544190f03ecc094b571e",
+ "git_worktree_clean": false
+}

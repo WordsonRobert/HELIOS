@@ -1,12 +1,14 @@
 """Shared G2 definitions (REGISTRATION.md R2). Nothing here depends on a result."""
+import os
 from pathlib import Path
 
 import numpy as np
 import scipy.constants as sc
 
 BENCH = Path(__file__).resolve().parents[2]
-DATA = Path("/media/wordson22/Expansion/projects2/benchmark_data/g2")
-ZIP4 = Path("/media/wordson22/Expansion/projects2/benchmark_data/literature/plasser2019/esi_zip/ResearchData/Fig4")
+DATA_ROOT = Path(os.environ.get("HELIOS_DATA", "/media/wordson22/Expansion/projects2/benchmark_data"))   # override: env HELIOS_DATA
+DATA = DATA_ROOT / "g2"
+ZIP4 = DATA_ROOT / "literature/plasser2019/esi_zip/ResearchData/Fig4"
 TEMPLATE = ZIP4 / "Params_MR-CISD/LVC.template"
 EH_EV = sc.physical_constants["Hartree energy in eV"][0]     # scipy CODATA, registered in R2
 

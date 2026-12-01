@@ -10,6 +10,7 @@ Writes manifest/g2_esi_diff.json.
 """
 from __future__ import annotations
 
+import os
 import hashlib
 import json
 import re
@@ -25,7 +26,8 @@ BENCH = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(BENCH))
 from helios_ref import sharc_lvc  # noqa: E402
 
-LIT = Path("/media/wordson22/Expansion/projects2/benchmark_data/literature/plasser2019")
+DATA_ROOT = Path(os.environ.get("HELIOS_DATA", "/media/wordson22/Expansion/projects2/benchmark_data"))   # override: env HELIOS_DATA
+LIT = DATA_ROOT / "literature/plasser2019"
 ZIP4 = LIT / "esi_zip/ResearchData/Fig4"
 HELIOS = BENCH.parent
 SHARC_EX = HELIOS / "sharc/examples/SHARC_LVC/LVC.template"

@@ -1,0 +1,49 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 260924
+SLURM_ARRAY_TASK_ID = 104
+SLURM_ARRAY_TASK_COUNT = 800
+SLURM_ARRAY_TASK_MAX = 799
+SLURM_ARRAY_TASK_MIN = 0
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 261033
+SLURM_JOB_NAME = g5_cheb
+SLURM_JOB_NODELIST = rbcn122
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 3625775
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 2
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 3625775
+==========================================
+G5_cheb_s0_d104 on rbcn122 restart 0
+  t=   4.000 fs  P=[0.04581, 0.95419]  wall 70 s
+  t=   8.000 fs  P=[0.07164, 0.92836]  wall 136 s
+  t=  12.000 fs  P=[0.14936, 0.85064]  wall 202 s
+  t=  16.000 fs  P=[0.28507, 0.71493]  wall 268 s
+  t=  20.000 fs  P=[0.36934, 0.63066]  wall 334 s
+  t=  24.000 fs  P=[0.4693, 0.5307]  wall 400 s
+  t=  28.000 fs  P=[0.58197, 0.41803]  wall 466 s
+  t=  32.000 fs  P=[0.66333, 0.33667]  wall 532 s
+  t=  36.000 fs  P=[0.72192, 0.27808]  wall 598 s
+  t=  40.000 fs  P=[0.77481, 0.22519]  wall 665 s
+  t=  44.000 fs  P=[0.82677, 0.17323]  wall 731 s
+  t=  48.000 fs  P=[0.85671, 0.14329]  wall 797 s
+  t=  52.000 fs  P=[0.86074, 0.13926]  wall 863 s
+  t=  56.000 fs  P=[0.85299, 0.14701]  wall 929 s
+  t=  60.000 fs  P=[0.86042, 0.13958]  wall 995 s
+  t=  64.000 fs  P=[0.86057, 0.13943]  wall 1061 s
+  t=  68.000 fs  P=[0.85561, 0.14439]  wall 1127 s
+  t=  72.000 fs  P=[0.86337, 0.13663]  wall 1193 s
+  t=  76.000 fs  P=[0.80287, 0.19713]  wall 1260 s
+  t=  80.000 fs  P=[0.60389, 0.39611]  wall 1326 s
+  t=  84.000 fs  P=[0.5157, 0.4843]  wall 1392 s
+  t=  88.000 fs  P=[0.53941, 0.46059]  wall 1458 s
+  t=  92.000 fs  P=[0.61674, 0.38326]  wall 1524 s
+  t=  96.000 fs  P=[0.72895, 0.27105]  wall 1590 s
+  t= 100.000 fs  P=[0.817, 0.183]  wall 1656 s
+  t= 104.000 fs  P=[0.85097, 0.14903]  wall 1723 s
+  t= 108.000 fs  P=[0.8377, 0.1623]  wall 1789 s
+slurmstepd: error: *** JOB 261033 ON rbcn122 CANCELLED AT 2026-12-01T02:00:23 ***

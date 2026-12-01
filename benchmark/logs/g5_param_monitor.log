@@ -1,0 +1,36 @@
+2026-12-01 00:58:08 cheb_done=0 expm_done=0 running=96 pending=1515 failed_tasks=0
+2026-12-01 01:28:11 cheb_done=1 expm_done=0 running=96 pending=1499 failed_tasks=15
+2026-12-01 01:29:27 NOTE 15 tasks of 260924 (72-84,86-87) SIGKILLed together on rbcn122 at 22:10 elapsed (no SLURM/OOM message, MaxRSS 467 MB); resubmitted once as 261032 (singleton after A and B, exclude rbcn122)
+2026-12-01 01:29:31 cheb_done=1 expm_done=0 running=96 pending=1514 failed_tasks=15
+2026-12-01 01:59:33 cheb_done=6 expm_done=1 running=91 pending=1423 failed_tasks=106
+2026-12-01 04:30:32 batch 0 (node jobs 0-3): Submitted batch job 261123
+2026-12-01 04:30:36 batch 1 (node jobs 4-7): Submitted batch job 261127
+2026-12-01 04:30:40 batches_submitted=2/9 cheb_done=6/1600 expm_done=1/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 05:00:56 batches_submitted=2/9 cheb_done=76/1600 expm_done=8/11 node_jobs_running=4 node_jobs_pending=4 steps_running=61 failed_items=0
+2026-12-01 05:31:10 batches_submitted=2/9 cheb_done=134/1600 expm_done=11/11 node_jobs_running=2 node_jobs_pending=4 steps_running=48 failed_items=0
+2026-12-01 05:41:15 batch 2 (node jobs 8-11): Submitted batch job 261132
+2026-12-01 06:01:27 batches_submitted=3/9 cheb_done=182/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 06:31:42 batches_submitted=3/9 cheb_done=278/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 06:46:49 batch 3 (node jobs 12-15): Submitted batch job 261136
+2026-12-01 07:02:00 batches_submitted=4/9 cheb_done=374/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 07:32:12 batches_submitted=4/9 cheb_done=470/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 07:57:25 batch 4 (node jobs 16-19): Submitted batch job 261140
+2026-12-01 08:02:31 batches_submitted=5/9 cheb_done=566/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 08:32:47 batches_submitted=5/9 cheb_done=662/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 09:03:00 batch 5 (node jobs 20-23): Submitted batch job 261146
+2026-12-01 09:03:05 batches_submitted=6/9 cheb_done=758/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 09:33:17 batches_submitted=6/9 cheb_done=758/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 10:03:34 batches_submitted=6/9 cheb_done=854/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 10:13:39 batch 6 (node jobs 24-27): Submitted batch job 261181
+2026-12-01 10:33:47 batches_submitted=7/9 cheb_done=950/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 11:04:07 batches_submitted=7/9 cheb_done=1046/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 11:19:19 batch 7 (node jobs 28-31): Submitted batch job 261250
+2026-12-01 11:34:32 batches_submitted=8/9 cheb_done=1142/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 12:04:47 batches_submitted=8/9 cheb_done=1238/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=4 steps_running=96 failed_items=0
+2026-12-01 12:29:57 batch 8 (node jobs 32-33): Submitted batch job 261295
+2026-12-01 12:35:06 batches_submitted=9/9 cheb_done=1334/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=2 steps_running=96 failed_items=0
+2026-12-01 13:05:24 batches_submitted=9/9 cheb_done=1430/1600 expm_done=11/11 node_jobs_running=4 node_jobs_pending=2 steps_running=96 failed_items=0
+2026-12-01 13:35:37 batches_submitted=9/9 cheb_done=1522/1600 expm_done=11/11 node_jobs_running=1 node_jobs_pending=2 steps_running=4 failed_items=0
+2026-12-01 14:05:50 batches_submitted=9/9 cheb_done=1526/1600 expm_done=11/11 node_jobs_running=2 node_jobs_pending=0 steps_running=48 failed_items=0
+2026-12-01 14:36:05 batches_submitted=9/9 cheb_done=1576/1600 expm_done=11/11 node_jobs_running=1 node_jobs_pending=0 steps_running=24 failed_items=0
+2026-12-01 14:46:08 all batches done

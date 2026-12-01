@@ -18,6 +18,8 @@ from pathlib import Path
 
 BENCH = Path(__file__).resolve().parents[1]
 HELIOS_PREFIX = "/home/wordson22/miniconda3/envs/helios"
+PARAM_PREFIX = "/home/param_user/wordson/env"      # R5a: the helios env on PARAM Rudra (same pins)
+PREFIXES = (HELIOS_PREFIX, PARAM_PREFIX)
 EXPECTED = {"python": "3.11.15", "numpy": "1.26.4", "scipy": "1.17.1", "prefix": HELIOS_PREFIX}
 PRE_LIST = BENCH / "manifest" / "pre_R3b_env_unrecorded.json"
 
@@ -34,7 +36,10 @@ def current_env() -> dict:
 
 
 def env_mismatch(env: dict) -> list[str]:
-    return [f"{k}: {env.get(k)!r} != {v!r}" for k, v in EXPECTED.items() if env.get(k) != v]
+    bad = [f"{k}: {env.get(k)!r} != {v!r}" for k, v in EXPECTED.items() if k != "prefix" and env.get(k) != v]
+    if env.get("prefix") not in PREFIXES:
+        bad.append(f"prefix: {env.get('prefix')!r} not in {PREFIXES!r}")
+    return bad
 
 
 def require_helios():
@@ -45,15 +50,42 @@ def require_helios():
                          f"({HELIOS_PREFIX}/bin/python). Mismatch: " + "; ".join(bad))
 
 
+ARCHIVE_COMMIT = BENCH / "GIT_COMMIT"          # R5a: a `git archive` tree (PARAM Rudra) has no .git
+ARCHIVE_SUMS = BENCH / "CODE_SHA256SUMS"      # sha256 of every archived code file, written with GIT_COMMIT
+
+
+def _in_git() -> bool:
+    try:                                       # PARAM Rudra compute nodes have no git executable
+        r = subprocess.run(["git", "rev-parse", "--show-toplevel"], cwd=BENCH, capture_output=True, text=True)
+    except FileNotFoundError:
+        return False
+    return r.returncode == 0 and Path(r.stdout.strip()).resolve() == BENCH.parent.resolve()
+
+
 def git_commit() -> str:
+    if not _in_git() and ARCHIVE_COMMIT.exists():
+        return ARCHIVE_COMMIT.read_text().strip()
     return subprocess.run(["git", "rev-parse", "HEAD"], cwd=BENCH, capture_output=True,
                           text=True).stdout.strip()
+
+
+def _archive_clean() -> bool:
+    """Every file listed in CODE_SHA256SUMS still has its archived sha256."""
+    for line in ARCHIVE_SUMS.read_text().splitlines():
+        h, rel = line.split(None, 1)
+        f = BENCH / rel.strip()
+        if not f.exists() or _sha(f) != h:
+            return False
+    return True
 
 
 def worktree_clean() -> bool:
     """True if tracked CODE under benchmark/ matches HEAD (untracked files ignored). Outputs that change
     while runs are going (logs/, manifest/, figures/, GATE_REPORT.md) are not code and are excluded;
-    before 2026-11-24 15:30 they were included, so a live, tracked log made this False."""
+    before 2026-11-24 15:30 they were included, so a live, tracked log made this False. In a `git archive`
+    tree (R5a, PARAM Rudra) it is the check of CODE_SHA256SUMS instead."""
+    if not _in_git() and ARCHIVE_SUMS.exists():
+        return _archive_clean()
     r = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no", "--", ".", ":!logs", ":!manifest",
                         ":!figures", ":!GATE_REPORT.md"], cwd=BENCH, capture_output=True, text=True)
     return r.returncode == 0 and not r.stdout.strip()

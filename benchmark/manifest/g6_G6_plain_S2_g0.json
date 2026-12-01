@@ -1,0 +1,57 @@
+{
+ "script": "scripts/g6/runs.py plain0",
+ "registration": "R7",
+ "start": "S2",
+ "gamma": 0.0,
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "bounds": [
+  -0.8168174904317959,
+  18.42237552143133
+ ],
+ "info": {
+  "cheb_terms": 42,
+  "R": 14.614739833188793,
+  "max_norm_dev": 5.950795411990839e-14
+ },
+ "wall_s_this_process": 1232.7910676002502,
+ "data": "/scratch/param_user/wordson/g5_data/g6/G6_plain_S2_g0.npz",
+ "data_sha256": "97bee6ae959f961f165b8cf3e5ab11f473a43612565b87de9c35a1f031c046d0",
+ "maxrss_MB": 521.0625,
+ "source_sha256": "d5a16c411fc1296a4153e995e6d1b33c7bb293645e64cc38a16ca27dc04ac9ea",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "host": "rbcn004",
+ "slurm": {
+  "SLURM_JOB_ID": "261477",
+  "SLURM_JOB_NODELIST": "rbcn004",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g6/ckpt/G6_plain_S2_g0.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [],
+  "first_started_at": null
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "cfc0a7b1b9e4576193acbb92ed7afca11a634c4d",
+ "git_worktree_clean": true
+}

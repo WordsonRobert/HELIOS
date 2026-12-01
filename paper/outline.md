@@ -16,3 +16,5 @@ Target: JCTC (method + benchmark) or Digital Discovery.
 8. **Limitations.** Small or reduced models only (the Fock basis scales as n^M). Populations as the main observable. Local metric.
 
 SI: the full REGISTRATION history and gate report, every manifest, environment provenance, and the Lean scoreboard plus axiom report.
+
+**Acknowledgements (draft).** We acknowledge the National Supercomputing Mission (NSM) for providing computing resources of "PARAM Rudra" at S. N. Bose National Centre for Basic Sciences (SNBNCBS), Kolkata, which is implemented by C-DAC and supported by the Ministry of Electronics and Information Technology (MeitY) and the Department of Science and Technology (DST), Government of India. The G5 and G6 gate runs and the G4 R6 scaling check were run there (account `iiser_kolkata`). *Check this wording against the centre's required acknowledgement text before submission.*

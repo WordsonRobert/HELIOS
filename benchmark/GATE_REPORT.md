@@ -11,10 +11,15 @@ Labels: **(a)** proven or exactly verified · **(b)** numerically validated with
 | G1 Frozen populations | **FAIL** | `manifest/g1.json` |
 | G2 SO2 vs Plasser 2019 | **FAIL** | `manifest/g2.json` |
 | G3 Pyrazine S2 decay | **PASS** | `manifest/g3.json` |
-| G4 FIM validation | **BLOCKED** | `manifest/g4.json` |
-| G5 Small-Δθ ρ → 1 | **NOT STARTED** | `—` |
-| G6 I_γγ at γ* = 0 | **NOT STARTED** | `—` |
+| G4 FIM validation (R4, on record) | **BLOCKED** | `manifest/g4.json` |
+| G4 FIM validation, amended (R6, POST-RESULT) | **PASS (G4S PASS)** | `manifest/g4_amended.json` |
+| G5 Small-Δθ ρ → 1 (Stage A, scored) | **PASS** | `manifest/g5.json` |
+| G6 I_γγ at γ* = 0 | **PASS (hypothesis confirmed in 7/7 cases)** | `manifest/g6.json` |
 | G7 Lean build | **PASS (vacuous: nothing built)** | `manifest/g7.json` |
+
+## Phase 1 conclusion
+
+Every number below is quoted from the manifest named with it; verdicts are as scored and none is re-scored. **G1 (FAIL, `manifest/g1.json`)** established why the old training data are frozen: an electronic-only propagator at Q = 0, where every interstate coupling vanishes (G1.1, label (b)); the reference propagators agree with each other (G1.2a, G1.3–G1.6 PASS, (b)); the FAIL is G1.2c, a badly posed successive-difference bar, kept as registered. **G2 (FAIL, `manifest/g2.json`)** reproduces Plasser 2019's SO2 inversion time (11.35 fs vs 11.5 fs, (b)) but not the 700 fs triplet yield (0.3606 vs 0.31, tol 0.015), with convergence demonstrated; closed as recorded. **G3 (PASS, `manifest/g3.json`)** reproduces both published pyrazine S2 decays (G3a Worth 1996, G3b Schneider & Domcke 1988) within tolerance with converged references (b). **G4** validates the FIM: R4 verdict **BLOCKED** stays on record (`manifest/g4.json`); the post-result R6 amendment scores **PASS** (`manifest/g4_amended.json`), G4P TL = FD (b), and the 7 near-null G4S columns are null by structure: a decoupled block (theorem C6, (a) by the elementary proof, Lean open), TL exactly 0, FD residue ∝ 1/h (slopes eps_1A1 -1.06, kappa_1A1_mode7 -0.96, (b)). **G5 (PASS, `manifest/g5.json`)**: FRHM ranks small parameter moves as the dynamics do (Spearman ρ ≥ 0.99999 at the scored ε ≤ 0.0003, (b)); breakdown at ε = 0.1 (descriptive), where the second-order term reaches about 40% of ‖Jδ‖ (1% at ε ≈ 2.8e-03; `manifest/g5_analysis.json`, descriptive). **G6 (PASS, `manifest/g6.json`)**: an off-diagonal γQ_10a²σ_x has ∂H/∂γ ≠ 0 at γ = 0 yet I_γγ = 0 exactly for cases (a), (b), (d1), (e2) and nonzero for (c), (d2), (e1), as predicted in all 7 cases. The mechanism is the Π = (Q_10a → −Q_10a)⊗σ_z selection rule ((a) for H and the starts by exact pytest; the zeros (b) by TL = 0.0 and FD |Δy| = 0 at all h); the current `core/hamiltonian.py`, which drops γ, makes any such zero a parameterisation artefact. Conjecture G2's I_γγ ∝ γ*² was not met over the four registered γ* (slope 1.07; descriptive, see §G6). **G7 (PASS, vacuous, `manifest/g7.json`)**: the registered `lake build` built nothing; the Lean files do compile when named (diagnostic) and formalise only Schur-type commutation lemmas, not the vibronic or γ mechanism (c for any physics reading). Phase 1 therefore stands as: the reference propagators reproduce the published pyrazine dynamics (G3); the FIM is validated on pyrazine G4P and the SO2 singlet subset G4S (G4, amended), its ranking holds for small moves (G5), and its exact zeros are understood by symmetry (G6); the SO2 triplet yield is not reproduced (G2); and the old code's frozen data are explained (G1).
 
 ## Environment provenance (R3b)
 
@@ -235,6 +240,145 @@ G2 is closed as recorded, per the user's instruction (2026-11-23). There is no f
 * Provenance: The first R3a check run was cut off at t = 1118 fs by an abrupt reboot (logs/g3_G3b_R3a_so_check_INTERRUPTED.log). It was relaunched under base Python 3.13.11 / numpy 2.4.6 by mistake (logs/g3_G3b_R3a_so_check_base_py313.log), then rerun under the helios env as R3b requires (logs/g3_G3b_R3a_so_check.log); only the helios run is scored.
 * Diagnostics (never scored): n_samples_600_1200 = 1201, t_first_P2_below_0.5 = 24.5.
 
+## G4 — FIM validation
+
+**R4 verdict (on record): BLOCKED.** Source `manifest/g4.json`. G4P PASS, G4S BLOCKED (G4.0 BLOCKED), G4.1 PASS. This verdict is never re-scored.
+
+**R6 amended verdict (POST-RESULT amendment): PASS** (G4S PASS). Source `manifest/g4_amended.json`, label (b).
+
+* Why R4's near-null bar is unattainable: bar = 1e-12 × max|J_big| = 7.22e-12; an FD column needs max|Δp| ≤ 2h·7.22e-12, i.e. eps_1A1 1.44e-17, eps_1B2 1.21e-16, kappa_1A1_mode7 2.55e-19, kappa_1B2_mode7 1.89e-18, kappa_1A1_mode8 3.60e-19, kappa_1B2_mode8 6.70e-18, lambda_1A1_1B2_mode9 6.52e-18, against an FP64 spacing of 1.11e-16 for populations in [0.5, 1).
+* (i) Block structure: no coupling between {¹A1, ¹B2} and {¹B1, ¹A2}: True; start in {¹B1, ¹A2}: True (`tests/gate/test_g4s_blocks.py`; theorem C6 pop_indep_of_decoupled_block (benchmark/theory/THEOREMS.md; elementary proof in R6, label (a); Lean open)).
+* (ii) TL columns exactly 0.0 at every rung (L1_dt1.0, L2_dt1.0, L2_dt0.5, L3_dt1.0, L3_dt0.5, L4_dt1.0, L4_dt0.5, L5_dt0.5): True.
+* (iii) Split-operator FD residue against h (E_J = max|J_FD|; reference exactly 0):
+
+| column | h | E_J | E_J·h | max|Δp| |
+|---|---|---|---|---|
+| eps_1A1 | 1e-04 | 1.03e-10 | 1.03e-14 | 2.05e-14 |
+| eps_1A1 | 1e-05 | 1.22e-09 | 1.22e-14 | 2.45e-14 |
+| eps_1A1 | 1e-06 | 1.64e-08 | 1.64e-14 | 3.29e-14 |
+| eps_1A1 | 1e-07 | 1.50e-07 | 1.50e-14 | 3.01e-14 |
+| kappa_1A1_mode7 | 1e-04 | 1.62e-10 | 1.62e-14 | 3.24e-14 |
+| kappa_1A1_mode7 | 1e-05 | 6.76e-09 | 6.76e-14 | 1.35e-13 |
+| kappa_1A1_mode7 | 1e-06 | 4.41e-08 | 4.41e-14 | 8.82e-14 |
+| kappa_1A1_mode7 | 1e-07 | 1.35e-07 | 1.35e-14 | 2.71e-14 |
+
+  eps_1A1: slope of log E_J on log h = -1.063 (bar [-1.25, -0.75]), max|Δp| over h = 3.29e-14 (bar 1.00e-12) → **pass**.
+
+  kappa_1A1_mode7: slope of log E_J on log h = -0.958 (bar [-1.25, -0.75]), max|Δp| over h = 1.35e-13 (bar 1.00e-12) → **pass**.
+
+* G4S amended: G4.0a True, G4.0b(R6) True, G4.2 True, G4.3 True. pytest: 70 passed in 21.29s.
+
+## G5 — Small-Δθ test (R1 bars, set-up R5, addendum R5a)
+
+**G5 verdict: PASS** (Stage A, scored). Breakdown scale (R1, descriptive): **0.1**. Source: `manifest/g5.json`, written by `scripts/g5/g5_score.py final` (git `0c958a8`).
+
+Stage A source: `manifest/g5_stageA.json`. Model G4P, I(θ*) = G4's I_s_ref at L3 (sha256 `19a1671d65f7…`), directions sha256 `5895c3482b5a…`, bootstrap seed 20261120. D_dyn from matrix-free Chebyshev (helios_ref/cheb.py), L3 (33,45,33,23), G4 FD-run settings; y(θ*) from `manifest/g5_param/g5_G5_cheb0.json`. Execution: PARAM Rudra, partition cpu, account iiser_kolkata (R5a, approved 2026-12-01). Label (b).
+
+| ε | n | Spearman ρ | bootstrap 95% CI | median FRHM/D_dyn | ratio range | smallest ‖Δy‖₂ | bars met |
+|---|---|---|---|---|---|---|---|
+| 0.0001 | 200 | 0.999998 | [0.999977, 1.000000] | 1.000013 | 0.9996–1.0006 | 3.27e-05 | yes |
+| 0.0003 | 200 | 0.999986 | [0.999917, 0.999998] | 0.999976 | 0.9985–1.0016 | 2.24e-04 | yes |
+
+Bars (R1): ρ ≥ 0.99, CI lower bound ≥ 0.98, median ratio in [0.99, 1.01], at both scales.
+
+* **Precision check (R5/R5a):** noise floor = max(cluster repeat of y(θ*) 0.00e+00, L3-vs-L4 expm 7.82e-08) = 7.82e-08; bar 100 × floor = 7.82e-06. Smallest ‖Δy‖₂ at ε = 1e-4: 3.27e-05 (418 × floor); over all 400 scored: 3.27e-05 → **pass**.
+* **expm spot-check (R5a):** 10 ε = 1e-4 directions (0, 20, 40, 60, 80, 100, 120, 140, 160, 180); max |D_expm − D_cheb|/D_cheb = 3.70e-10 (bar 1.00e-03) → **pass**. y_expm(θ*) vs y_cheb(θ*): max abs 8.44e-13.
+* **Cluster parity (R5a, before launch):** G5_cheb0 (y(theta*), Chebyshev L3): max abs 0.00e+00; G4P_fd_L3_r0_p0_p: max abs 0.00e+00; G4P_fd_L3_r4_p4_m: max abs 0.00e+00 (bar 1.00e-12).
+* Table 1 rerun: deferred (R5).
+* Largest |log FRHM/D_dyn| at ε = 0.0001: dir 95 (1.0006), dir 143 (1.0004), dir 57 (1.0004), dir 118 (1.0004), dir 84 (1.0004).
+* Largest |log FRHM/D_dyn| at ε = 0.0003: dir 92 (1.0016), dir 62 (0.9985), dir 23 (0.9986), dir 34 (1.0013), dir 18 (1.0013).
+
+**Stage B (descriptive)**, `manifest/g5_stageB.json`: matrix-free Chebyshev (helios_ref/cheb.py), L3 (33,45,33,23), G4 FD-run settings. Breakdown scale (R1: median ratio outside [0.9, 1.1] or ρ < 0.9): **0.1**.
+
+| ε | Spearman ρ | bootstrap 95% CI | median FRHM/D_dyn | ratio range | breakdown | largest deviations (dir: ratio) |
+|---|---|---|---|---|---|---|
+| 0.0001 | 0.999998 | [0.999977, 1.000000] | 1.000013 | 0.9996–1.0006 | no | 95: 1.001, 143: 1.000, 57: 1.000, 118: 1.000, 84: 1.000 |
+| 0.0003 | 0.999986 | [0.999917, 0.999998] | 0.999976 | 0.9985–1.0016 | no | 92: 1.002, 62: 0.999, 23: 0.999, 34: 1.001, 18: 1.001 |
+| 0.001 | 0.999959 | [0.999826, 0.999983] | 1.000012 | 0.9959–1.0050 | no | 55: 1.005, 71: 0.996, 141: 0.996, 84: 0.996, 142: 0.996 |
+| 0.003 | 0.999835 | [0.999485, 0.999875] | 1.000808 | 0.9833–1.0147 | no | 156: 0.983, 9: 1.015, 155: 1.014, 90: 0.987, 53: 1.012 |
+| 0.01 | 0.998423 | [0.996843, 0.998761] | 0.999680 | 0.9652–1.0667 | no | 70: 1.067, 108: 1.050, 48: 1.049, 3: 1.047, 4: 1.042 |
+| 0.03 | 0.991195 | [0.984555, 0.994100] | 1.015854 | 0.8892–1.2162 | no | 134: 1.216, 108: 1.208, 163: 1.185, 1: 1.161, 196: 1.155 |
+| 0.1 | 0.858260 | [0.813108, 0.891684] | 1.102473 | 0.6519–2.4197 | yes | 22: 2.420, 91: 2.004, 94: 1.935, 81: 1.929, 119: 1.880 |
+| 0.3 | 0.669347 | [0.586784, 0.732349] | 1.268666 | 0.4227–3.6202 | yes | 172: 3.620, 42: 3.490, 50: 3.160, 138: 2.801, 92: 2.761 |
+
+### G5 analysis — DESCRIPTIVE (no new runs, no bar, nothing re-scored)
+
+Source: `manifest/g5_analysis.json` (`scripts/g5/g5_analysis.py`), label (b). J is G4's L3 tangent-linear Jacobian (`manifest/g4_G4P_tl_L3_dt1.0.json`); JᵀJ/σ² reproduces I_s_ref to max rel 0.00e+00. FRHM = ‖Jδ‖₂/σ exactly, so FRHM/D_dyn = ‖Jδ‖/‖Δy‖.
+
+![G5 breakdown](figures/g5_breakdown.png)
+
+| ε | ρ | median ratio | ratio 5–95 % | median ‖Δy − Jδ‖/‖Jδ‖ | 90th pct |
+|---|---|---|---|---|---|
+| 0.0001 | 0.999998 | 1.000013 | 0.9997–1.0003 | 0.0004 | 0.0009 |
+| 0.0003 | 0.999986 | 0.999976 | 0.9991–1.0010 | 0.0011 | 0.0028 |
+| 0.001 | 0.999959 | 1.000012 | 0.9970–1.0026 | 0.0035 | 0.0086 |
+| 0.003 | 0.999835 | 1.000808 | 0.9936–1.0098 | 0.0102 | 0.0254 |
+| 0.01 | 0.998423 | 0.999680 | 0.9754–1.0397 | 0.0328 | 0.0784 |
+| 0.03 | 0.991195 | 1.015854 | 0.9406–1.1129 | 0.1083 | 0.2575 |
+| 0.1 | 0.858260 | 1.102473 | 0.8080–1.7152 | 0.3882 | 0.8381 |
+| 0.3 | 0.669347 | 1.268666 | 0.5288–2.4960 | 0.6763 | 1.1130 |
+
+* **Curvature.** r = ‖y(θ*+δ) − y(θ*) − Jδ‖₂. Over ε ≤ 0.01, the median r has log–log slope 1.976 (2 = purely quadratic). Fit median r = c ε², c = 12.232; median ‖Jδ‖ = a ε, a = 3.4131. r/‖Jδ‖ = (c/a) ε reaches 1 % at ε = 2.79e-03 and 10 % at ε = 2.79e-02. Per direction, (r/‖Jδ‖)/ε has median 3.516 and 90th percentile 8.745: the 10 % radius is 2.84e-02 (median direction) and 1.14e-02 (90th-percentile direction).
+* **Against the observed breakdown.** The median ratio first leaves ±1 % at ε = 0.03, and the registered breakdown scale is 0.1, where the median r/‖Jδ‖ is 0.388. The first scale with the median ratio outside ±1 % is 10.8× the 1 % curvature radius and 1.08× the 10 % radius; the registered breakdown scale is 3.6× the 10 % radius. The median ratio tracks only the part of the second-order residual along Jδ, which partly cancels across directions, so it moves later than r/‖Jδ‖; the 5–95 % spread and ρ respond first.
+* **Worst 5 directions at ε = 0.1** (weight √I_ii·|δθ_i|, share of the sum; top 3):
+  * dir 22 (ratio 2.4197, r/‖Jδ‖ 1.155): E_S1 0.28, lambda_nu10a 0.22, kappa_S2_nu1 0.18
+  * dir 91 (ratio 2.0038, r/‖Jδ‖ 0.952): E_S2 0.32, lambda_nu10a 0.25, kappa_S2_nu1 0.17
+  * dir 94 (ratio 1.9352, r/‖Jδ‖ 0.774): lambda_nu10a 0.25, E_S1 0.18, kappa_S2_nu1 0.16
+  * dir 81 (ratio 1.9286, r/‖Jδ‖ 0.814): lambda_nu10a 0.34, E_S1 0.25, kappa_S2_nu1 0.17
+  * dir 119 (ratio 1.8796, r/‖Jδ‖ 0.684): lambda_nu10a 0.45, E_S2 0.20, E_S1 0.14
+  * Mean share, worst 5 vs all 200: lambda_nu10a 0.30 vs 0.27, E_S1 0.18 vs 0.12, E_S2 0.15 vs 0.11.
+* **Worst 5 directions at ε = 0.03** (weight √I_ii·|δθ_i|, share of the sum; top 3):
+  * dir 134 (ratio 1.2162, r/‖Jδ‖ 0.343): E_S2 0.22, lambda_nu10a 0.21, kappa_S2_nu6a 0.16
+  * dir 108 (ratio 1.2078, r/‖Jδ‖ 0.323): lambda_nu10a 0.46, kappa_S1_nu6a 0.15, kappa_S1_nu9a 0.10
+  * dir 163 (ratio 1.1847, r/‖Jδ‖ 0.273): lambda_nu10a 0.64, E_S1 0.17, kappa_S2_nu6a 0.07
+  * dir 1 (ratio 1.1606, r/‖Jδ‖ 0.326): lambda_nu10a 0.45, E_S1 0.25, E_S2 0.10
+  * dir 196 (ratio 1.1551, r/‖Jδ‖ 0.414): lambda_nu10a 0.47, E_S1 0.21, kappa_S2_nu6a 0.13
+  * Mean share, worst 5 vs all 200: lambda_nu10a 0.45 vs 0.26, E_S1 0.16 vs 0.11, E_S2 0.10 vs 0.12.
+
+## G6 — I_γγ at γ* = 0 (R1 §G6, set-up R7)
+
+**Verdict: PASS.** Source `manifest/g6.json` (`scripts/g6/g6_score.py`). Model: G4P (G3a) + gamma Q_10a^2 sigma_x, gamma* = 0. Labels: classification (b) (numerical, registered tolerances); mechanism (a) where the Pi argument applies; predictions were (c) before scoring.
+
+* **Generator check.** (i) current `core/hamiltonian.py`: ∂H/∂γ identically 0 → PARAMETERISATION ARTEFACT (R1): any I_gg = 0 from this code is trivial. (ii) old 30 May bytecode: ∂H/∂γ = Q_j^2 (x) sigma_x (nonzero at gamma = 0) (max |FD − Q_j²| 2.76e-14 over 20 checks; 0 at Q = 0). (iii) published models: In the published models gamma (off-diagonal Q_c^2 sigma_x) is a symmetry-forbidden term with value 0; it is not a parameter of those models. Added as a parameter (as here), dH/dgamma = Q_c^2 sigma_x != 0 at gamma = 0, so I_gg = 0 there is not a parameterisation artefact; the published diagonal gamma (Hahn & Stock) commutes with Pi and is a different parameter. (iv) G6 model: ∂H/∂γ = sigma_x (x) Q_10a^2 (exact single-mode Q^2), for every gamma.
+* **Parity STOP rule:** G6_plain_S2_g0 vs manifest/g5_param/g5_G5_cheb0.json (G4P y(theta*), Chebyshev L3): max abs 1.21e-13 (bar 1.00e-12) → **pass**.
+
+| case | observable | prediction (c) | TL max\|∂y/∂γ\| | TL max\|∂y/∂λ\| | FD max\|Δy\| over h | FD slope (3 largest h) | classification | FD vs TL e* (h*) | vs prediction |
+|---|---|---|---|---|---|---|---|---|---|
+| (a) | \|S2>\|0>, populations | zero | 0.00e+00 | 6.03e+00 | 0.00e+00–0.00e+00 | 0.00 | **exact zero** | — | **CONFIRMED** |
+| (b) | \|S1>\|0>, populations | zero | 0.00e+00 | 2.49e+00 | 0.00e+00–0.00e+00 | 0.00 | **exact zero** | — | **CONFIRMED** |
+| (c) | (\|S1>+\|S2>)/sqrt2 \|0>, populations | nonzero | 1.20e+00 | 3.20e+00 | 2.39e-07–1.81e-02 | -0.12 | **nonzero** | 2.87e-09 (3e-07) | **CONFIRMED** |
+| (d1) | \|S2> x \|1>_10a, populations | zero | 0.00e+00 | 8.45e+00 | 0.00e+00–0.00e+00 | 0.00 | **exact zero** | — | **CONFIRMED** |
+| (d2) | \|S2> x coherent(<Q_10a> = 1.0), populations | nonzero | 4.90e+00 | 5.58e+00 | 9.80e-07–8.87e-02 | -0.04 | **nonzero** | 1.16e-09 (3e-07) | **CONFIRMED** |
+| (e1) | Re rho_12(t) from \|S2>\|0> | nonzero | 1.35e+01 | 0.00e+00 | 2.70e-06–2.77e-01 | 0.01 | **nonzero** | 3.35e-11 (1e-07) | **CONFIRMED** |
+| (e2) | \|<psi0\|psi(t)>\|^2 from \|S2>\|0> | zero | 0.00e+00 | 2.21e+00 | 0.00e+00–0.00e+00 | 0.00 | **exact zero** | — | **CONFIRMED** |
+
+**Symmetry-breaking quantification (descriptive).** σ = 0.01 per entry; CRB in eV².
+
+| case | I_γγ | CRB γ-only | CRB multiparameter | CRB(a + case) | CRB(a + case)/CRB(a) |
+|---|---|---|---|---|---|
+| (c) | 2.89e+05 | 3.46e-06 | 5.60e-06 | 3.79e-06 | 0 |
+| (d2) | 6.50e+06 | 1.54e-07 | 3.47e-07 | 2.18e-07 | 0 |
+| (e1) | 4.59e+07 | 2.18e-08 | 2.18e-08 | 2.18e-08 | 0 |
+
+CRB(a) = inf (I_gg(a) = 0 exactly), so the ratio is 0: gamma is invisible without the case.
+
+**Quadratic onset, case (a) (descriptive; conjecture G2).**
+
+| γ* (eV) | I_γγ | I_γγ/γ*² | CRB γ-only |
+|---|---|---|---|
+| 0.001 | 8.07e+05 | 8.07e+11 | 1.24e-06 |
+| 0.003 | 6.81e+06 | 7.57e+11 | 1.47e-07 |
+| 0.01 | 5.73e+07 | 5.73e+11 | 1.74e-08 |
+| 0.03 | 2.25e+07 | 2.50e+10 | 4.44e-08 |
+
+Slope of log I_γγ on log γ*: 1.067 (∝ s² iff in [1.8, 2.2]) → **not ∝ γ*², as registered**. The sign of γ is invisible (y is even in γ for this start).
+
+*Diagnosis (post-result, descriptive, label (b); the registered outcome above stands):* the four-point slope is pulled down by the largest γ*. Over the three smallest γ* (0.001, 0.003, 0.01 eV) the slope is 1.85, and I_γγ/γ*² falls only from 8.07e+11 to 5.73e+11. I_γγ peaks at γ* = 0.01 eV and drops at γ* = 0.03 eV (I_γγ/γ*² = 2.50e+10). So the onset is quadratic for small γ*, and the largest γ* is already outside the second-order regime. This is a reading of the four registered points, not a new test; it was not re-run or refitted for the verdict.
+
+**Basis check (descriptive), L3 vs L4 (0.5 fs):** (a) γ 0 = 0, λ 9.82e-07; (e1) γ 5.01e-07, λ 0 = 0; (e2) γ 0 = 0, λ 5.22e-10; (b) γ 0 = 0, λ 3.46e-07; (c) γ 3.69e-06, λ 9.46e-07; (d1) γ 0 = 0, λ 1.07e-05; (d2) γ 1.27e-03, λ 4.66e-04 (max rel difference of the column).
+
+* **Predictions:** all 7 case predictions CONFIRMED; none contradicted.
+
 ## G7 — Lean build
 
 **Verdict: PASS** under R1 (exit status 0 and no `error:` lines). Source: `manifest/g7.json`. Registered log: `logs/lake_build_gate.log`. Lean (version 4.31.0-rc1, x86_64-unknown-linux-gnu, commit fd009949156901e6cf15b6d9bf1122294b8e697a, Release).
@@ -252,7 +396,8 @@ G2 is closed as recorded, per the user's instruction (2026-11-23). There is no f
   * `frhm_LEAN/HeliosLean/FisherNullN3.lean:202`: `theorem fisher_null_N3 (a b c : ℝ) (z01 z12 z02 : ℂ) (_hIrr01 : z01 ≠ 0 ∨ z02 ≠ 0) (_hIrr12 : z12 ≠ 0 ∨ z02 ≠ 0) (δH : Mat3) (_hHerm : δH.IsHermitian) (hC_X01 : lb δH X01 = 0) (hC_X12 : lb δH X12 = 0) (hC_X02 : lb δH X02 = 0) : ∃ c : ℂ, δH = c • (1 : Mat3)`
   * `frhm_LEAN/HeliosLean/FisherNullN3.lean:214`: `theorem null_is_real_shift_N3 (δH : Mat3) (hHerm : δH.IsHermitian) (c : ℂ) (hc : δH = c • (1 : Mat3)) : c.im = 0`
 * What they formalise: Schur-type linear algebra for N = 2, N = 3 and general N: a Hermitian δH that commutes with a set of observable matrices (X/Z for N = 2; X01, X12, X02 for N = 3; adjacent X and Y chains for general N) equals c·I with c real. It neither formalises the γ² parameterisation nor a vibronic mechanism: no γ, no nuclear coordinates and no dynamics appear. The step 'Fisher-null direction ⇔ δH commutes with the observables' is assumed through the hypotheses, not proved, and the irreducibility hypotheses of fisher_null_N2/N3 are unused (underscore-prefixed). The content matches the energy-shift null direction that G4 reports descriptively.
-* Comparison with G6: pending: G6 has not been run, so there is no G6 classification to compare against.
+* Comparison with G6 (as recorded in `manifest/g7.json` before G6 ran): pending: G6 has not been run, so there is no G6 classification to compare against.
+* Comparison with G6, now scored (`manifest/g6.json`, descriptive): G6's exact zeros come from the Π = (Q_10a → −Q_10a)⊗σ_z selection rule acting on vibronic states, i.e. from ∂H/∂γ being Π-odd, not from ∂H/∂γ commuting with the observables. The compiled theorems (δH commuting with the observables ⇒ δH = c·1) cover a different null (energy shift) and do not formalise G6's mechanism; formalising it is open.
 
 ## Audit follow-ups (requested 2026-11-22)
 

@@ -1,0 +1,39 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 260898
+SLURM_JOB_NAME = g5_validate
+SLURM_JOB_NODELIST = rbcn040
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 278794
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 8
+SLURM_NTASKS = 4
+SLURM_TASK_PID = 278794
+==========================================
+==> /scratch/param_user/wordson/logs/validate_260898/G4P_fd_L3_r0_p0_p.log <==
+ "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+ "git_worktree_clean": true
+}
+
+==> /scratch/param_user/wordson/logs/validate_260898/G4P_fd_L3_r4_p4_m.log <==
+ "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+ "git_worktree_clean": true
+}
+
+==> /scratch/param_user/wordson/logs/validate_260898/G5_cheb0.log <==
+ "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+ "git_worktree_clean": true
+}
+
+==> /scratch/param_user/wordson/logs/validate_260898/G5_cheb0_rep.log <==
+ "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+ "git_worktree_clean": true
+}

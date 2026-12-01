@@ -1,0 +1,379 @@
+{
+ "script": "scripts/g6/generator_check.py",
+ "registration": "R1 \u00a7G6, set-up R7",
+ "current_code": {
+  "file": "core/hamiltonian.py",
+  "sha256": "bb836df1f83b9fe58157e4b0845e52ebb026a3d472c428acd69aa8de027ced4e",
+  "last_commit": "ce25d27d0a491c43ca13f4919ce31b7df27ccb27",
+  "build_H_arguments": [
+   "Q",
+   "E_s",
+   "kappa",
+   "lam"
+  ],
+  "gamma_referenced_in_build_H": false,
+  "load_params_loads_gamma": true,
+  "statement": "H_ij(Q) = delta_ij [E_i + sum_m kappa_mi Q_m] + sum_m lam_mij Q_m (docstring and body). gamma is read from the h5 file by load_params but is not an argument of build_H and never enters H.",
+  "dH_dgamma": "identically 0",
+  "label": "PARAMETERISATION ARTEFACT (R1): any I_gg = 0 from this code is trivial",
+  "evidence_label": "(a) by inspection of the source (ast)"
+ },
+ "old_30May_bytecode": {
+  "file": "benchmark/evidence/old_pyc/core/_ham30.pyc (30 May core/hamiltonian.py, line 54)",
+  "sha256": "410ce6b6b4056d526ae3e3d47e9ef06852d217ee609a9202a49c6ad923c2c0db",
+  "function": "build_H_KDC_general(E_states, omegas, kappas, lambdas, gammas, Q_vec)",
+  "statement": "off-diagonal coupling_nm(Q) = sum_j lambda_nm,j Q_j + sum_j gamma_nm,j Q_j^2 (disassembly lines 52-56); gamma enters linearly, not as gamma^2.",
+  "n_checks": 20,
+  "max_abs_dH_dgamma_minus_Qj2": 2.7644553313166398e-14,
+  "max_abs_diag_dH": 0.0,
+  "dH_dgamma_at_Q0": 0.0,
+  "dH_dgamma": "Q_j^2 (x) sigma_x (nonzero at gamma = 0)",
+  "note": "As a function of the nuclear coordinate this is not 0. The old frozen-nuclei propagators evaluate H at fixed sampled Q; at Q = 0 the off-diagonal term vanishes (G1 root cause).",
+  "label": "not a parameterisation artefact (dH/dgamma != 0)",
+  "evidence_label": "(a) reproduced by running the bytecode",
+  "rows": [
+   {
+    "Q": [
+     0.3175613880427056,
+     0.9783193146180591,
+     0.09664982315313289,
+     -0.8641796241657647
+    ],
+    "j": 0,
+    "dH_offdiag": 0.10084523517561728,
+    "Q_j_sq": 0.10084523517560985,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.3175613880427056,
+     0.9783193146180591,
+     0.09664982315313289,
+     -0.8641796241657647
+    ],
+    "j": 1,
+    "dH_offdiag": 0.9571086813547347,
+    "Q_j_sq": 0.9571086813547489,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.3175613880427056,
+     0.9783193146180591,
+     0.09664982315313289,
+     -0.8641796241657647
+    ],
+    "j": 2,
+    "dH_offdiag": 0.009341188315525883,
+    "Q_j_sq": 0.009341188315531863,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.3175613880427056,
+     0.9783193146180591,
+     0.09664982315313289,
+     -0.8641796241657647
+    ],
+    "j": 3,
+    "dH_offdiag": 0.7468064228232651,
+    "Q_j_sq": 0.7468064228232822,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "check": "Q = 0",
+    "dH_offdiag_at_Q0": 0.0
+   },
+   {
+    "Q": [
+     -0.22550640822794082,
+     -0.5920500623974488,
+     0.6876579993356501,
+     -0.8322577257242083
+    ],
+    "j": 0,
+    "dH_offdiag": 0.05085314015185194,
+    "Q_j_sq": 0.0508531401518667,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     -0.22550640822794082,
+     -0.5920500623974488,
+     0.6876579993356501,
+     -0.8322577257242083
+    ],
+    "j": 1,
+    "dH_offdiag": 0.3505232763847954,
+    "Q_j_sq": 0.35052327638482306,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     -0.22550640822794082,
+     -0.5920500623974488,
+     0.6876579993356501,
+     -0.8322577257242083
+    ],
+    "j": 2,
+    "dH_offdiag": 0.47287352405028793,
+    "Q_j_sq": 0.4728735240503089,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     -0.22550640822794082,
+     -0.5920500623974488,
+     0.6876579993356501,
+     -0.8322577257242083
+    ],
+    "j": 3,
+    "dH_offdiag": 0.6926529220276367,
+    "Q_j_sq": 0.6926529220276315,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "check": "Q = 0",
+    "dH_offdiag_at_Q0": 0.0
+   },
+   {
+    "Q": [
+     0.6619369287292379,
+     0.917144494625448,
+     1.1292724045906748,
+     -1.169725452588244
+    ],
+    "j": 0,
+    "dH_offdiag": 0.4381604976154696,
+    "Q_j_sq": 0.4381604976154962,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.6619369287292379,
+     0.917144494625448,
+     1.1292724045906748,
+     -1.169725452588244
+    ],
+    "j": 1,
+    "dH_offdiag": 0.8411540240217952,
+    "Q_j_sq": 0.8411540240217684,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.6619369287292379,
+     0.917144494625448,
+     1.1292724045906748,
+     -1.169725452588244
+    ],
+    "j": 2,
+    "dH_offdiag": 1.27525616377,
+    "Q_j_sq": 1.2752561637700046,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.6619369287292379,
+     0.917144494625448,
+     1.1292724045906748,
+     -1.169725452588244
+    ],
+    "j": 3,
+    "dH_offdiag": 1.368257634432768,
+    "Q_j_sq": 1.368257634432772,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "check": "Q = 0",
+    "dH_offdiag_at_Q0": 0.0
+   },
+   {
+    "Q": [
+     0.49112907606886835,
+     0.9959060085004617,
+     -1.5174512378066325,
+     -1.144967510857866
+    ],
+    "j": 0,
+    "dH_offdiag": 0.24120776936026322,
+    "Q_j_sq": 0.24120776936026028,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.49112907606886835,
+     0.9959060085004617,
+     -1.5174512378066325,
+     -1.144967510857866
+    ],
+    "j": 1,
+    "dH_offdiag": 0.9918287777673229,
+    "Q_j_sq": 0.9918287777673218,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.49112907606886835,
+     0.9959060085004617,
+     -1.5174512378066325,
+     -1.144967510857866
+    ],
+    "j": 2,
+    "dH_offdiag": 2.302658259120877,
+    "Q_j_sq": 2.3026582591208813,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.49112907606886835,
+     0.9959060085004617,
+     -1.5174512378066325,
+     -1.144967510857866
+    ],
+    "j": 3,
+    "dH_offdiag": 1.3109506009200689,
+    "Q_j_sq": 1.3109506009200578,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "check": "Q = 0",
+    "dH_offdiag_at_Q0": 0.0
+   },
+   {
+    "Q": [
+     -1.0169994640149218,
+     0.827908371097857,
+     -0.08543321089657195,
+     -0.9005544130410228
+    ],
+    "j": 0,
+    "dH_offdiag": 1.0342879098066415,
+    "Q_j_sq": 1.0342879098066382,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     -1.0169994640149218,
+     0.827908371097857,
+     -0.08543321089657195,
+     -0.9005544130410228
+    ],
+    "j": 1,
+    "dH_offdiag": 0.6854322709339,
+    "Q_j_sq": 0.6854322709339069,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     -1.0169994640149218,
+     0.827908371097857,
+     -0.08543321089657195,
+     -0.9005544130410228
+    ],
+    "j": 2,
+    "dH_offdiag": 0.007298833524099768,
+    "Q_j_sq": 0.00729883352409814,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     -1.0169994640149218,
+     0.827908371097857,
+     -0.08543321089657195,
+     -0.9005544130410228
+    ],
+    "j": 3,
+    "dH_offdiag": 0.8109982508476554,
+    "Q_j_sq": 0.8109982508476611,
+    "dH_diag_max": 0.0
+   },
+   {
+    "Q": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "check": "Q = 0",
+    "dH_offdiag_at_Q0": 0.0
+   }
+  ]
+ },
+ "published": {
+  "pyrazine": [
+   {
+    "source": "Worth, Meyer & Cederbaum, J. Chem. Phys. 105, 4412 (1996), doi:10.1063/1.472327, Eq. (10) and Table I (the G3a/G4P model)",
+    "gamma": "no quadratic term of any kind: H = H0 + diag(-D, D) + lambda Q_10a sigma_x + sum_T kappa Q_T. An off-diagonal gamma Q_10a^2 sigma_x is absent (its value is 0 by omission)."
+   },
+   {
+    "source": "Schneider & Domcke, Chem. Phys. Lett. 150, 235 (1988), doi:10.1016/0009-2614(88)80034-4, Eq. (1a,b)",
+    "gamma": "no quadratic term; off-diagonal lambda Q_10a only."
+   },
+   {
+    "source": "Hahn & Stock, Phys. Chem. Chem. Phys. 3, 2331 (2001), doi:10.1039/b100168j, Eqs. (15)-(19) and Table 1",
+    "gamma": "quadratic terms only on the diagonal: h_nn = E_n + h0 + sum_j kappa_j^(n) q_j + gamma_j^(n) q_j^2 (Eq. 17), with gamma_10a^(1) = gamma_10a^(2) = -0.0180 eV (S1, S2); the S1-S2 coupling is h_12 = lambda q_10a only (Eq. 18). No off-diagonal q_10a^2 term."
+   }
+  ],
+  "butatriene_cation": [
+   {
+    "source": "Cattarius, Worth, Meyer & Cederbaum, J. Chem. Phys. 115, 2088 (2001), doi:10.1063/1.1384872",
+    "gamma": "linear, quadratic and bilinear vibronic coupling (abstract). Whether any off-diagonal quadratic term on the torsion appears in their tables was not verified here from the full text: label (c)."
+   }
+  ],
+  "selection_rule": "S1 (B3u) x S2 (B2u) = B1g in D2h pyrazine; Q_10a is b1g, so Q_10a^2 is ag and <S1| d2H/dQ_10a^2 |S2> must transform as B1g: it vanishes by symmetry. The same holds for X 2B2g / A 2B2u of the butatriene cation with the au torsion (Q^2 is ag, B2g x B2u = Au). Label (a) given the point-group assignments.",
+  "conclusion": "In the published models gamma (off-diagonal Q_c^2 sigma_x) is a symmetry-forbidden term with value 0; it is not a parameter of those models. Added as a parameter (as here), dH/dgamma = Q_c^2 sigma_x != 0 at gamma = 0, so I_gg = 0 there is not a parameterisation artefact; the published diagonal gamma (Hahn & Stock) commutes with Pi and is a different parameter."
+ },
+ "g6_model": {
+  "file": "helios_ref/g6ext.py",
+  "dH_dgamma": "sigma_x (x) Q_10a^2 (exact single-mode Q^2), for every gamma",
+  "check_vs_fock_dH_W2_maxabs": 1.831026719408895e-15,
+  "nonzero": true,
+  "parameter_list": [
+   "E_S1",
+   "E_S2",
+   "kappa_S1_nu6a",
+   "kappa_S1_nu1",
+   "kappa_S1_nu9a",
+   "kappa_S2_nu6a",
+   "kappa_S2_nu1",
+   "kappa_S2_nu9a",
+   "lambda_nu10a",
+   "gamma_nu10a"
+  ],
+  "gamma_star": 0.0
+ },
+ "env": {
+  "sys_executable": "/home/wordson22/miniconda3/envs/helios/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/wordson22/miniconda3/envs/helios"
+ },
+ "git_commit": "d193206b9f6e0a69e3aad0c89b72dcf08c9b45fd",
+ "git_worktree_clean": true
+}

@@ -1,0 +1,48 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 260924
+SLURM_ARRAY_TASK_ID = 175
+SLURM_ARRAY_TASK_COUNT = 800
+SLURM_ARRAY_TASK_MAX = 799
+SLURM_ARRAY_TASK_MIN = 0
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 261104
+SLURM_JOB_NAME = g5_cheb
+SLURM_JOB_NODELIST = rbcn008
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 1772362
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 2
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 1772362
+==========================================
+G5_cheb_s0_d175 on rbcn008 restart 0
+  t=   4.000 fs  P=[0.04582, 0.95418]  wall 69 s
+  t=   8.000 fs  P=[0.07165, 0.92835]  wall 137 s
+  t=  12.000 fs  P=[0.1494, 0.8506]  wall 204 s
+  t=  16.000 fs  P=[0.28513, 0.71487]  wall 272 s
+  t=  20.000 fs  P=[0.36937, 0.63063]  wall 339 s
+  t=  24.000 fs  P=[0.46933, 0.53067]  wall 407 s
+  t=  28.000 fs  P=[0.582, 0.418]  wall 475 s
+  t=  32.000 fs  P=[0.66336, 0.33664]  wall 542 s
+  t=  36.000 fs  P=[0.72196, 0.27804]  wall 610 s
+  t=  40.000 fs  P=[0.77486, 0.22514]  wall 678 s
+  t=  44.000 fs  P=[0.82682, 0.17318]  wall 746 s
+  t=  48.000 fs  P=[0.85677, 0.14323]  wall 813 s
+  t=  52.000 fs  P=[0.86078, 0.13922]  wall 881 s
+  t=  56.000 fs  P=[0.85305, 0.14695]  wall 949 s
+  t=  60.000 fs  P=[0.86047, 0.13953]  wall 1016 s
+  t=  64.000 fs  P=[0.86061, 0.13939]  wall 1084 s
+  t=  68.000 fs  P=[0.85566, 0.14434]  wall 1151 s
+  t=  72.000 fs  P=[0.86338, 0.13662]  wall 1219 s
+  t=  76.000 fs  P=[0.80286, 0.19714]  wall 1286 s
+  t=  80.000 fs  P=[0.60386, 0.39614]  wall 1354 s
+  t=  84.000 fs  P=[0.51569, 0.48431]  wall 1421 s
+  t=  88.000 fs  P=[0.53937, 0.46063]  wall 1489 s
+  t=  92.000 fs  P=[0.61671, 0.38329]  wall 1556 s
+  t=  96.000 fs  P=[0.72892, 0.27108]  wall 1624 s
+  t= 100.000 fs  P=[0.81699, 0.18301]  wall 1691 s
+  t= 104.000 fs  P=[0.85098, 0.14902]  wall 1758 s
+slurmstepd: error: *** JOB 261104 ON rbcn008 CANCELLED AT 2026-12-01T02:00:23 ***

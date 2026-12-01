@@ -1,5 +1,6 @@
 """G2 pre-propagation checks (REGISTRATION.md R2): the SHARC LVC reader, the
 matrix-free Fock H*psi, the Chebyshev propagator and the lean split-operator path."""
+import os
 from pathlib import Path
 
 import numpy as np
@@ -12,7 +13,8 @@ from helios_ref.fock import FockBasis, propagate_eig
 from helios_ref.grid_so import GridSO
 from helios_ref.model import lvc_two_state
 
-ZIP4 = Path("/media/wordson22/Expansion/projects2/benchmark_data/literature/plasser2019/esi_zip/ResearchData/Fig4")
+DATA_ROOT = Path(os.environ.get("HELIOS_DATA", "/media/wordson22/Expansion/projects2/benchmark_data"))   # override: env HELIOS_DATA
+ZIP4 = DATA_ROOT / "literature/plasser2019/esi_zip/ResearchData/Fig4"
 TPL = ZIP4 / "Params_MR-CISD/LVC.template"
 needs_esi = pytest.mark.skipif(not TPL.exists(), reason="ESI zip not present")
 EH = sc.physical_constants["Hartree energy in eV"][0]

@@ -1,0 +1,89 @@
+RESUME from checkpoint /scratch/param_user/wordson/g5_data/g5/ckpt/G5_expm_s0_d060.npz
+  t=  91.000 fs  P=[0.59128, 0.40872]  wall 82 s
+  t=  94.000 fs  P=[0.6725, 0.3275]  wall 159 s
+  t=  97.000 fs  P=[0.75551, 0.24449]  wall 235 s
+  t= 100.000 fs  P=[0.81703, 0.18297]  wall 312 s
+  t= 103.000 fs  P=[0.84792, 0.15208]  wall 388 s
+  t= 106.000 fs  P=[0.84782, 0.15218]  wall 460 s
+  t= 109.000 fs  P=[0.82913, 0.17087]  wall 527 s
+  t= 113.000 fs  P=[0.79906, 0.20094]  wall 605 s
+  t= 117.000 fs  P=[0.79734, 0.20266]  wall 682 s
+{
+ "script": "scripts/g5/runs.py expm",
+ "method": "fock.py sparse H + scipy expm_multiply",
+ "registration": "R5",
+ "job": "expm",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 0,
+ "eps": 0.0001,
+ "dir": 60,
+ "dtheta": [
+  -2.3062393605330414e-05,
+  2.740699444070767e-06,
+  -1.9843563813488286e-06,
+  -1.0800610222017187e-06,
+  -1.7589960341106837e-06,
+  6.9808618897185e-06,
+  2.470625459539545e-06,
+  -6.087029646618359e-07,
+  -9.428077551359679e-06
+ ],
+ "theta": [
+  -0.46172306239360533,
+  0.46170274069944406,
+  -0.09640198435638135,
+  0.0469989199389778,
+  0.15939824100396588,
+  0.11940698086188972,
+  0.20120247062545954,
+  0.048399391297035334,
+  0.18249057192244864
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "dim": 2254230,
+ "nnz": 19718622,
+ "wall_s_this_process": 739.9758589267731,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_expm_s0_d060.npz",
+ "data_sha256": "c81a1d08b01c76e80df1b41ae7c4cf31aa9002256872a9f519822592ecef204f",
+ "maxrss_MB": 950.140625,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_expm_s0_d060.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [
+   {
+    "from_step": 88,
+    "checkpoint_saved_at": "2026-12-01 01:26:57",
+    "resumed_at": "2026-12-01 04:30:36"
+   }
+  ],
+  "first_started_at": "2026-12-01 01:26:57"
+ },
+ "resumed": true,
+ "host": "rbcn016",
+ "slurm": {
+  "SLURM_JOB_ID": "261124",
+  "SLURM_ARRAY_JOB_ID": "261123",
+  "SLURM_ARRAY_TASK_ID": "0",
+  "SLURM_JOB_NODELIST": "rbcn016",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "git_commit": "0c958a8504ee145c22086fa8915df9d8119ed8ac",
+ "git_worktree_clean": true
+}

@@ -1,0 +1,12 @@
+JobID|JobName|State|ExitCode|Elapsed|NodeList
+261476|g4_r6_scaling|COMPLETED|0:0|07:20:34|rbcn013
+261480_0|g6_node|COMPLETED|0:0|06:37:27|rbcn004
+261480_1|g6_node|COMPLETED|0:0|06:20:47|rbcn014
+261480_2|g6_node|COMPLETED|0:0|06:25:07|rbcn023
+
+261181  2026-12-01T10:13:31+05:30  submit/node_b06.sbatch (node jobs 24-27%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 6
+261250  2026-12-01T11:19:12+05:30  submit/node_b07.sbatch (node jobs 28-31%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 7
+261295  2026-12-01T12:29:50+05:30  submit/node_b08.sbatch (node jobs 32-33%4)  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R5a exclusive-node launch, batch 8
+261476  2026-12-01T15:29:44+05:30  r6_scaling.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R6 criterion (iii): G4S split-operator FD scaling, 16 steps, one exclusive node
+261477  2026-12-01T15:42:54+05:30  g6_setup.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R7 G6 set-up: bounds L3/L4 + parity run (STOP rule), one exclusive node
+261480  2026-12-01T16:09:05+05:30  g6_node.sbatch  via group wrapper 'sbatch <script> 1' (account iiser_kolkata)  R7 G6 main runs: 124 items, 3 exclusive node jobs (array 0-2%3), after parity PASS 1.21e-13

@@ -1,0 +1,24 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 260895
+SLURM_JOB_NAME = helios_pytest
+SLURM_JOB_NODELIST = rbcn040
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 278392
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 8
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 278392
+==========================================
+ENV_PARAM.json written: rbcn040 922fc6ee491977e782c9c604df0a95ff60c26d9f True
+....................................................                     [100%]
+52 passed in 62.71s (0:01:02)
+pytest exit 0

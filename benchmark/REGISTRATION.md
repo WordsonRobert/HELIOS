@@ -21,6 +21,10 @@ Registration history (each entry is a separate git commit):
 | R3b | 2026-11-24 | STANDING rules for all future gates and models (user-approved): rule 0.7, the split-operator box from the lower adiabatic surface at E0 + 0.5 eV plus a 5-width tail margin, verified to contain every box that held (G2 R2a, G3a R3, G3b R3a); rule 0.8, the helios environment, recorded in every manifest and enforced by scorers and the test suite. Nothing already scored is re-scored. |
 | R4 | 2026-11-24 | G4 set-up: the pyrazine model becomes G3a (user instruction; it replaces R3's G3b choice before any G4 run), plus the SO2 singlet subset. Fixed: θ (9 and 14 parameters), windows, ladders, TL and FD definitions, and the "best step" and "plateau" definitions. Independent integrators: the split-operator on the R3b box for SO2, and sparse expm_multiply for G3a, whose split-operator grid does not fit. G5 and G6 are not set up. |
 | R5 | 2026-11-29 | G5 set-up, written before any G5 run (user instruction): model G4P, I(θ*) = G4's I_s_ref (sha256 fixed), D_dyn by expm_multiply at L3, the 1,600 directions generated and hashed, bootstrap seed, Stage A (scored, local) / Stage B (descriptive, GPU), Table 1 rerun deferred, precision and Chebyshev spot-check BLOCK rules, execution, and the pre-registered validation of a JAX GPU Chebyshev port. Changes no G5 bar. |
+| R5a | 2026-11-30 | G5 addendum (user instruction): execution on PARAM Rudra with the Chebyshev propagator as registered; parity STOP rule; precision floor; expm spot-check. Later notes: account iiser_kolkata (approved 2026-12-01), exclusive-node layout after the site job-end cleanup. No bar changed. |
+| R6 | 2026-12-01 | **Post-result** G4 amendment: the R4 near-null absolute bar is below FP64 resolution for the split-operator FD; criterion for columns null by structure (code assertion, TL exactly 0, FD residue ∝ 1/h); separate re-score into `manifest/g4_amended.json`. `manifest/g4.json` (BLOCKED) stays. |
+| R7 | 2026-12-01 | G6 set-up, before any G6 run: model G4P + γQ_10a²σ_x (γ* = 0, explicit 10-parameter list), generator check (current code, old bytecode, published models), cases (a)–(e2), TL and FD-sweep methods, the operational exact-zero rule, predictions including (e2) = zero, quantification, onset, basis check, parity STOP rule, verdict. Changes no R1 bar. |
+| Close | 2026-12-01 | **Phase 1 closed (no registration change).** Scored: G4 R6 amended PASS (`manifest/g4_amended.json`; R4 BLOCKED stays in `manifest/g4.json`), G5 PASS (`manifest/g5.json`), G6 PASS with 7/7 case predictions confirmed (`manifest/g6.json`); G6 onset (descriptive) not ∝ γ*² over the registered four γ*. Two scorer fixes after first run, recorded in commits cb27ea8 and ce77654, neither changing a bar or rule: G4 amended scorer reads the fetched npz locally (sha256 recorded); G6 display ratio undefined when ∂y/∂λ ≡ 0 (case e1). Final table and conclusion in GATE_REPORT.md. |
 
 ---
 
@@ -934,6 +938,90 @@ not part of the verdict, as in R1.
      expm FD at h*;
   5. method 4.
 
+### G4 amendment R6 (2026-12-01, user instruction) — **POST-RESULT**: G4S near-null columns that are null by structure
+
+**This amendment is written after the G4 result.** `manifest/g4.json` (G4 BLOCKED, with G4S BLOCKED
+on G4.0b) stays on record unchanged and is never re-scored. R6 adds a criterion and a separate
+re-score, written to `manifest/g4_amended.json`. GATE_REPORT shows both verdicts. No other bar
+changes: the relative per-column bar of 1e-5, G4.0a, G4.1–G4.4 and the R4 FD definitions all stand.
+
+**Why the R4 absolute bar cannot be met in FP64 (arithmetic from `manifest/g4.json`).**
+* R1a/R4 near-null-column bar: max_{n,k} |J_ind − J_ref| ≤ 1e-12 · max|J_big| = 1e-12 × 7.2219 =
+  7.2219e-12.
+* For these columns J_ref is exactly 0 (below), so the bar applies to J_ind itself. J_ind is a
+  central FD, J_ind = Δp / (2h) with Δp = p(θ*+h) − p(θ*−h). The bar therefore needs
+  |Δp| ≤ 2h · 7.2219e-12, for every one of the 400 population entries.
+* With the registered G4.2 plateau steps h* (r* = 1e-6):
+
+| column | h* (eV) | needed max|Δp| = 2h*·7.22e-12 | in ulps of a population in [0.5, 1) (1.11e-16) | observed max|Δp| (R4 run) | E_J (R4) |
+|---|---|---|---|---|---|
+| eps_1A1 | 1.000e-6 | 1.44e-17 | 0.13 | 2.99e-14 | 1.49e-8 |
+| eps_1B2 | 8.404e-6 | 1.21e-16 | 1.09 | 6.99e-14 | 4.16e-9 |
+| kappa_1A1_mode7 | 1.764e-8 | 2.55e-19 | 0.002 | 6.24e-14 | 1.77e-6 |
+| kappa_1B2_mode7 | 1.306e-7 | 1.89e-18 | 0.017 | 2.22e-14 | 8.50e-8 |
+| kappa_1A1_mode8 | 2.491e-8 | 3.60e-19 | 0.003 | 8.82e-14 | 1.77e-6 |
+| kappa_1B2_mode8 | 4.637e-7 | 6.70e-18 | 0.060 | 7.58e-14 | 8.18e-8 |
+| lambda_1A1_1B2_mode9 | 4.515e-7 | 6.52e-18 | 0.059 | 6.18e-14 | 6.85e-8 |
+
+* The populated states ¹B1 and ¹A2 have populations of order 0.1–1, and the spacing of doubles in
+  [0.5, 1) is 2⁻⁵³ ≈ 1.11e-16. For 6 of the 7 columns the bar needs the ± runs to agree **below one
+  ulp** of an O(1) population. For eps_1B2 it needs agreement to about one ulp. Both runs take
+  20,000 Strang steps (100 fs / 0.005 fs), whose accumulated round-off is the observed 2–9e-14.
+  The residue sits entirely in P(¹B1) and P(¹A2); P(¹A1) and P(¹B2) stay ≤ 1e-29 in every run.
+  The bar is below FP64 resolution for this integrator: it is a badly chosen bar (the finding R1's
+  preamble provides for), not a defect of the model or of J.
+
+**Why these columns are null (decoupled-block theorem C6).**
+* The 7 columns are exactly the ¹A1/¹B2 block: ε(¹A1), ε(¹B2), κ(¹A1) and κ(¹B2) on modes 7 and 8,
+  and λ(¹A1–¹B2) on mode 9.
+* In the G4S model W0 and every W1[j] have no element between {¹A1, ¹B2} and {¹B1, ¹A2}. H is then
+  block-diagonal, H = H_AB ⊕ H_BA. The start |¹B1⟩|000⟩ lies in the {¹B1, ¹A2} block, so
+  ψ(t) = e^{−iH_{BA}t/ħ}ψ0 never leaves it. H_BA contains none of the 7 parameters, so ψ(t), and with
+  it every population, is independent of them to all orders. J columns are exactly 0, and the
+  {¹A1, ¹B2} populations are exactly 0.
+* This is theorem C6 (`pop_indep_of_decoupled_block`, `benchmark/theory/THEOREMS.md`). The
+  argument above is elementary, label (a). Its Lean formalisation is still open, and R6 does not
+  depend on it.
+
+**New criterion: a near-null column that is null by structure.** In G4.0b part (ii), the
+independent-integrator J, a column below the R1a threshold (max|J_big[:, i]| < 1e-6 · max|J_big|)
+is **null by structure** and passes iff all three hold:
+1. **(i) Code assertion.** In the scored model object, W0[a,b] = 0 and W1[j,a,b] = 0 exactly for every
+   a ∈ {¹A1, ¹B2}, b ∈ {¹B1, ¹A2} and every mode j. The parameter's generator ∂H/∂θ_i has its
+   electronic matrix entirely inside {¹A1, ¹B2}, and the initial state lies entirely in {¹B1, ¹A2}.
+   A pytest asserts this (`tests/gate/test_g4s_blocks.py`), and the R6 scorer re-checks it.
+2. **(ii) TL exactly zero.** The tangent-linear column is exactly 0.0 (max abs = 0.0, no tolerance) at
+   every rung and step already run: L1 dt 1, L2 dt 1 and 0.5, L3 dt 1 and 0.5, L4 dt 1 and 0.5,
+   L5 dt 0.5.
+3. **(iii) The split-operator FD residue is round-off, scaling as 1/h.**
+   * Runs: the R4 X_ind split-operator (R3b box, 200×120×120, Δt = 0.005 fs). Central FD at absolute
+     steps h ∈ {1e-4, 1e-5, 1e-6, 1e-7} eV, for two representative columns: eps_1A1 (a W0 generator)
+     and kappa_1A1_mode7 (a W1 generator). That is 16 propagations.
+   * E_J(h) = max_{n,k} |J_FD(h)|, since the reference is exactly 0.
+   * Pass iff, for each of the two columns: (a) the least-squares slope of log10 E_J against
+     log10 h lies in [−1.25, −0.75]; and (b) max|Δp| = 2h·E_J ≤ 1e-12 at every h (round-off scale,
+     10⁶ below the G4.0a population bar).
+   * E_J·h is reported for each h (descriptive; it should be roughly constant).
+   * For the other 5 null columns, (iii) is not run separately (scope set by the user). Their R4 h*
+     runs show the same round-off level (max|Δp| 2.2–8.8e-14), and this is reported (descriptive).
+
+A null-by-structure column that fails any of (i)–(iii) keeps the R4 result. Non-null columns are
+scored exactly as in R4.
+
+**Amended re-score (`scripts/g4/g4_amend_score.py`, written before the R6 runs).**
+* It reads `manifest/g4.json` and the R4/R6 run manifests.
+* G4S G4.0b(amended) = (ladder pair L4/L5 passes as in R4) and (every non-null J_ind column meets
+  1e-5) and (every near-null column is null by structure and passes (i)–(iii)) and (the
+  split-operator FD edge norm ≤ 1e-6).
+* G4S(amended) = PASS iff G4.0a, G4.0b(amended), G4.2 and G4.3 all pass, using R4's values.
+* G4(amended) = PASS iff G4P (R4 verdict), G4S(amended), G4.1, G4.4 (both models scored) and the full
+  pytest suite (re-run) all pass.
+* Label (b).
+
+**Execution.** One exclusive cpu node on PARAM Rudra (R5a rules: account iiser_kolkata, group
+wrapper `sbatch <script> 1`), 16 srun steps of 2 CPUs and 3 GB each, checkpointed. Code:
+`scripts/g4/r6_scaling.py`, outputs `manifest/g4_G4S_r6so_*.json`.
+
 ---
 
 ## G5 — Small-Δθ test
@@ -1185,6 +1273,153 @@ scratchpad (not a G5 result) reproduced it bit for bit.
   with Stage A from expm and Stage B from the GPU, at which the median ratio
   leaves [0.9, 1.1] or ρ < 0.9.
 
+### G5 addendum R5a (2026-11-30, user instruction) — execution on PARAM Rudra, Chebyshev as registered
+
+Written before any PARAM Rudra run and before any G5 number is scored. It
+**changes no bar**: the R1 bars, the precision BLOCK rule (100 × floor), the
+spot-check bar (1e-3) and the breakdown rule are as above. Where R5 and R5a
+differ, R5a governs.
+
+**What changes.**
+* **Propagator for D_dyn: the reference matrix-free Chebyshev at the G4P L3
+  rung (33,45,33,23)**, as G5 was originally registered: `helios_ref/cheb.py`
+  with exactly G4's FD-run settings (step 1 fs, the θ* bounds of
+  `g4_G4P_tl_L3_dt1.0.json`, cut |J_k| < 1e-15). This is `scripts/g5/runs.py
+  cheb`, unchanged. It is used for all 8 × 200 directions, both stages.
+* **Execution moves to PARAM Rudra**, host `paramrudra.bose.res.in` (login
+  nodes login02/login03), SLURM partition `cpu` (Xeon Gold 6240R, 48 cores
+  and 192 GB per node), account `param_old_account`. One array of 1,600
+  tasks, one direction per task, 2 cores, 3 GB and 8 h per task,
+  `OMP/OPENBLAS/MKL_NUM_THREADS=2`, at most 96 concurrent tasks. Task i is
+  scale i // 200, direction i % 200, so the scored scales come first.
+  Checkpoints every 30 min as in R5; a requeued task resumes.
+* **Unchanged from R5:** model and observable (exactly G4P: |S2⟩|0000⟩,
+  T_F = 120 fs, Δt = 1 fs, y = (P_S1, P_S2)(t_k), k = 1…120, σ = 0.01);
+  I(θ*) = `I_s_ref` from `manifest/g4.json` (float64 sha256
+  `19a1671d65f7cafb34ea1b4c259f9e2480084a4e79c78e4a6310d913f6d90200`; g4.json
+  sha256 `4e9f7670374f911331eb161698c591af85eab6e50a3cd9a08f5e045583c5df79`,
+  checked unchanged today); the directions file `manifest/g5_directions.npz`
+  (sha256 `5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57`);
+  the statistics, with the bootstrap seed **20261120**.
+* **y(θ*) for D_dyn** is `G5_cheb0` run on PARAM Rudra (`runs.py cheb0`),
+  replacing G4's expm y(θ*).
+* **Laptop R5 runs** (`G5_cheb0`, `G5_cheb_s0_d000`, `_d020`, `G5_expm0_rep`,
+  `G5_expm_s0_d000…d160`, the CPU-JAX validation) are kept as records. The
+  local driver was stopped on 2026-11-30 at 01:46 with 8 of 412 jobs done.
+  None of them enters a G5 number. The single exception is the laptop
+  `G5_cheb0`, which is the parity reference below.
+* **The GPU path is not used.** Stage B is the same Chebyshev on PARAM Rudra,
+  so rule 0.8 holds for both stages.
+
+**Environment (rule 0.8 on PARAM Rudra).** Prefix
+`/home/param_user/wordson/env`, which `provenance.py` accepts as a
+second helios prefix. It mirrors the laptop helios env: conda for Python
+3.11.15, then the same pip wheels (numpy 1.26.4 and scipy 1.17.1 with their
+bundled OpenBLAS, pytest 9.1.1, PyYAML 6.0.3, matplotlib 3.10.9; torch
+2.5.1 CPU wheel for the torch test). The gate pytest suite must pass there
+inside a SLURM job. The code on the cluster is `git archive` of a committed
+HEAD. `GIT_COMMIT` and `CODE_SHA256SUMS` stand in for `.git`, so manifests
+still carry `git_commit` and `git_worktree_clean`.
+
+**Parity check (before the array; STOP rule).** One small SLURM job
+recomputes y(θ*) (`G5_cheb0`) and the G4P FD runs `G4P_fd_L3_r0_p0_p` and
+`G4P_fd_L3_r4_p4_m` with G4's own `scripts/g4/runs.py fd`. Each must match
+its laptop value (laptop `G5_cheb0`; the G4 FD npz) to **max abs ≤ 1e-12**
+over all 121 × 2 populations. If any does not, the hardware changed the
+numbers: nothing is launched, and this is reported. Record:
+`manifest/g5_param_parity.json`.
+
+**Precision check (BLOCK rule, bar unchanged).** Noise floor = max(a, b):
+* (a) ‖y_rep − y_cheb0‖₂, where y_rep is one re-run of y(θ*) on PARAM Rudra
+  (`G5_cheb0_rep`, the same job);
+* (b) = 7.82e-8, as in R5.
+
+The smallest ‖Δy‖ at ε = 1e-4 is reported against the floor. If any of the
+400 scored directions has ‖Δy‖ < 100 × floor, Stage A is **BLOCKED**.
+
+**Independent-integrator spot-check (BLOCK rule, bar unchanged).** The roles
+of R5 are swapped. The ε = 1e-4 directions 0, 20, …, 180 are also run with
+scipy `expm_multiply` at L3 (`runs.py expm`), together with one expm y(θ*)
+(`runs.py expm0`, tag `G5_expm0_rep`), all on PARAM Rudra (an 11-task
+array). D_expm = ‖y_expm(θ* + δθ) − y_expm(θ*)‖₂/σ. If |D_expm − D_cheb| /
+D_cheb > 1e-3 for any of the 10, Stage A is **BLOCKED**.
+
+**Account (2026-12-01, user-approved).** The account `param_old_account` has a
+SLURM billing limit of 0 (QOS GrpTRESMins billing=0, 2,578,520 used), so every
+submission under it is refused (`QOSGrpBillingMinutes`). No G5 job ran under
+it. the PI approved the group account **`iiser_kolkata`** on 2026-12-01 at
+00:21 (WhatsApp), with submission through the group's `sbatch` wrapper
+(`~/.bashrc`, which feeds project 1 = `iiser_kolkata` to
+`/home/apps/snapshots/i_sbatch`). Every G5 job therefore runs under
+`iiser_kolkata`. Every option is an `#SBATCH` line in the job script, and the
+job is submitted as `sbatch <script> 1`. The wrapper passes only the script
+path, so arrays and throttles are `#SBATCH` lines too: main array `%88`,
+expm spot-check array `%8`, at most 96 concurrent. PARAM Rudra's MaxArraySize is 1001, so the 1,600-task array is two arrays of
+800 (`array.sbatch`, tasks 0–799; `array_b.sbatch`, tasks 800–1599), both named `g5_cheb` with
+`--dependency=singleton`, so the second starts only after the first has ended. Each submission and its
+method are logged in `~/wordson/JOBS.txt`. This changes no bar.
+
+**Layout change (2026-12-01, user-approved): exclusive nodes.** The first
+launch ran one direction per array task, 2 CPUs each, many tasks per node:
+* arrays 260924 (tasks 0–799) and 261013 (tasks 800–1599), the expm array
+  260915, and the resubmission 261032.
+
+On PARAM Rudra, whenever one of our jobs ended, every other task of ours on
+that node was killed by SIGKILL in the same second (state FAILED, exit 0:9,
+no SLURM or OOM message, MaxRSS about 470 MB of 3 GB):
+
+| Node | Our job that ended | Our tasks killed |
+|---|---|---|
+| rbcn122 | 260924_85 at 01:19:36 | 15 |
+| rbcn090 | 260924_26 and _28 at 01:30:21 | 22 |
+| rbcn117 | 260924_52 at 01:30:46 | 23 |
+| rbcn016 | 260924_22 at 01:30:50 | 23 |
+| rbcn040 | 260915_0 at 01:39:07 | 23 (7 expm, 16 Chebyshev) |
+
+The cause is the site's job-end cleanup, which kills all processes of the
+job's Unix user on the node. The account is shared, so every task is the same
+user.
+* No other job of this user ran after 00:00 on 2026-12-01, so no other group
+  job was affected.
+* The four jobs were cancelled at 01:59.
+* 7 runs finished: G5_cheb_s0_d016, d022, d026, d028, d052, d085 and
+  G5_expm0_rep. Each npz sha256 was checked against its manifest. d016 wrote
+  its manifest and npz completely and was killed while exiting.
+* 67 Chebyshev and 7 expm runs had 30-min checkpoints. They resume.
+* The logs are `logs/param_run1/`.
+
+**The relaunch is the launch.** It is not the one allowed resubmission,
+because the cause was the site cleanup and not our code. The resubmit-once
+rule still applies to real failures.
+
+New layout:
+* `scripts/g5/param/node.sbatch` takes one whole node (`--exclusive`, 24 ×
+  2 CPUs, 1,536 MB per CPU, 6 h). It runs items 48j…48j+47 of
+  `worklist.txt` as `srun` steps, 24 at a time, each with 2 CPUs and 3 GB,
+  and waits for all of them. No job of ours therefore ends while our own work
+  is still running on its node, and no two of our jobs share a node.
+* `worklist.txt` lists the 10 expm spot-check directions, then the 1,600
+  Chebyshev tasks in task order, so the scored scales come first.
+* There are 34 node jobs, in batches of 4 (`%4`), all named `g5_node` with
+  `--dependency=singleton`. At most 4 nodes run at once, which is 96
+  directions.
+* At most 2 batches (8 array elements) are queued or running at once.
+  SLURM sets no job-count limits on `iiser_kolkata` (`GrpJobs`,
+  `GrpSubmitJobs`, `MaxJobsPU` and `MaxSubmitJobsPU` are all unlimited). The
+  reported group policy is 12 running jobs, 15 nodes and 24 queued, and the
+  group had 14 running jobs at 02:05. Our ≤ 8 keeps the group within 24
+  queued + running.
+* Submission is unchanged: the group wrapper, logged in `JOBS.txt`.
+
+This changes no bar and no arithmetic.
+
+**Outputs.** Cluster manifests are copied back to `manifest/g5_param/`, and
+their npz files to `benchmark_data/g5_param/`. The sha256 of each npz is
+checked against its manifest. `g5_score.py stageA | stageB | final` writes
+`g5_stageA.json`, `g5_stageB.json` and `manifest/g5.json`. `g5.json` holds
+the Stage A verdict, all scales, the breakdown scale, and the 5 directions
+per scale with the largest |log(FRHM/D_dyn)| (descriptive).
+
 ---
 
 ## G6 — I_γγ at γ* = 0
@@ -1214,6 +1449,126 @@ with Π = (Q_c → −Q_c) ⊗ σ_z, while Q_c² σ_x anticommutes with σ_z. Th
 ∂⟨A⟩/∂γ = 0 for Π-even observables A whenever ψ0 is a Π eigenstate:
 predicted zero for (a), (b) and (d)-|1⟩; nonzero for (c), (d)-coherent and
 Re ρ_12.
+
+### G6 set-up R7 (2026-12-01, user instruction) — written before any G6 run
+
+This fills in what §G6 (R1) leaves open. It changes no G6 bar or rule: the "exact zero" rule, the
+parameterisation-artefact rule, the mechanism rule and the label-(c) hypothesis are R1's. Code:
+`helios_ref/g6ext.py`, `scripts/g6/` (`g6common.py`, `runs.py`, `generator_check.py`, `g6_score.py`). Pytest:
+`tests/gate/test_g6_setup.py`.
+
+**Model.**
+* G4P (pyrazine G3a, Worth, Meyer & Cederbaum 1996, the G4/G5 model) at θ*, plus
+  γ · Q_c² ⊗ σ_x with Q_c = ν10a (the b1g coupling mode) and γ* = 0.
+* Q_c² uses the exact single-mode matrix elements of `fock.py` (`q2_op`), not the square of the truncated Q.
+  ∂H/∂γ = σ_x ⊗ Q_c² for every γ.
+* θ has 10 entries, enumerated explicitly: G4P's 9 (E_S1, E_S2, κ_S1/κ_S2 on 6a, 1 and 9a, λ on 10a) and
+  γ_nu10a = 0.0. No "nonzero parameters only" helper is used; a pytest asserts the list.
+* Basis and propagation: G4P's s_ref, L3 = (33, 45, 33, 23), with Chebyshev steps of 1 fs.
+* Time grid, σ and window are identical to G4P: t_k = 1…120 fs, σ = 0.01 in the absolute units of each
+  observable.
+* Spectral bounds: computed once per rung as the union over γ ∈ {−0.03, 0, +0.03} at θ*, and used by every G6
+  run on that rung. The extreme eigenvalues of H₀ + γV are concave/convex in γ, so this union bounds every
+  |γ| ≤ 0.03; a pytest checks this on a small basis.
+
+**Generator check (R1 step 1)**, run by `scripts/g6/generator_check.py` before any propagation, written to
+`manifest/g6_generator.json`:
+* (i) **Current `core/hamiltonian.py`.** `build_H(Q, E_s, kappa, lam)` has no γ: it is read from the h5 file by
+  `load_params` and never enters H. So ∂H/∂γ ≡ 0. Under R1, any I_γγ = 0 from this code is a
+  **parameterisation artefact**.
+* (ii) **Old 30 May bytecode** (`_ham30.pyc`, `build_H_KDC_general`). The bytecode is run in an isolated
+  subprocess, and a central difference in γ is compared with Q_j² on the off-diagonal: the coupling is
+  Σλ Q_j + Σγ Q_j², so γ enters linearly and ∂H/∂γ = Q_j² σ_x ≠ 0. This is not an artefact. In the old
+  frozen-nuclei propagators it is evaluated at fixed sampled Q, and it vanishes at Q = 0 (the G1 root cause).
+* (iii) **Published models.**
+  * Pyrazine: Worth et al. 1996, Eq. (10), and Schneider & Domcke 1988, Eq. (1), have no quadratic term.
+  * Hahn & Stock 2001, Eqs. (17)–(18), have only diagonal quadratic terms, γ₁₀ₐ⁽¹⁾ = γ₁₀ₐ⁽²⁾ = −0.0180 eV, and
+    S1–S2 coupling λq₁₀ₐ only.
+  * Butatriene cation: Cattarius et al. 2001 use linear, quadratic and bilinear couplings. Whether an
+    off-diagonal torsion² term appears in their tables is not verified here, label (c).
+  * Selection rule, (a) given the D2h assignments: B3u × B2u = B1g, and Q_10a² is ag, so an off-diagonal
+    Q_c² coupling is symmetry-forbidden. The same holds for the butatriene X̃/Ã pair with the au torsion.
+  * In the published models, γ (off-diagonal) is therefore a forbidden term, not a parameter. Added as a
+    parameter, as here, its generator is nonzero.
+* (iv) **The G6 model.** ∂H/∂γ = σ_x ⊗ Q_10a² ≠ 0, checked against `fock.py`'s W2 assembly. So no G6 zero
+  can be a parameterisation artefact. If some cases vanish, the mechanism is to be identified and
+  demonstrated by breaking it (R1).
+
+**Cases.**
+
+| case | start | observable y(t_k), k = 1…120 |
+|---|---|---|
+| (a) | \|S2⟩\|0000⟩ | P_S1, P_S2 (240 entries; the G4P y) |
+| (b) | \|S1⟩\|0000⟩ | P_S1, P_S2 |
+| (c) | (\|S1⟩ + \|S2⟩)/√2 ⊗ \|0000⟩ | P_S1, P_S2 |
+| (d1) | \|S2⟩ ⊗ \|1⟩₁₀ₐ\|000⟩ (one quantum in ν10a) | P_S1, P_S2 |
+| (d2) | \|S2⟩ ⊗ coherent state on ν10a with ⟨Q₁₀ₐ⟩ = 1.0 (α = 1/√2; `fock.py` construction, renormalised after truncation) ⊗ \|000⟩ | P_S1, P_S2 |
+| (e1) | \|S2⟩\|0000⟩ | Re ρ₁₂(t), ρ₁₂ = Σ_v c_S1,v c*_S2,v (120 entries) |
+| (e2) | \|S2⟩\|0000⟩ | \|⟨ψ₀\|ψ(t)⟩\|² (120 entries) |
+
+Cases (a), (e1) and (e2) share the same propagations. Every run records P, ρ₁₂ and ⟨ψ₀|ψ⟩ at every t_k.
+
+**Methods.**
+* **TL (G4 method 2).** The augmented generator from each start, with all 10 columns, at L3 and a 1 fs step,
+  with the k²-weighted series cut. The derivatives of ρ₁₂ and of the autocorrelation come from the same
+  tangent block (formulas in `g6ext.py`, checked by pytest against a dense augmented exponential and FD).
+* **FD (G4 method 1).** Central differences in γ at absolute steps h ∈ {1e-2, 3e-3, 1e-3, 3e-4, 1e-4, 3e-5,
+  1e-5, 3e-6, 1e-6, 3e-7, 1e-7} eV. γ* = 0, so R4's zero rule (1e-6 eV at every sweep point) would give no
+  sweep; R1's G6 rule needs one, so the R4 step values are used as absolute eV steps. The FD uses plain
+  Chebyshev at L3 with the same bounds: 5 starts × 11 × 2 = 110 propagations.
+
+**The "exact zero" rule (R1), made operational.**
+* TL part (R1, verbatim): max|∂y/∂γ|_TL ≤ 1e-12 · max|∂y/∂λ|_TL, with the same case and observable, λ on 10a.
+* FD part, "decreases as O(h²) or reaches round-off over the sweep":
+  * (α) round-off: max|y(+h) − y(−h)| ≤ 1e-12 at every h; or
+  * (β) O(h²): the LS slope of log₁₀ max|J_FD(h)| on log₁₀ h over the three largest h is ≥ 1.8, and the
+    round-off condition holds for every h ≤ 1e-5.
+* "Exact zero" iff both parts hold; otherwise the case is "nonzero" (R1).
+* If the TL part and the FD part disagree, the case is recorded as **TL/FD inconsistent**: a method failure,
+  diagnosed, with nothing adjusted.
+* For nonzero cases, method validation uses the G4.2 bar on the γ column:
+  min_h max|J_FD(h) − J_TL| / max|J_TL| ≤ 1e-5.
+
+**Pre-registered predictions, label (c), to be tested.** Π = (Q_c → −Q_c) ⊗ σ_z. A pytest checks that
+ΠH(γ)Π = H(−γ) exactly, and that the (a), (b) and (d1) starts are Π eigenstates while the (c) and (d2) starts
+are not.
+* Zero: (a), (b) and (d1) (R1).
+* Nonzero: (c), (d2) and (e1) (R1).
+* **(e2), stated now:** **zero**. The amplitude derivative is
+  ∂⟨ψ₀|ψ(t)⟩/∂γ = −(i/ħ)∫⟨ψ₀|U(t−s) V U(s)|ψ₀⟩ ds, with V = Q_c²σ_x Π-odd. U(s)ψ₀ stays in ψ₀'s Π sector,
+  V maps it to the other sector, U(t−s) keeps it there, and the overlap with ψ₀ vanishes. Equivalently, the
+  projector |ψ₀⟩⟨ψ₀| is Π-even.
+
+**Symmetry-breaking quantification (descriptive; the F3/F5 "prescribe" result).** For each nonzero case:
+* I_γγ = Σ_k(∂y/∂γ)²/σ²;
+* the CRB on γ, both γ-only (1/I_γγ) and multiparameter (1/Schur complement over the other 9, pseudo-inverse
+  rcond 1e-10 for the E-sum null direction);
+* the design-gain ratio CRB(a + case)/CRB(a), with I(a + case) = I(a) + I(case) (independent data). If (a) is
+  exact zero, CRB(a) = ∞ and the ratio is 0.
+
+**Quadratic onset (descriptive; conjecture G2).** Case (a) at γ* = s ∈ {1e-3, 3e-3, 1e-2, 3e-2} eV, using the TL
+γ column. Report I_γγ(s), and the LS slope of log I_γγ on log s; "∝ s²" iff the slope is in [1.8, 2.2]. By Π,
+y(γ) = y(−γ) for Π-symmetric starts, so the sign of γ is invisible and only |γ| shows at second order.
+
+**Basis check (descriptive).** For each start, TL γ and λ columns at L4 (42, 57, 42, 29) with a 0.5 fs step,
+compared with L3.
+
+**Parity STOP rule (as R5a).** Before the main runs, plain Chebyshev at γ = 0 from |S2⟩ (the G6 code and G6
+bounds) is compared with G4P y(θ*) (`manifest/g5_param/g5_G5_cheb0.json`). Max abs ≤ 1e-12, or stop and report.
+
+**Verdict (`scripts/g6/g6_score.py`, written before any result).**
+* BLOCKED if the parity check fails.
+* FAIL if any case is TL/FD inconsistent, or a nonzero case misses the 1e-5 FD/TL agreement.
+* Otherwise PASS.
+* Each case is reported as CONFIRMED or CONTRADICTED against its prediction. A contradiction is diagnosed and
+  nothing is adjusted. Labels: classifications (b); the Π mechanism (a) where it applies; the predictions
+  were (c).
+
+**Execution.** PARAM Rudra under the R5a rules: account iiser_kolkata, group wrapper, exclusive whole-node jobs,
+at most 4 nodes in total (with the R6 job), checkpointed (`benchmark_data/g6/ckpt`), `--requeue`.
+1. A set-up job: bounds for L3 and L4, then the parity run.
+2. After parity passes: 124 work items in 3 node jobs (5 TL L3 all-column runs, 5 TL L4 γ/λ runs, 4 onset TL
+   runs and 110 FD runs), each item an srun step of 2 CPUs.
 
 ---
 

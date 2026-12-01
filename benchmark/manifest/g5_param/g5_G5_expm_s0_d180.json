@@ -1,0 +1,80 @@
+{
+ "script": "scripts/g5/runs.py expm",
+ "method": "fock.py sparse H + scipy expm_multiply",
+ "registration": "R5",
+ "job": "expm",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 0,
+ "eps": 0.0001,
+ "dir": 180,
+ "dtheta": [
+  1.4812201752353549e-05,
+  -2.3625330631699216e-05,
+  9.438390024092225e-07,
+  -1.6181497674652591e-06,
+  4.216913077354971e-06,
+  3.4692439556657353e-06,
+  7.177219991024386e-06,
+  -2.296325749708622e-06,
+  3.444411823456902e-07
+ ],
+ "theta": [
+  -0.46168518779824763,
+  0.4616763746693683,
+  -0.09639905616099759,
+  0.046998381850232536,
+  0.15940421691307735,
+  0.11940346924395567,
+  0.201207177219991,
+  0.04839770367425029,
+  0.18250034444118235
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "dim": 2254230,
+ "nnz": 19718622,
+ "wall_s_this_process": 2309.208523273468,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_expm_s0_d180.npz",
+ "data_sha256": "7203d13ccdadf9aed2411493d1ebe1ccb8f6440175785b5adb7c9b2ab0aa9e50",
+ "maxrss_MB": 916.6953125,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_expm_s0_d180.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-12-01 05:00:33"
+ },
+ "resumed": false,
+ "host": "rbcn016",
+ "slurm": {
+  "SLURM_JOB_ID": "261124",
+  "SLURM_ARRAY_JOB_ID": "261123",
+  "SLURM_ARRAY_TASK_ID": "0",
+  "SLURM_JOB_NODELIST": "rbcn016",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "0c958a8504ee145c22086fa8915df9d8119ed8ac",
+ "git_worktree_clean": true
+}

@@ -1,0 +1,114 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 260915
+SLURM_ARRAY_TASK_ID = 0
+SLURM_ARRAY_TASK_COUNT = 11
+SLURM_ARRAY_TASK_MAX = 10
+SLURM_ARRAY_TASK_MIN = 0
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 260916
+SLURM_JOB_NAME = g5_expm
+SLURM_JOB_NODELIST = rbcn040
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 279097
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 2
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 279097
+==========================================
+G5_expm0_rep on rbcn040 restart 0
+  t=   4.000 fs  P=[0.04582, 0.95418]  wall 81 s
+  t=   8.000 fs  P=[0.07165, 0.92835]  wall 158 s
+  t=  12.000 fs  P=[0.1494, 0.8506]  wall 235 s
+  t=  16.000 fs  P=[0.28511, 0.71489]  wall 311 s
+  t=  20.000 fs  P=[0.36936, 0.63064]  wall 389 s
+  t=  24.000 fs  P=[0.46932, 0.53068]  wall 467 s
+  t=  28.000 fs  P=[0.58199, 0.41801]  wall 545 s
+  t=  32.000 fs  P=[0.66334, 0.33666]  wall 621 s
+  t=  36.000 fs  P=[0.72194, 0.27806]  wall 698 s
+  t=  40.000 fs  P=[0.77483, 0.22517]  wall 776 s
+  t=  44.000 fs  P=[0.82679, 0.17321]  wall 854 s
+  t=  48.000 fs  P=[0.85674, 0.14326]  wall 932 s
+  t=  52.000 fs  P=[0.86076, 0.13924]  wall 1010 s
+  t=  56.000 fs  P=[0.85303, 0.14697]  wall 1087 s
+  t=  60.000 fs  P=[0.86045, 0.13955]  wall 1165 s
+  t=  64.000 fs  P=[0.86058, 0.13942]  wall 1243 s
+  t=  68.000 fs  P=[0.85564, 0.14436]  wall 1321 s
+  t=  72.000 fs  P=[0.86336, 0.13664]  wall 1400 s
+  t=  75.000 fs  P=[0.83373, 0.16627]  wall 1472 s
+  t=  78.000 fs  P=[0.7098, 0.2902]  wall 1544 s
+  t=  81.000 fs  P=[0.56197, 0.43803]  wall 1616 s
+  t=  84.000 fs  P=[0.51569, 0.48431]  wall 1688 s
+  t=  87.000 fs  P=[0.53065, 0.46935]  wall 1759 s
+  t=  90.000 fs  P=[0.56932, 0.43068]  wall 1831 s
+  t=  93.000 fs  P=[0.64456, 0.35544]  wall 1903 s
+  t=  96.000 fs  P=[0.72892, 0.27108]  wall 1975 s
+  t=  99.000 fs  P=[0.80017, 0.19983]  wall 2047 s
+  t= 102.000 fs  P=[0.83837, 0.16163]  wall 2119 s
+  t= 105.000 fs  P=[0.84936, 0.15064]  wall 2191 s
+  t= 108.000 fs  P=[0.83769, 0.16231]  wall 2263 s
+  t= 111.000 fs  P=[0.81674, 0.18326]  wall 2334 s
+  t= 114.000 fs  P=[0.79996, 0.20004]  wall 2406 s
+  t= 117.000 fs  P=[0.79729, 0.20271]  wall 2478 s
+  t= 120.000 fs  P=[0.8119, 0.1881]  wall 2550 s
+{
+ "script": "scripts/g5/runs.py expm0",
+ "method": "fock.py sparse H + scipy expm_multiply",
+ "registration": "R5",
+ "job": "expm0",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "theta": [
+  -0.4617,
+  0.4617,
+  -0.0964,
+  0.047,
+  0.1594,
+  0.1194,
+  0.2012,
+  0.0484,
+  0.1825
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "dim": 2254230,
+ "nnz": 19718622,
+ "wall_s_this_process": 2550.050827026367,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_expm0_rep.npz",
+ "data_sha256": "53ccc564d09ead670fa4d63b8df22da0f9e7d58632de688a5c9a0ad63c77df08",
+ "maxrss_MB": 915.78515625,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_expm0_rep.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 1,
+  "resumes": [],
+  "first_started_at": "2026-12-01 01:26:43"
+ },
+ "resumed": false,
+ "host": "rbcn040",
+ "slurm": {
+  "SLURM_JOB_ID": "260916",
+  "SLURM_ARRAY_JOB_ID": "260915",
+  "SLURM_ARRAY_TASK_ID": "0",
+  "SLURM_JOB_NODELIST": "rbcn040",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "git_commit": "ced68760885e50af8d29b5bceae69829af78a01e",
+ "git_worktree_clean": true
+}

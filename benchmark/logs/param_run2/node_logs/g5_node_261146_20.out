@@ -1,0 +1,118 @@
+==========================================
+SLURM_CLUSTER_NAME = paramboson
+SLURM_ARRAY_JOB_ID = 261146
+SLURM_ARRAY_TASK_ID = 20
+SLURM_ARRAY_TASK_COUNT = 4
+SLURM_ARRAY_TASK_MAX = 23
+SLURM_ARRAY_TASK_MIN = 20
+SLURM_JOB_ACCOUNT = iiser_kolkata
+SLURM_JOB_ID = 261170
+SLURM_JOB_NAME = g5_node
+SLURM_JOB_NODELIST = rbcn009
+SLURM_JOB_USER = param_user
+SLURM_JOB_UID = 60345
+SLURM_JOB_PARTITION = cpu
+SLURM_TASK_PID = 3306290
+SLURM_SUBMIT_DIR = /home/param_user/wordson
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 24
+SLURM_TASK_PID = 3306290
+==========================================
+node job 20 on rbcn009: items 960 .. 1007, restart 0
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d150 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d153 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d154 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d156 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d151 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d155 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d152 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d157 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d158 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d159 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d160 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d161 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d162 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d163 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d164 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d165 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d166 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d167 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d168 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d169 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d170 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d171 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d172 job 261170 node rbcn009
+2026-12-01T10:10:31+05:30 start G5_cheb_s4_d173 job 261170 node rbcn009
+2026-12-01T10:43:52+05:30 end G5_cheb_s4_d150 rc=0
+2026-12-01T10:43:52+05:30 start G5_cheb_s4_d174 job 261170 node rbcn009
+2026-12-01T10:43:52+05:30 end G5_cheb_s4_d169 rc=0
+2026-12-01T10:43:52+05:30 start G5_cheb_s4_d175 job 261170 node rbcn009
+2026-12-01T10:43:56+05:30 end G5_cheb_s4_d167 rc=0
+2026-12-01T10:43:56+05:30 start G5_cheb_s4_d176 job 261170 node rbcn009
+2026-12-01T10:43:56+05:30 end G5_cheb_s4_d163 rc=0
+2026-12-01T10:43:56+05:30 start G5_cheb_s4_d177 job 261170 node rbcn009
+2026-12-01T10:43:57+05:30 end G5_cheb_s4_d173 rc=0
+2026-12-01T10:43:57+05:30 start G5_cheb_s4_d178 job 261170 node rbcn009
+2026-12-01T10:44:00+05:30 end G5_cheb_s4_d156 rc=0
+2026-12-01T10:44:00+05:30 start G5_cheb_s4_d179 job 261170 node rbcn009
+2026-12-01T10:44:04+05:30 end G5_cheb_s4_d162 rc=0
+2026-12-01T10:44:04+05:30 start G5_cheb_s4_d180 job 261170 node rbcn009
+2026-12-01T10:44:07+05:30 end G5_cheb_s4_d152 rc=0
+2026-12-01T10:44:07+05:30 start G5_cheb_s4_d181 job 261170 node rbcn009
+2026-12-01T10:44:08+05:30 end G5_cheb_s4_d154 rc=0
+2026-12-01T10:44:08+05:30 start G5_cheb_s4_d182 job 261170 node rbcn009
+2026-12-01T10:44:09+05:30 end G5_cheb_s4_d166 rc=0
+2026-12-01T10:44:09+05:30 start G5_cheb_s4_d183 job 261170 node rbcn009
+2026-12-01T10:44:10+05:30 end G5_cheb_s4_d151 rc=0
+2026-12-01T10:44:10+05:30 start G5_cheb_s4_d184 job 261170 node rbcn009
+2026-12-01T10:44:10+05:30 end G5_cheb_s4_d159 rc=0
+2026-12-01T10:44:10+05:30 start G5_cheb_s4_d185 job 261170 node rbcn009
+2026-12-01T10:44:10+05:30 end G5_cheb_s4_d165 rc=0
+2026-12-01T10:44:10+05:30 start G5_cheb_s4_d186 job 261170 node rbcn009
+2026-12-01T10:44:12+05:30 end G5_cheb_s4_d158 rc=0
+2026-12-01T10:44:12+05:30 start G5_cheb_s4_d187 job 261170 node rbcn009
+2026-12-01T10:44:15+05:30 end G5_cheb_s4_d161 rc=0
+2026-12-01T10:44:15+05:30 start G5_cheb_s4_d188 job 261170 node rbcn009
+2026-12-01T10:44:15+05:30 end G5_cheb_s4_d171 rc=0
+2026-12-01T10:44:15+05:30 start G5_cheb_s4_d189 job 261170 node rbcn009
+2026-12-01T10:44:29+05:30 end G5_cheb_s4_d153 rc=0
+2026-12-01T10:44:29+05:30 start G5_cheb_s4_d190 job 261170 node rbcn009
+2026-12-01T10:44:32+05:30 end G5_cheb_s4_d172 rc=0
+2026-12-01T10:44:32+05:30 start G5_cheb_s4_d191 job 261170 node rbcn009
+2026-12-01T10:44:32+05:30 end G5_cheb_s4_d157 rc=0
+2026-12-01T10:44:32+05:30 start G5_cheb_s4_d192 job 261170 node rbcn009
+2026-12-01T10:44:36+05:30 end G5_cheb_s4_d168 rc=0
+2026-12-01T10:44:37+05:30 start G5_cheb_s4_d193 job 261170 node rbcn009
+2026-12-01T10:44:41+05:30 end G5_cheb_s4_d155 rc=0
+2026-12-01T10:44:41+05:30 start G5_cheb_s4_d194 job 261170 node rbcn009
+2026-12-01T10:44:43+05:30 end G5_cheb_s4_d160 rc=0
+2026-12-01T10:44:43+05:30 start G5_cheb_s4_d195 job 261170 node rbcn009
+2026-12-01T10:44:47+05:30 end G5_cheb_s4_d164 rc=0
+2026-12-01T10:44:47+05:30 start G5_cheb_s4_d196 job 261170 node rbcn009
+2026-12-01T10:44:49+05:30 end G5_cheb_s4_d170 rc=0
+2026-12-01T10:44:49+05:30 start G5_cheb_s4_d197 job 261170 node rbcn009
+2026-12-01T11:17:01+05:30 end G5_cheb_s4_d177 rc=0
+2026-12-01T11:17:12+05:30 end G5_cheb_s4_d174 rc=0
+2026-12-01T11:17:15+05:30 end G5_cheb_s4_d175 rc=0
+2026-12-01T11:17:18+05:30 end G5_cheb_s4_d179 rc=0
+2026-12-01T11:17:22+05:30 end G5_cheb_s4_d176 rc=0
+2026-12-01T11:17:32+05:30 end G5_cheb_s4_d182 rc=0
+2026-12-01T11:17:33+05:30 end G5_cheb_s4_d183 rc=0
+2026-12-01T11:17:33+05:30 end G5_cheb_s4_d178 rc=0
+2026-12-01T11:17:36+05:30 end G5_cheb_s4_d187 rc=0
+2026-12-01T11:17:41+05:30 end G5_cheb_s4_d180 rc=0
+2026-12-01T11:17:45+05:30 end G5_cheb_s4_d181 rc=0
+2026-12-01T11:17:46+05:30 end G5_cheb_s4_d184 rc=0
+2026-12-01T11:17:49+05:30 end G5_cheb_s4_d190 rc=0
+2026-12-01T11:17:52+05:30 end G5_cheb_s4_d191 rc=0
+2026-12-01T11:17:52+05:30 end G5_cheb_s4_d185 rc=0
+2026-12-01T11:17:57+05:30 end G5_cheb_s4_d189 rc=0
+2026-12-01T11:18:03+05:30 end G5_cheb_s4_d197 rc=0
+2026-12-01T11:18:03+05:30 end G5_cheb_s4_d188 rc=0
+2026-12-01T11:18:05+05:30 end G5_cheb_s4_d186 rc=0
+2026-12-01T11:18:05+05:30 end G5_cheb_s4_d194 rc=0
+2026-12-01T11:18:05+05:30 end G5_cheb_s4_d196 rc=0
+2026-12-01T11:18:05+05:30 end G5_cheb_s4_d193 rc=0
+2026-12-01T11:18:06+05:30 end G5_cheb_s4_d192 rc=0
+2026-12-01T11:18:11+05:30 end G5_cheb_s4_d195 rc=0
+node job done 2026-12-01T11:18:11+05:30

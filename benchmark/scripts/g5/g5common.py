@@ -12,6 +12,7 @@ no compression), so the file regenerates byte-identically (pytest tests/gate/tes
 """
 from __future__ import annotations
 
+import os
 import hashlib
 import importlib.util
 import io
@@ -24,8 +25,9 @@ import numpy as np
 
 BENCH = Path(__file__).resolve().parents[2]
 MAN = BENCH / "manifest"
-DATA = Path("/media/wordson22/Expansion/projects2/benchmark_data/g5")
-G4DATA = Path("/media/wordson22/Expansion/projects2/benchmark_data/g4")
+DATA_ROOT = Path(os.environ.get("HELIOS_DATA", "/media/wordson22/Expansion/projects2/benchmark_data"))   # override: env HELIOS_DATA
+DATA = DATA_ROOT / "g5"
+G4DATA = DATA_ROOT / "g4"
 sys.path.insert(0, str(BENCH))
 
 
@@ -158,3 +160,17 @@ def tag_cheb(scale, d):
 
 TAG_EXPM0_REP = "G5_expm0_rep"          # repeat of G4's G4P_expm_L3 (noise floor)
 TAG_CHEB0 = "G5_cheb0"                  # plain Chebyshev at theta*, L3 (reference for D_cheb)
+TAG_CHEB0_REP = "G5_cheb0_rep"          # R5a: one re-run of y_cheb(theta*) on PARAM Rudra (noise floor (a))
+
+# ---------------------------------------------------------------- R5a (2026-11-30): PARAM Rudra, Chebyshev
+PARAM_MAN = MAN / "g5_param"            # cluster manifests, copied back from PARAM Rudra
+PARAM_DATA = DATA.parent / "g5_param"   # their npz files, copied back (resolved by file name, sha256 checked)
+FLOOR_B = 7.82e-8                       # R5 floor (b): |y_expm(L3) - y_expm(L4)|_2 from G4, unchanged
+PARITY_BAR = 1e-12                      # R5a: cluster vs laptop, max abs over all populations
+PARITY_FD = ["G4P_fd_L3_r0_p0_p", "G4P_fd_L3_r4_p4_m"]
+N_TOP_DEV = 5                           # directions per scale with the largest |log(FRHM / D_dyn)| (descriptive)
+
+
+def array_task(i):
+    """R5a array index -> (scale index, direction): scored scales first."""
+    return i // N_DIR, i % N_DIR

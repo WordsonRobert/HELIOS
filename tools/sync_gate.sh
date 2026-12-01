@@ -20,6 +20,29 @@ if [ -d "$SRC/frhm_LEAN/HeliosLean" ]; then
   rsync -a --delete "${EXCL[@]}" "$SRC/frhm_LEAN/HeliosLean/" "$DST/theory/HeliosLean/"
   cp "$SRC/frhm_LEAN/HeliosLean.lean" "$DST/theory/HeliosLean.lean"
 fi
+# Privacy redaction (public copy only; the working repo is never modified): the shared PARAM Rudra cluster
+# account and the approving PI's name do not go public. Redacted text files therefore differ byte-wise from the
+# working copy; npz data hashes (data_sha256) are unaffected.
+python3 - "$DST" <<'PY'
+import sys
+from pathlib import Path
+SUBS = [("sangitasen1_iiserk", "param_user"), ("sangita_sen_iiserk", "param_old_account"), ("Shamik", "the PI")]
+n = 0
+for top in ("benchmark", "theory"):
+    for p in (Path(sys.argv[1]) / top).rglob("*"):
+        if not p.is_file() or p.suffix in (".png", ".pdf", ".npz", ".h5", ".olean", ".ilean"):
+            continue
+        try:
+            s = p.read_text()
+        except (UnicodeDecodeError, OSError):
+            continue
+        t = s
+        for a, b in SUBS:
+            t = t.replace(a, b)
+        if t != s:
+            p.write_text(t); n += 1
+print(f"redacted {n} files")
+PY
 python3 "$DST/tools/theory_scoreboard.py"
 echo "synced from $SRC  ($(cd "$SRC" && git rev-parse --short HEAD 2>/dev/null || echo 'no git'))"
 echo "NOTE: theory/STATUS.md is hand-written: update it if SCOREBOARD.md changed."

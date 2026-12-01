@@ -17,6 +17,7 @@ Hermitian partner (b, a) moves with it (one real parameter per symmetric pair).
 """
 from __future__ import annotations
 
+import os
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -24,7 +25,8 @@ from pathlib import Path
 import numpy as np
 
 BENCH = Path(__file__).resolve().parents[2]
-DATA = Path("/media/wordson22/Expansion/projects2/benchmark_data/g4")
+DATA_ROOT = Path(os.environ.get("HELIOS_DATA", "/media/wordson22/Expansion/projects2/benchmark_data"))   # override: env HELIOS_DATA
+DATA = DATA_ROOT / "g4"
 sys.path.insert(0, str(BENCH))
 from helios_ref.model import VibronicModel  # noqa: E402
 

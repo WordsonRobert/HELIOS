@@ -1,0 +1,57 @@
+{
+ "script": "scripts/g4/runs.py fd",
+ "registration": "R4",
+ "family": "G4P",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "ri": 0,
+ "rel": 0.01,
+ "param": 0,
+ "sign": 1,
+ "h": 0.0046170000000000004,
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.192646643896296e-14
+ },
+ "wall_s_this_process": 1342.2391877174377,
+ "data": "/scratch/param_user/wordson/g5_data/g4/G4P_fd_L3_r0_p0_p.npz",
+ "maxrss_MB": 488.26953125,
+ "source_sha256": "23ea736e75512c0ddbab6a809674d3f6ce9c62a6e9441d64e947cc8b90f10081",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g4/ckpt/G4P_fd_L3_r0_p0_p.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [],
+  "first_started_at": null
+ },
+ "resumed": false,
+ "env": {
+  "sys_executable": "/home/param_user/wordson/env/bin/python",
+  "python": "3.11.15",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "prefix": "/home/param_user/wordson/env"
+ },
+ "git_commit": "922fc6ee491977e782c9c604df0a95ff60c26d9f",
+ "git_worktree_clean": true
+}

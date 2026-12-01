@@ -1,0 +1,94 @@
+RESUME from checkpoint /scratch/param_user/wordson/g5_data/g5/ckpt/G5_cheb_s0_d049.npz
+  t= 111.000 fs  P=[0.81676, 0.18324]  wall 70 s
+  t= 115.000 fs  P=[0.80458, 0.19542]  wall 136 s
+  t= 119.000 fs  P=[0.80512, 0.19488]  wall 201 s
+{
+ "script": "scripts/g5/runs.py cheb",
+ "method": "matrix-free Chebyshev (helios_ref/cheb.py)",
+ "registration": "R5",
+ "job": "cheb",
+ "rung": 3,
+ "nbasis": [
+  33,
+  45,
+  33,
+  23
+ ],
+ "T_F": 120.0,
+ "dt_out": 1.0,
+ "scale_index": 0,
+ "eps": 0.0001,
+ "dir": 49,
+ "dtheta": [
+  2.3012809137276748e-05,
+  -1.1654780635866786e-05,
+  -1.8793533492323014e-06,
+  -1.387092276829933e-06,
+  -9.18317455990323e-06,
+  3.535662650703045e-06,
+  -4.234657502241184e-06,
+  1.5208801547941983e-06,
+  -1.8791499212652094e-07
+ ],
+ "theta": [
+  -0.4616769871908627,
+  0.46168834521936414,
+  -0.09640187935334923,
+  0.04699861290772317,
+  0.1593908168254401,
+  0.1194035356626507,
+  0.20119576534249775,
+  0.04840152088015479,
+  0.18249981208500787
+ ],
+ "directions_sha256": "5895c3482b5a3e59c7602a269018a38fb8573704fc00a6469a3c7c01668d3e57",
+ "bounds": [
+  -0.7495097598511147,
+  17.213353313456224
+ ],
+ "step": 1.0,
+ "info": {
+  "Emin": -0.7495097598511147,
+  "Emax": 17.213353313456224,
+  "cheb_terms": {
+   "1.0": 40
+  },
+  "max_norm_dev": 9.170442183403793e-14
+ },
+ "wall_s_this_process": 217.7955973148346,
+ "data": "/scratch/param_user/wordson/g5_data/g5/G5_cheb_s0_d049.npz",
+ "data_sha256": "843fc40f4a9e8395045186e79b0d4b5b646e84aee5bd82cd143057d84d0bd3f2",
+ "maxrss_MB": 521.921875,
+ "source_sha256": "1f1a2abc78f659815e989200e206527eeab7cb575e7ac766704826f3c6c45412",
+ "threads": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": "2",
+  "MKL_NUM_THREADS": "2"
+ },
+ "checkpoint": {
+  "path": "/scratch/param_user/wordson/g5_data/g5/ckpt/G5_cheb_s0_d049.npz",
+  "every_s": 1800.0,
+  "every_steps": null,
+  "saves": 0,
+  "resumes": [
+   {
+    "from_step": 107,
+    "checkpoint_saved_at": "2026-12-01 01:27:40",
+    "resumed_at": "2026-12-01 04:30:35"
+   }
+  ],
+  "first_started_at": "2026-12-01 01:27:40"
+ },
+ "resumed": true,
+ "host": "rbcn040",
+ "slurm": {
+  "SLURM_JOB_ID": "261125",
+  "SLURM_ARRAY_JOB_ID": "261123",
+  "SLURM_ARRAY_TASK_ID": "1",
+  "SLURM_JOB_NODELIST": "rbcn040",
+  "SLURM_CPUS_PER_TASK": "2",
+  "SLURM_CLUSTER_NAME": "paramboson"
+ },
+ "git_commit": "0c958a8504ee145c22086fa8915df9d8119ed8ac",
+ "git_worktree_clean": true
+}
